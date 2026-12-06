@@ -962,7 +962,7 @@
  {
   "id": "k0161",
   "en": "- +50% Crit Chance",
-  "ou": "unit Crusher",
+  "ou": "unit Asumi",
   "partie": 1
  },
  {
@@ -1508,7 +1508,7 @@
  {
   "id": "k0252",
   "en": "- +100% Crit DMG",
-  "ou": "unit Hunter (Cosmic)",
+  "ou": "unit Asumi",
   "partie": 1
  },
  {
@@ -3602,7 +3602,7 @@
  {
   "id": "k0602",
   "en": "- +20% DMG",
-  "ou": "unit Run",
+  "ou": "unit Mia",
   "partie": 2
  },
  {
@@ -5496,12 +5496,6 @@
   "partie": 3
  },
  {
-  "id": "k0918",
-  "en": "Complete 1 Daily Challenge",
-  "ou": "quest",
-  "partie": 3
- },
- {
   "id": "k0919",
   "en": "Defeat 100 Bosses",
   "ou": "quest",
@@ -5520,20 +5514,8 @@
   "partie": 3
  },
  {
-  "id": "k0922",
-  "en": "Complete 1 Regular Challenge",
-  "ou": "quest",
-  "partie": 3
- },
- {
   "id": "k0923",
   "en": "Buy 5 Units",
-  "ou": "quest",
-  "partie": 3
- },
- {
-  "id": "k0924",
-  "en": "Complete 10 Regular Challenges",
   "ou": "quest",
   "partie": 3
  },
@@ -5727,24 +5709,6 @@
   "id": "k0960",
   "en": "A Divine material. No longer obtainable.",
   "ou": "item Cross",
-  "partie": 3
- },
- {
-  "id": "k0961",
-  "en": "A piece of Crusher. Drops from the Night City World Raid (15%).",
-  "ou": "item Crusher's Arms",
-  "partie": 3
- },
- {
-  "id": "k0962",
-  "en": "Crusher's rocket launcher. Drops from the Night City World Raid (10%).",
-  "ou": "item Crusher's Artillery",
-  "partie": 3
- },
- {
-  "id": "k0963",
-  "en": "What's left of Crusher's mind. Drops from the Night City World Raid (10%).",
-  "ou": "item Crusher's Brain",
   "partie": 3
  },
  {
@@ -6042,21 +6006,9 @@
   "partie": 3
  },
  {
-  "id": "k1013",
-  "en": "Slayer Coins are earned from event quests. Spend them in the Event Shop.",
-  "ou": "item Slayer Coins",
-  "partie": 3
- },
- {
   "id": "k1014",
   "en": "Tonjira (Water)'s evolution material. Drops from kills on Wisteria.",
   "ou": "item Slayer Mask",
-  "partie": 3
- },
- {
-  "id": "k1015",
-  "en": "Slayer Tickets are earned over time while you play. Use them in the Event Roll Shop.",
-  "ou": "item Slayer Tickets",
   "partie": 3
  },
  {
@@ -6999,6 +6951,420 @@
   "id": "k1172",
   "en": "Whenever Daniel switches styles, all allied units gain +1% DMG for 10s (cap 10%).",
   "ou": "unit Daniel",
+  "partie": 3
+ },
+ {
+  "id": "k1173",
+  "en": "Asumi removes the limiters off of her mech, giving Ignis-02 buffs for a short period of time.",
+  "ou": "unit Asumi",
+  "partie": 3
+ },
+ {
+  "id": "k1174",
+  "en": "Beast Mode:",
+  "ou": "unit Asumi",
+  "partie": 3
+ },
+ {
+  "id": "k1175",
+  "en": "- Lasts for 20s",
+  "ou": "unit Asumi",
+  "partie": 3
+ },
+ {
+  "id": "k1176",
+  "en": "Needs Ignis-02 on the field.",
+  "ou": "unit Asumi",
+  "partie": 3
+ },
+ {
+  "id": "k1177",
+  "en": "Asumi does not attack on her own, but will summon Ignis-02 every 60s.",
+  "ou": "unit Asumi",
+  "partie": 3
+ },
+ {
+  "id": "k1178",
+  "en": "Ignis-02:",
+  "ou": "unit Asumi",
+  "partie": 3
+ },
+ {
+  "id": "k1179",
+  "en": "- Summons for 45s",
+  "ou": "unit Asumi",
+  "partie": 3
+ },
+ {
+  "id": "k1180",
+  "en": "- Spear Sweep: swings twice with its spear (tiny AOE, each swing can crit)",
+  "ou": "unit Asumi",
+  "partie": 3
+ },
+ {
+  "id": "k1181",
+  "en": "- Follows Asumi's targeting",
+  "ou": "unit Asumi",
+  "partie": 3
+ },
+ {
+  "id": "k1182",
+  "en": "Ignis-02 copies Asumi's DMG, CD and Crit DMG, but Ignis-02's Crit Chance is set to 0 by default.",
+  "ou": "unit Asumi",
+  "partie": 3
+ },
+ {
+  "id": "k1183",
+  "en": "Ignis-02 cannot be targeted, but shares any debuffs / stun Asumi faces.",
+  "ou": "unit Asumi",
+  "partie": 3
+ },
+ {
+  "id": "k1184",
+  "en": "Each consecutive attack against the same enemy builds 1 stack of Aggression (cap 100). It carries across summons, but not across servers.",
+  "ou": "unit Asumi",
+  "partie": 3
+ },
+ {
+  "id": "k1185",
+  "en": "Aggression:",
+  "ou": "unit Asumi",
+  "partie": 3
+ },
+ {
+  "id": "k1186",
+  "en": "- +10% Crit Chance for every 10 stacks (10-19: +10% ... 100: +100%)",
+  "ou": "unit Asumi",
+  "partie": 3
+ },
+ {
+  "id": "k1187",
+  "en": "Every fifth attack Ignis-02 performs, it follows up with a stab with Progressive Knife.",
+  "ou": "unit Asumi",
+  "partie": 3
+ },
+ {
+  "id": "k1188",
+  "en": "Progressive Knife:",
+  "ou": "unit Asumi",
+  "partie": 3
+ },
+ {
+  "id": "k1189",
+  "en": "- 5% DMG",
+  "ou": "unit Asumi",
+  "partie": 3
+ },
+ {
+  "id": "k1190",
+  "en": "- Applies 3 ticks of Laceration, each dealing 30% DMG",
+  "ou": "unit Asumi",
+  "partie": 3
+ },
+ {
+  "id": "k1191",
+  "en": "Darling does not attack on her own, but will summon Rosaline permanently.",
+  "ou": "unit Darling",
+  "partie": 3
+ },
+ {
+  "id": "k1192",
+  "en": "Rosaline:",
+  "ou": "unit Darling",
+  "partie": 3
+ },
+ {
+  "id": "k1193",
+  "en": "- Spear Pierce: dashes at its target with a spear thrust, piercing forward (line AOE, can crit)",
+  "ou": "unit Darling",
+  "partie": 3
+ },
+ {
+  "id": "k1194",
+  "en": "- Follows Darling's targeting",
+  "ou": "unit Darling",
+  "partie": 3
+ },
+ {
+  "id": "k1195",
+  "en": "Rosaline copies Darling's DMG, CD, Crit DMG and Crit Chance.",
+  "ou": "unit Darling",
+  "partie": 3
+ },
+ {
+  "id": "k1196",
+  "en": "Rosaline cannot be targeted, but is affected by half of any debuffs / stun Darling faces.",
+  "ou": "unit Darling",
+  "partie": 3
+ },
+ {
+  "id": "k1197",
+  "en": "Whenever an ally performs any Follow-Up, Rosaline gains +5% DMG, up to +30% DMG. Once this reaches its cap, Rosaline's next attack deals 250% DMG, and all stacks fade.",
+  "ou": "unit Darling",
+  "partie": 3
+ },
+ {
+  "id": "k1198",
+  "en": "For every Summon currently on the field, Rosaline gains 1 Magma Energy.",
+  "ou": "unit Darling",
+  "partie": 3
+ },
+ {
+  "id": "k1199",
+  "en": "1-4 Magma Energy: -5% ATK Speed, +5% DMG",
+  "ou": "unit Darling",
+  "partie": 3
+ },
+ {
+  "id": "k1200",
+  "en": "5-11 Magma Energy: -10% ATK Speed, +10% DMG",
+  "ou": "unit Darling",
+  "partie": 3
+ },
+ {
+  "id": "k1201",
+  "en": "12-20 Magma Energy: -15% ATK Speed, +15% DMG",
+  "ou": "unit Darling",
+  "partie": 3
+ },
+ {
+  "id": "k1202",
+  "en": "21+ Magma Energy: -25% ATK Speed, +25% DMG",
+  "ou": "unit Darling",
+  "partie": 3
+ },
+ {
+  "id": "k1203",
+  "en": "Every second Rosaline goes without confirming or assisting in a takedown, gain +1% ATK Speed (cap +15%). This resets upon assisting or confirming a takedown.",
+  "ou": "unit Darling",
+  "partie": 3
+ },
+ {
+  "id": "k1204",
+  "en": "Mia releases a burst of Super Spiral Power to every active summon for 10s (doesn't stack with Spiral Power or Tengen Toppa Spiral Power).",
+  "ou": "unit Mia",
+  "partie": 3
+ },
+ {
+  "id": "k1205",
+  "en": "Super Spiral Power:",
+  "ou": "unit Mia",
+  "partie": 3
+ },
+ {
+  "id": "k1206",
+  "en": "- +35% Walkspeed",
+  "ou": "unit Mia",
+  "partie": 3
+ },
+ {
+  "id": "k1207",
+  "en": "- +35% ATK Speed",
+  "ou": "unit Mia",
+  "partie": 3
+ },
+ {
+  "id": "k1208",
+  "en": "- +35% DMG",
+  "ou": "unit Mia",
+  "partie": 3
+ },
+ {
+  "id": "k1209",
+  "en": "Mia does not attack on her own - instead she gives Spiral Power to 3 random active summons at all times (a summon that's gone is replaced by another).",
+  "ou": "unit Mia",
+  "partie": 3
+ },
+ {
+  "id": "k1210",
+  "en": "Spiral Power:",
+  "ou": "unit Mia",
+  "partie": 3
+ },
+ {
+  "id": "k1211",
+  "en": "- +15% Walkspeed",
+  "ou": "unit Mia",
+  "partie": 3
+ },
+ {
+  "id": "k1212",
+  "en": "Bond | Spiral Soulmates (Requires Simo (Spiral) placed)",
+  "ou": "unit Mia",
+  "partie": 3
+ },
+ {
+  "id": "k1213",
+  "en": "Mia always gives Simo (Spiral) and his Mecha Tengen Toppa Spiral Power. It comes before Spiral Power and Super Spiral Power and doesn't stack with them.",
+  "ou": "unit Mia",
+  "partie": 3
+ },
+ {
+  "id": "k1214",
+  "en": "Tengen Toppa Spiral Power:",
+  "ou": "unit Mia",
+  "partie": 3
+ },
+ {
+  "id": "k1215",
+  "en": "- +25% Boss DMG",
+  "ou": "unit Mia",
+  "partie": 3
+ },
+ {
+  "id": "k1216",
+  "en": "Needs his Mecha - complete Simo's questline first. (With it: the Mecha charges straight at his target, piercing every enemy in that line.)",
+  "ou": "unit Simo",
+  "partie": 3
+ },
+ {
+  "id": "k1217",
+  "en": "This Simo has no Mecha, so he can't fight - he just stands on his slot.",
+  "ou": "unit Simo",
+  "partie": 3
+ },
+ {
+  "id": "k1218",
+  "en": "Complete Simo's questline to give him one: talk to the kid in the Plaza to start. When the four Mecha parts are bound to him he becomes Simo (Mecha).",
+  "ou": "unit Simo",
+  "partie": 3
+ },
+ {
+  "id": "k1219",
+  "en": "The Mecha grows 3 drills and charges straight at his target from where he stands, piercing every enemy in that line for 200% of his Damage stat.",
+  "ou": "unit Simo (Mecha)",
+  "partie": 3
+ },
+ {
+  "id": "k1220",
+  "en": "Does not attack on his own - pilots his Mecha with Z (Slam), X (Drill Punch) and C (Headbutt).",
+  "ou": "unit Simo (Mecha)",
+  "partie": 3
+ },
+ {
+  "id": "k1221",
+  "en": "While a boss is on the field, the Mecha gains +15% Boss DMG. Every 3rd attack charges Spiral Energy: the next attack deals +10% damage.",
+  "ou": "unit Simo (Mecha)",
+  "partie": 3
+ },
+ {
+  "id": "k1222",
+  "en": "Charge the Mecha's four parts by fighting with it - they say the Anti-Spiral is waiting for the day it's full.",
+  "ou": "unit Simo (Mecha)",
+  "partie": 3
+ },
+ {
+  "id": "k1223",
+  "en": "The Mecha raises its fist into a giant drill and dashes at 1 enemy: that enemy is Stunned for 2s and takes 1000% DMG, every other enemy 300% DMG. Deals x2 DMG to Bosses.",
+  "ou": "unit Simo (Spiral)",
+  "partie": 3
+ },
+ {
+  "id": "k1224",
+  "en": "Does not attack on his own - pilots his Mecha with Z (Double Boomerang - 2 hits), X (Blazing Chariot - a dash kick through a line of enemies that applies 3 ticks of Burn, 20% DMG each) and C (Space Time Spinning Punch - Suspends its target for 3s).",
+  "ou": "unit Simo (Spiral)",
+  "partie": 3
+ },
+ {
+  "id": "k1225",
+  "en": "Super Drill Core: each Boss the Mecha defeats is 1 Evolution (cap 10): 1-3 +10% Boss DMG, 4-9 +20%, 10 +50%.",
+  "ou": "unit Simo (Spiral)",
+  "partie": 3
+ },
+ {
+  "id": "k1226",
+  "en": "Super Spiral Energy: every 3rd attack enhances the next one with +20% DMG, +25% Boss DMG and 5 ticks of Bleed (15% DMG each).",
+  "ou": "unit Simo (Spiral)",
+  "partie": 3
+ },
+ {
+  "id": "k1227",
+  "en": "Bond | Spiral Soulmates (Requires Mia placed)",
+  "ou": "unit Simo (Spiral)",
+  "partie": 3
+ },
+ {
+  "id": "k1228",
+  "en": "While Mia is placed, Simo (Spiral)'s Mecha always has Tengen Toppa Spiral Power. It comes before Spiral Power and Super Spiral Power and doesn't stack with them.",
+  "ou": "unit Simo (Spiral)",
+  "partie": 3
+ },
+ {
+  "id": "k1229",
+  "en": "Complete 3 Bounties",
+  "ou": "quest",
+  "partie": 3
+ },
+ {
+  "id": "k1230",
+  "en": "Complete 1 Bounty",
+  "ou": "quest",
+  "partie": 3
+ },
+ {
+  "id": "k1231",
+  "en": "Complete 30 Bounties",
+  "ou": "quest",
+  "partie": 3
+ },
+ {
+  "id": "k1232",
+  "en": "Earned by finishing bounties at the Bounty Board. Spend them in the Bounty Shop there.",
+  "ou": "item Bounty Coin",
+  "partie": 3
+ },
+ {
+  "id": "k1233",
+  "en": "A piece of Crusher. Drops from the Night City World Raid (30%).",
+  "ou": "item Crusher's Arms",
+  "partie": 3
+ },
+ {
+  "id": "k1234",
+  "en": "Crusher's rocket launcher. Drops from the Night City World Raid (20%).",
+  "ou": "item Crusher's Artillery",
+  "partie": 3
+ },
+ {
+  "id": "k1235",
+  "en": "What's left of Crusher's mind. Drops from the Night City World Raid (20%).",
+  "ou": "item Crusher's Brain",
+  "partie": 3
+ },
+ {
+  "id": "k1236",
+  "en": "The heart of a buried Mecha. Someone in the Plaza might know what to do with it.",
+  "ou": "item Drill Core",
+  "partie": 3
+ },
+ {
+  "id": "k1237",
+  "en": "A piece of a buried Mecha. Someone in the Plaza might know what to do with it.",
+  "ou": "item Mecha Arms",
+  "partie": 3
+ },
+ {
+  "id": "k1238",
+  "en": "Mecha Coins are earned from event quests. Spend them in the Event Shop.",
+  "ou": "item Mecha Coins",
+  "partie": 3
+ },
+ {
+  "id": "k1239",
+  "en": "Mecha Tickets are earned over time while you play. Use them in the Event Roll Shop.",
+  "ou": "item Mecha Tickets",
+  "partie": 3
+ },
+ {
+  "id": "k1240",
+  "en": "Slayer Coins from a previous event. They can no longer be earned or spent.",
+  "ou": "item Slayer Coins",
+  "partie": 3
+ },
+ {
+  "id": "k1241",
+  "en": "Slayer Tickets from a previous event. They can no longer be earned or used.",
+  "ou": "item Slayer Tickets",
   "partie": 3
  }
 ]

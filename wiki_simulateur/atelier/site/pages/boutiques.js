@@ -29,6 +29,17 @@ function rendreGuilde() {
     T("Le chef peut demander un prestige minimum pour entrer : de {a} à {b}.", { a: esc(g.entree[1] ? g.entree[1].n : ""), b: esc(g.entree[g.entree.length - 1].n) }),
     T("Raid de guilde : {n} essais par jour. Ton meilleur passage de la semaine s'affiche dans la liste des membres.", { n: g.essais })
   ].map(function (x) { return "<li>" + x + "</li>"; }).join("");
+  // Update 16 : modificateurs de la semaine (texte du jeu, traduit en français par le site)
+  var MODIFS = {
+    "Magic Resistance": N("le boss prend 25 % de dégâts en moins des persos Magiques"), "Physical Resistance": N("le boss prend 25 % de dégâts en moins des persos Physiques"),
+    "Burn Amplified": N("les brûlures font 50 % de dégâts en plus"), "Bleed Amplified": N("les saignements font 50 % de dégâts en plus"),
+    "Summon Amplified": N("les invocations font 25 % de dégâts en plus"), "Ability Frenzy": N("les capacités se rechargent 2 fois plus vite (−50 %)"),
+    "Attack Frenzy": N("tes persos attaquent 50 % plus vite"), "Shielded": N("le boss arrive avec un bouclier de 50 points"),
+    "Enrage Timer": N("le boss prend de moins en moins de dégâts avec le temps (jusqu'à −{n} %)")
+  };
+  el("b-guilde-modifs").innerHTML = (g.modifs || []).map(function (m) {
+    return '<li><span class="chip ' + (m.bon ? "bon" : "mal") + '">' + esc(m.bon ? T("bonus") : T("malus")) + "</span> <b>" + esc(m.n) + "</b>" + dp() + esc(MODIFS[m.n] ? T(MODIFS[m.n], { n: g.enrage_max || 25 }) : m.txt) + "</li>";
+  }).join("");
   el("b-guilde-raid").innerHTML = g.raid.map(function (r) {
     return "<tr><td>" + esc(T("{d} ou plus", { d: fmt(r.degats) })) + '</td><td class="num">' + nb(r.min) + " – " + nb(r.max) + "</td></tr>";
   }).join("");

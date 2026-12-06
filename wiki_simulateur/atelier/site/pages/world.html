@@ -1,9 +1,9 @@
 <section id="vue-monde">
   <div class="vue-tete">
     <h2>Zones, raids et tours</h2>
-    <p>Où farmer, ce que donne chaque zone et chaque raid, les tours, les défis, les quêtes et les codes. Tous les chiffres viennent du jeu (Update 15).</p>
+    <p>Où farmer, ce que donne chaque zone et chaque raid, les tours, le Bounty Board, les quêtes et les codes. Tous les chiffres viennent du jeu (Update 16).</p>
     <nav class="sommaire" aria-label="Sur cette page">
-      <a href="#codes">Codes</a><a href="#zones">Zones</a><a href="#raids">Raids</a><a href="#world-raid">World Raid</a><a href="#element-tower">Element Tower</a><a href="#tour-infinie">Tour infinie</a><a href="boutiques.html#guilde">Guilde</a><a href="#defis">Défis</a><a href="#quetes">Quêtes</a><a href="#cadeaux">Cadeaux du jour</a>
+      <a href="#codes">Codes</a><a href="#zones">Zones</a><a href="#raids">Raids</a><a href="#world-raid">World Raid</a><a href="#element-tower">Element Tower</a><a href="#tour-infinie">Tour infinie</a><a href="boutiques.html#guilde">Guilde</a><a href="#defis">Bounty Board</a><a href="#quetes">Quêtes</a><a href="#cadeaux">Cadeaux du jour</a>
     </nav>
   </div>
 
@@ -36,8 +36,11 @@
   </div>
 
   <div class="section" id="world-raid">
-    <h3>World Raid : Night City</h3>
+    <h3>World Raid</h3>
+    <p id="monde-wr-rotation"></p>
+    <h4>Crusher (Night City)</h4>
     <div id="monde-worldraid"></div>
+    <div id="monde-worldraid-autres"></div>
   </div>
 
   <div class="section" id="element-tower">
@@ -69,9 +72,9 @@
   </div>
 
   <div class="section" id="defis">
-    <h3>Défis</h3>
-    <p>Un défi te met dans une zone avec des malus tirés au hasard. Finis-le à temps pour gagner les récompenses.</p>
-    <div class="grille-defis" id="monde-defis"></div>
+    <h3>Bounty Board</h3>
+    <p>Depuis la mise à jour 16, le Bounty Board remplace les défis. Chaque jour, tu as des primes à finir : chaque prime donne des Bounty Coins, à dépenser dans la boutique du Bounty Board.</p>
+    <div id="monde-bounty"></div>
   </div>
 
   <div class="section" id="quetes">

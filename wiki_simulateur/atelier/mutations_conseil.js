@@ -42,7 +42,8 @@ const DPS_HAUT = DPS_TRIES[Math.floor(DPS_TRIES.length * 0.15)];
 const EQUIPE_REF = 4 * DPS_HAUT;                                        // une équipe de 4 persos forts
 const num = x => (typeof x === "number" && isFinite(x) ? x : 0);
 function critF(cc, cd, cdm) { return 1 + Math.min(Math.max(cc, 0), 100) / 100 * ((1 + cd / 100) * cdm - 1); }
-function portee(x) { x = String(x || "equipe"); return x === "equipe" ? 1 : x === "voisins" ? 0.4 : 0.5; }
+// part de l'équipe touchée : toute l'équipe 1, voisins 0,4, un seul perso (lien) 0,25, les invocations 0,3, une famille / un type 0,5
+function portee(x) { x = String(x || "equipe"); return x === "equipe" ? 1 : x === "voisins" ? 0.4 : x.indexOf("perso:") === 0 ? 0.25 : x === "invocations" ? 0.3 : 0.5; }
 
 /* un perso, une mutation, une situation ("un" ou "vagues") */
 function mesurer(p, lettre, contexte) {
@@ -107,7 +108,7 @@ function mesurer(p, lettre, contexte) {
     liste.push(e);
   });
   const attPlus = num(iU ? E.att_un : E.att_vagues);
-  return { degats, ctlFrac, sup, liste, attPlus, partCapa: capa / Math.max(1e-9, degats), partDot: (dot + invoc) * boss / Math.max(1e-9, degats) };
+  return { degats, ctlFrac, sup, liste, attPlus, partCapa: capa / Math.max(1e-9, degats), partDot: (dot + invoc) * boss / Math.max(1e-9, degats), partInv: invoc * boss / Math.max(1e-9, degats) };
 }
 
 const sortie = {}, journal = [], notes = { tour: {}, zones: {}, raid: {}, boss: {} };
@@ -118,7 +119,7 @@ PERSOS_NOTES.forEach(p => {
   const v = {};
   Object.keys(MUTS).forEach(l => {
     const mU = mesurer(p, l, "un"), mV = mesurer(p, l, "vagues");
-    v[l] = { un: mU.degats, vagues: mV.degats, ctlFrac: mV.ctlFrac, supPct: mV.sup, supPctBoss: mU.sup, sU: mU.liste, sV: mV.liste, partCapa1: mU.partCapa, partCapaZ: mV.partCapa,
+    v[l] = { un: mU.degats, vagues: mV.degats, ctlFrac: mV.ctlFrac, supPct: mV.sup, supPctBoss: mU.sup, sU: mU.liste, sV: mV.liste, partInv1: mU.partInv, partInvZ: mV.partInv, partCapa1: mU.partCapa, partCapaZ: mV.partCapa,
       partDot1: mU.partDot, partDotZ: mV.partDot, att1: mU.attPlus, attZ: mV.attPlus };
   });
   MESURES[p.n] = v;
@@ -167,6 +168,10 @@ PERSOS_NOTES.forEach(p => {
     res[M].c = Math.round(vb.ctlFrac * 1000) / 1000;
     const sL = M === "boss" ? vb.sU : vb.sV;
     if (sL.length) res[M].s = sL;
+    // part des dégâts faite par ses invocations (boosts « invocations », ex. Mia) : donnée dans effets_persos.json (invocateur) ou calculée
+    const Ex = EFFETS[p.n] || {};
+    const iv = typeof Ex.invocateur === "number" ? Ex.invocateur : mix(vb.partInv1, vb.partInvZ);
+    if (iv > 0.005) res[M].iv = Math.round(iv * 100) / 100;
   });
   sortie[p.n] = res;
   const g = v.G;

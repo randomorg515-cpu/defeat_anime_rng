@@ -23,6 +23,8 @@ ENTETES = {"User-Agent": "Mozilla/5.0 (fan wiki image fetch)"}
 # persos sans champ « t » dans persos.json, mais qui ont une carte sur le tableau (trouvées par leur nom, 2 décembre 2026).
 # Seulement pour l'image : on ne touche pas à « t » (il sert aussi à « (tier list) » dans la fiche).
 CARTES_EN_PLUS = {
+    # Update 16
+    "Darling": "9JfbuDp7", "Asumi": "yapP7u2P", "Simo (Spiral)": "ndMH5blE", "Simo": "Ru9xBUko", "Mia": "Ciqo5OmQ",
     "4A": "yO0OzpQh", "Blaze": "MvkkeSzz", "Boar": "L476cHss", "Daniel": "tj7fLmdN", "Insect": "KEF4YElL",
     "Love": "2R7V5kvt", "Phantom": "uQbZgZuc", "Snake": "cs5YUfaU", "Sound": "XhxCaWSP", "Thunder": "2s0JrwRH",
     "Tonjira": "GrAkAX4w", "Tonjira (Sun)": "dxbKHqn4", "Tonjira (Water)": "GlxiBZ4l", "Uhato": "kRPPoxqc",
@@ -79,7 +81,7 @@ for p in persos:
 
 # formes temporaires sans carte : l'image de leur forme normale (choix du 2 décembre 2026).
 # Une vraie image posée à la main (ex. snake-marked.webp) passe avant.
-IMAGE_DE_BASE = {"Snake (Marked)": "Snake", "Wind (Marked)": "Wind", "Tonjira (Marked)": "Tonjira (Sun)"}
+IMAGE_DE_BASE = {"Simo (Mecha)": "Simo", "Snake (Marked)": "Snake", "Wind (Marked)": "Wind", "Tonjira (Marked)": "Tonjira (Sun)"}
 for forme, base in IMAGE_DE_BASE.items():
     if forme not in images and base in images:
         images[forme] = images[base]

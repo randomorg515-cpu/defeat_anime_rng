@@ -15,7 +15,7 @@ var ETOILES_MAX = ETOILES.length - 1, ETOILES_NORMALES = 5;
 /* Prix des étoiles (Star-Up et Limit Break) : écran Star-Up du jeu
    (29/11/2026 : 78 prix vérifiés). Passer de s★ à s+1★ coûte floor(5 × (s + 1) × prix de la mutation) Star Shards ;
    Exclusive, Limited et Champion jusqu'à 5★ : floor((3 + 3s) × prix de la mutation) Essence (Champion : Limited Essence).
-   Au-delà de 5★ (étoiles arc-en-ciel), chaque étoile demande d'abord un Limit Break : 1 doublon du perso.
+   Au-delà de 5★ (étoiles arc-en-ciel), chaque étoile demande d'abord un Limit Break : 1 doublon du perso, ou 3 persos de la même rareté (Update 16).
    Prix de la mutation = son PriceMultiplier (MutationDatabase), le même chiffre que ses dégâts. */
 var PRIX_MUT = { none: 1, seraph: 3, genius: 3, honored: 3, angelic: 2.5, blossom: 2.5, astral: 2.5, diamond: 2, gold: 1.5 };
 var ESSENCE_RARETE = { Exclusive: "Exclusive Essence", Limited: "Limited Essence", Champion: "Limited Essence" };
@@ -91,7 +91,8 @@ var SETS = [
   { id: "crimson", nom: "Crimson", haut: "Crimson's Helmet", bas: "Crimson's Armor", rar: "Divine", fr: "Quand il invoque : +10 % de dégâts pendant 10 s (max +30 %)", ou: "Shadow Energy Shop, ou raid Crimson Gate en rang A+", compte: "Non, seulement en combat", combat: 30 },
   { id: "fireman", nom: "Fireman", haut: "Fireman Hat", bas: "Fireman Jacket", rar: "Legendary", fr: "Ses brûlures font +15 % de dégâts", ou: "Craft : Legendary Essence + Blaze", compte: "Non (brûlures)" },
   { id: "rio", nom: "Rio", haut: "Rio's Headband", bas: "Rio's Belt", rar: "Divine", fr: "Ses invocations ont +25 % de PV (recharge 10 s)", ou: "Blood Vial Shop, ou raid Egypt en Hard+", compte: "Non (invocations)" },
-  { id: "streetkid", nom: "Streetkid", haut: "Streetkid's Jacket", bas: "Streetkid's Sandevistan", rar: "Cosmic", fr: "Les buffs qu'il reçoit sont ×1,2", ou: "12,5 % de chance au raid Night City World", compte: "Non (buffs d'alliés)" },
+  { id: "streetkid", nom: "Streetkid", haut: "Streetkid's Jacket", bas: "Streetkid's Sandevistan", rar: "Cosmic", fr: "Les buffs qu'il reçoit sont ×1,2", ou: "25 % de chance par pièce au World Raid Crusher (Night City)", compte: "Non (buffs d'alliés)" },
+  { id: "drillers", nom: "Driller's", haut: "Driller's Jacket", bas: "Driller's Pants", rar: "Cosmic", fr: "Quand une seule attaque touche plus de 10 ennemis : +35 % de dégâts pendant 15 s", ou: "30 % de chance par pièce au World Raid Anti-Spiral", compte: "Non, seulement en combat (attaques qui touchent beaucoup d'ennemis)", combat: 35 },
   { id: "joseph", nom: "Joseph", haut: "Joseph's Hat", bas: "Joseph's Hermit Purple", rar: "Rare", fr: "Ses kills donnent ×1,1 XP et ×1,1 or", ou: "Butin du raid Egypt (Medium)", compte: "Non (XP et or)" }
 ];
 var SET = {}; SETS.forEach(function (s) { SET[s.id] = s; });
@@ -100,7 +101,7 @@ var SPECIAUX = {
   daggers: [{ id: "daggers", nom: "Junwo's Daggers", pour: "Junwo (Monarch)", v: 100, rar: "Cosmic", effet: "Améliore Shadow Servants (recharge 105 s) : invoque Ant et Crimson pendant 35 s, plus 5 soldats de l'ombre.", ou: "Craft : Cosmic Essence + Shadow Soul + The System" }],
   cape: [{ id: "cape", nom: "Choi's Cape", pour: "Choi", v: 175, rar: "Divine", effet: "Flame Annihilation passe à 200 % (recharge 180 s). Ses attaques brûlent (3 × 10 %).", ou: "Craft : Divine Essence + Flaming Soul" }],
   key: [{ id: "key", nom: "Basement Key", pour: "Ereh", v: 175, rar: "Divine", effet: "Ses titans affaiblissent : les ennemis prennent +5 % de dégâts Magiques ou Physiques pendant 5 s.", ou: "Craft : Divine Essence + Research Note" }],
-  wings: [{ id: "wings", nom: "Uwu's Wings", pour: "UwU", v: 350, rar: "Divine", effet: "Rien d'autre que les dégâts.", ou: "Guild Shop : 1500 Guild Coins" }],
+  wings: [{ id: "wings", nom: "Uwu's Wings", pour: "UwU", v: 350, rar: "Champion", effet: "Rien d'autre que les dégâts.", ou: "Guild Shop : 1500 Guild Coins" }],
   mask: [{ id: "mask", nom: "Cifer Mask", pour: "Qiora", v: 750, rar: "Secret", effet: "Segunda Etapa : il se transforme 45 s et ses attaques font 125 %.", ou: "Craft : Secret Essence + Portal" }],
   egg: [
     { id: "egg", nom: "Egg", pour: "Griffon", v: 0, rar: "Secret", haut: true, effet: "Prend la place de la pièce du haut. Gagne 1 sacrifice par ennemi tué avec sa marque. À 1000 sacrifices, il devient le Completed Egg.", ou: "Tour infinie, vagues 150+" },
@@ -108,6 +109,8 @@ var SPECIAUX = {
   ]
 };
 var EPEES = [
+  ["Mecha Spear", "Limitée", "80 000", "Roue des tickets de l'événement Mecha (Update 16)"],
+  ["Hand Drill", "Cosmic", "40 000", "World Raid Anti-Spiral : 30 %, seulement quand Simo tombe aussi. Sert à creuser pour la quête de Simo"],
   ["Blaze Sword", "Limitée", "75 000", "Roue des tickets de l'événement Slayer (Update 14)"],
   ["Skull Blaster", "Limitée", "70 000", "Événement Cyberpunk (Update 12), plus obtenable"],
   ["Stop Sign", "Limitée", "65 000", "Événement Steel Ball Run (Update 9), plus obtenable"],
@@ -137,7 +140,7 @@ var EPEES = [
   ["Reaper Sword", "Common", "197", "¥500"],
   ["Katana", "Common", "147", "¥50"]
 ];
-var SOURCES = { roll: "Invocation", craft: "Craft", robux: "Robux", plus: "Plus obtenable", tour: "Tour infinie", caisse: "Caisse exclusive", raid: "Raid", event: "Événement", forme: "Forme temporaire" };
+var SOURCES = { roll: "Invocation", craft: "Craft", robux: "Robux", plus: "Plus obtenable", tour: "Tour infinie", caisse: "Caisse exclusive", raid: "Raid", event: "Événement", forme: "Forme temporaire", quete: "Quête" };
 var RARETES = ["Common", "Uncommon", "Rare", "Epic", "Legendary", "Mythic", "Secret", "Divine", "Cosmic", "Limited", "Champion", "Exclusive"];
 
 /* ---------------- état + sauvegarde ---------------- */

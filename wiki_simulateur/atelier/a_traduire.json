@@ -1,1 +1,127 @@
-[]
+[
+ {
+  "id": "t1815",
+  "fr": "Derrière tes persos, derrière le pilier.",
+  "ou": "script : imageObjet"
+ },
+ {
+  "id": "t1816",
+  "fr": "Le jeu de base (là où tu arrives)",
+  "ou": "script : imageObjet"
+ },
+ {
+  "id": "t1817",
+  "fr": "À gauche du portail des raids.",
+  "ou": "script : imageObjet"
+ },
+ {
+  "id": "t1818",
+  "fr": "Raid Rio's Mansion (n'importe quelle difficulté)",
+  "ou": "script : imageObjet"
+ },
+ {
+  "id": "t1819",
+  "fr": "Au pilier le plus proche de Rio, de son côté.",
+  "ou": "script : imageObjet"
+ },
+ {
+  "id": "t1820",
+  "fr": "Zone 22 : 11th Ward",
+  "ou": "script : imageObjet"
+ },
+ {
+  "id": "t1821",
+  "fr": "En haut à gauche de la zone.",
+  "ou": "script : imageObjet"
+ },
+ {
+  "id": "t1822",
+  "fr": "Raid Crimson Gate, le portail d'Igris (n'importe quelle difficulté)",
+  "ou": "script : imageObjet"
+ },
+ {
+  "id": "t1823",
+  "fr": "À gauche du boss.",
+  "ou": "script : imageObjet"
+ },
+ {
+  "id": "t1824",
+  "fr": "Zone 3 : Planek",
+  "ou": "script : imageObjet"
+ },
+ {
+  "id": "t1825",
+  "fr": "Dans le coin en haut à droite, derrière l'arbre.",
+  "ou": "script : imageObjet"
+ },
+ {
+  "id": "t1826",
+  "fr": "Zone 23 : Falconia",
+  "ou": "script : imageObjet"
+ },
+ {
+  "id": "t1827",
+  "fr": "Au centre de la carte.",
+  "ou": "script : imageObjet"
+ },
+ {
+  "id": "t1828",
+  "fr": "Raid de guilde (entraînement ou vrai)",
+  "ou": "script : imageObjet"
+ },
+ {
+  "id": "t1829",
+  "fr": "Derrière le support des persos.",
+  "ou": "script : imageObjet"
+ },
+ {
+  "id": "t1830",
+  "fr": "La quête de Simo : où creuser les pièces du Mecha",
+  "ou": "script : blocQueteSimo"
+ },
+ {
+  "id": "t1831",
+  "fr": "Il te faut un Simo et une Hand Drill. Les deux tombent au World Raid Anti-Spiral (30 % chacun ; la Hand Drill seulement si Simo tombe aussi).",
+  "ou": "script : blocQueteSimo"
+ },
+ {
+  "id": "t1832",
+  "fr": "Parle au gamin dans la Plaza : il te donne {n} endroits où creuser, tirés au hasard parmi les {t} du tableau.",
+  "ou": "script : blocQueteSimo"
+ },
+ {
+  "id": "t1833",
+  "fr": "Tiens la Hand Drill en main : elle brille quand tu es à moins de {b} studs d'un de tes endroits, de plus en plus fort quand tu t'approches. À moins de {r} studs, appuie sur {k} pour creuser.",
+  "ou": "script : blocQueteSimo"
+ },
+ {
+  "id": "t1834",
+  "fr": "Chaque endroit donne une pièce : {liste}. Avec les {n}, retourne voir le gamin et lie-les à un Simo : il devient Simo (Mecha).",
+  "ou": "script : blocQueteSimo"
+ },
+ {
+  "id": "t1835",
+  "fr": "Fais combattre Simo (Mecha) pour charger les 4 barres du Mecha (objectifs du jeu : {b}).",
+  "ou": "script : blocQueteSimo"
+ },
+ {
+  "id": "t1836",
+  "fr": "Quand le Mecha est chargé, fais-lui taper l'Anti-Spiral au World Raid : il devient Simo (Spiral).",
+  "ou": "script : blocQueteSimo"
+ },
+ {
+  "id": "t1837",
+  "fr": "Où",
+  "ou": "script : blocQueteSimo"
+ },
+ {
+  "id": "t1838",
+  "fr": "Endroit exact",
+  "ou": "script : blocQueteSimo"
+ },
+ {
+  "id": "t1839",
+  "fr": "Tes endroits ne sont pas les mêmes que ceux des autres joueurs. Si ta Hand Drill reste éteinte à un endroit du tableau, ce n'est pas un des tiens (le jeu dit « Your drill feels no spiral energy here »). Le gamin peut tout recommencer : la foreuse montre alors de nouveaux endroits, et tu gardes les pièces déjà trouvées.",
+  "ou": "script : blocQueteSimo"
+ }
+]

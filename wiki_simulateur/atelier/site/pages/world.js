@@ -70,6 +70,18 @@ function rendreWorldRaid() {
     "<li>" + T("Toutes les {s}, il tire des roquettes sur {n} de tes persos : ils sont étourdis {e}.", { s: secondes(w.roquettes[0]), n: w.roquettes[1], e: secondes(w.roquettes[2]) }) + "</li>" +
     "<li>" + T("Un seul coup ne peut pas lui enlever plus de {x} de ses PV.", { x: pct(w.coup_max * 100) }) + "</li>" +
     "</ul><h4>" + T("Butin") + '</h4><ul class="liste-courte">' + w.drops.map(recompense).join("") + "</ul>";
+  // Update 16 : les World Raids alternent (Anti-Spiral, puis Crusher)
+  el("monde-wr-rotation").textContent = (w.rotation || []).length > 1 ? T("Les World Raids alternent : {liste}, chacun à son tour, toutes les {t}.", { liste: w.rotation.join(", "), t: duree(w.toutes) }) : "";
+  el("monde-worldraid-autres").innerHTML = (w.autres || []).map(function (b) {
+    var a = b.attaque || {};
+    return "<h4>" + esc(b.boss) + '</h4><ul class="etapes">' +
+      "<li>" + T("Il a {pv} PV et tu as {d} pour le battre.", { pv: fmt(b.pv), d: duree(b.duree) }) + "</li>" +
+      (a.toutes ? "<li>" + T("Toutes les {s}, il frappe le sol : la moitié de tes persos sont étourdis {e} et réduits au silence {c} (plus de capacité).", { s: secondes(a.toutes), e: secondes(a.stun), c: secondes(a.silence) }) + "</li>" : "") +
+      "</ul><h5>" + T("Récompenses sûres") + '</h5><ul class="liste-courte">' + b.garanti.map(recompense).join("") + "</ul>" +
+      "<h5>" + T("Butin") + '</h5><ul class="liste-courte">' + b.drops.map(function (x) {
+        return recompense(x).replace("</li>", (x.avec ? ' <span class="aide">' + esc(T("(seulement si {n} tombe aussi)", { n: x.avec })) + "</span>" : "") + "</li>");
+      }).join("") + "</ul>";
+  }).join("");
 }
 
 function rendreTour() {
@@ -91,6 +103,25 @@ function rendreSaison() {
     '<p class="aide">' + T("Toutes les vagues, les évolutions dans la tour et la team à poser sont sur les pages Persos et Team.") + "</p>";
 }
 
+/* Bounty Board (Update 16, remplace les défis) */
+var TACHES_BOUNTY = {
+  ZoneKills: N("Battre {n} ennemis dans une zone"), ZoneElites: N("Battre {n} élites dans une zone"), ZoneBosses: N("Battre {n} boss dans une zone"),
+  Rolls: N("Faire {n} rolls"), TowerWaves: N("Finir {n} vagues de la Tour infinie"), ElementTower: N("Finir {n} étages d'une Element Tower"),
+  RaidWins: N("Gagner {n} raids"), PortalWins: N("Finir {n} portails (il faut une clé)")
+};
+function rendreBounty() {
+  var b = JEU.bounty; if (!b || !b.raretes) { el("monde-bounty").innerHTML = ""; return; }
+  var total = b.raretes.reduce(function (s, r) { return s + r.poids; }, 0);
+  el("monde-bounty").innerHTML = '<ul class="etapes">' +
+    "<li>" + T("{n} primes par jour, plus {b} Bounty Coins si tu les finis toutes.", { n: b.par_jour, b: b.bonus_tout }) + "</li></ul>" +
+    '<div class="tableau"><table><thead><tr><th>' + T("Rareté de la prime") + "</th><th>" + T("Chance") + "</th><th>" + T("Tâches") + "</th><th>" + T("Bounty Coins") + "</th></tr></thead><tbody>" +
+    b.raretes.map(function (r) { return "<tr><td>" + rarChip(r.n) + '</td><td class="num">' + pct(100 * r.poids / total) + '</td><td class="num">' + r.taches + '</td><td class="num">' + r.pieces + "</td></tr>"; }).join("") +
+    "</tbody></table></div><h4>" + T("Les tâches possibles") + '</h4><ul class="liste-courte">' +
+    b.taches.map(function (t) { return "<li>" + esc(T(TACHES_BOUNTY[t.id] || t.txt, { n: (t.cibles || []).map(nb).join(" / ") })) + "</li>"; }).join("") +
+    "</ul><h4>" + T("Boutique du Bounty Board") + '</h4><div class="tableau"><table><thead><tr><th>' + T("Objet") + "</th><th>" + T("Prix") + "</th><th>" + T("Limite") + "</th></tr></thead><tbody>" +
+    b.boutique.map(function (x) { return "<tr><td>" + nomObjetMonde(x.n) + (x.nb > 1 ? " ×" + x.nb : "") + '</td><td class="num">' + nb(x.prix) + '</td><td class="num">' + (x.limite == null ? "∞" : nb(x.limite)) + "</td></tr>"; }).join("") +
+    "</tbody></table></div>";
+}
 function rendreDefis() {
   var groupe = { Light: N("légers"), Medium: N("moyens"), Heavy: N("forts") };
   el("monde-defis").innerHTML = (JEU.defis || []).map(function (d) {
@@ -106,7 +137,7 @@ function rendreQuetes() {
   var quand = { Daily: N("Chaque jour"), Regular: N("Toujours"), Event: N("Événement") };
   el("monde-quetes").innerHTML = (JEU.quetes || []).map(function (q) {
     return "<tr><td>" + esc(texteJeu(q.txt)) + "</td><td>" + T(quand[q.tier] || q.tier) + '</td><td class="num">' + nb(q.rec) + "</td></tr>";
-  }).join("") + '<tr><td colspan="3" class="aide">' + T("Les quêtes d'événement donnent la monnaie de l'événement (Slayer Coins).") + "</td></tr>";
+  }).join("") + '<tr><td colspan="3" class="aide">' + T("Les quêtes d'événement donnent la monnaie de l'événement ({m}).", { m: esc((JEU.boutiques && JEU.boutiques.evenement && JEU.boutiques.evenement.monnaie) || "Mecha Coins") }) + "</td></tr>";
 }
 
 function rendreQuotidien() {
@@ -139,4 +170,4 @@ function rendreTourInfinie() {
 el("vue-monde").addEventListener("click", function (e) { var t = e.target.closest("[data-fiche]"); if (t) ouvrirFiche(t.getAttribute("data-fiche")); });
 
 /* rendu de la page (appelé par commun/js/9_demarrage.js) */
-function rendreCettePage() { rendreCodes(); rendreZones(); rendreRaids(); rendreWorldRaid(); rendreTour(); rendreSaison(); rendreDefis(); rendreQuetes(); rendreQuotidien(); rendreJoursElement(); rendreTourInfinie(); }
+function rendreCettePage() { rendreCodes(); rendreZones(); rendreRaids(); rendreWorldRaid(); rendreTour(); rendreSaison(); rendreBounty(); rendreQuetes(); rendreQuotidien(); rendreJoursElement(); rendreTourInfinie(); }

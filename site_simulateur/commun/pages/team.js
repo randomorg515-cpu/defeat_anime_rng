@@ -84,9 +84,10 @@ function rendreModes() {
 }
 function rendreSlot(b, i, n, ligne) {
   var fl = '<span class="slot-fleches"><button type="button" data-act="gauche" aria-label="' + esc(T("Déplacer à gauche")) + '"' + (i === 0 ? " disabled" : "") + '>←</button><button type="button" data-act="droite" aria-label="' + esc(T("Déplacer à droite")) + '"' + (i === n - 1 ? " disabled" : "") + '>→</button>' + (b ? '<button type="button" data-act="vider" aria-label="' + esc(T("Retirer ce perso")) + '">✕</button>' : "") + "</span>";
-  // les persos déjà posés à une autre place sont grisés : dans le jeu, on ne peut pas poser 2 fois le même perso
-  var opts = optionsPersos();
-  nomsPoses.forEach(function (nom, j) { if (nom && j !== i && (!b || nom !== b.perso)) opts = opts.split('value="' + esc(nom) + '"').join('value="' + esc(nom) + '" disabled'); });
+  // grisés : les persos déjà posés le maximum de fois (3, chacun avec une mutation différente ; Meeku et Tote : 1)
+  var opts = optionsPersos(), compte = {};
+  nomsPoses.forEach(function (nom, j) { if (nom && j !== i) compte[nom] = (compte[nom] || 0) + 1; });
+  Object.keys(compte).forEach(function (nom) { if (compte[nom] >= maxPoses(nom) && (!b || nom !== b.perso)) opts = opts.split('value="' + esc(nom) + '"').join('value="' + esc(nom) + '" disabled'); });
   var tete = '<div class="slot-tete"><span class="slot-num">' + (i + 1) + '</span><select data-champ="perso" aria-label="' + esc(T("Perso de la place {n}", { n: i + 1 })) + '"><option value="">' + esc(T("— Place vide —")) + "</option>" + opts.replace('value="' + (b ? esc(b.perso) : "\u0000") + '"', 'value="' + (b ? esc(b.perso) : "") + '" selected') + "</select>" + fl + "</div>";
   if (!b) return '<div class="slot vide-slot" data-slot="' + i + '">' + tete + "</div>";
   var p = ligne.p, r = ligne.avec, s = ligne.seul;
@@ -139,7 +140,7 @@ function rendreTeam() {
   nomsPoses = team.map(function (b) { return b ? b.perso : ""; });
   var doubles = doublesDe(team);
   el("team-double").hidden = !doubles.length;
-  el("team-double").textContent = doubles.length ? T("En double : {liste}. Dans le jeu, on ne peut poser chaque perso qu'une fois : enlève les doubles.", { liste: doubles.join(", ") }) : "";
+  el("team-double").textContent = doubles.length ? T("{liste} : dans le jeu, tu peux poser jusqu'à 3 fois le même perso, mais chaque exemplaire doit avoir une mutation différente (et pas « Aucune »). Meeku et Tote : une seule fois.", { liste: doubles.join(", ") }) : "";
   var poses = team.filter(Boolean).length;
   el("team-titre").textContent = T("DPS de la team · {mode}", { mode: T(MODE[etat.modeTeam].nom) });
   el("team-dps").textContent = fmt(res.total);
@@ -222,7 +223,16 @@ el("team-slots").addEventListener("change", function (e) {
   majTeam(function (t) {
     if (champ === "perso") {
       if (!v) { t[i] = null; return; }
-      if (t.slice(0, placesMode(etat.modeTeam)).some(function (x, j) { return x && j !== i && x.perso === v; })) { window.alert(T("Ce perso est déjà dans la team : dans le jeu, on ne peut pas poser 2 fois le même perso.")); return; }
+      var autres = t.slice(0, placesMode(etat.modeTeam)).filter(function (x, j) { return x && j !== i && x.perso === v; });
+      if (autres.length >= maxPoses(v)) { window.alert(T("Ce perso est déjà posé le nombre de fois maximum : 3 fois (chacun avec une mutation différente), ou 1 fois pour Meeku et Tote.")); return; }
+      if (autres.length) {
+        // un exemplaire de plus : il prend une mutation que les autres n'ont pas (la meilleure du mode d'abord)
+        var prises = autres.map(function (x) { return x.mut; }), nb2 = buildConseil(v, objectifCourant());
+        var ordre = ((tierDe(PAR_NOM[v], objectifCourant()) || {}).o || "GSH").split("").map(function (l) { return LETTRES_MUT[l]; }).concat(MUTATIONS.map(function (m) { return m.id; }));
+        nb2.mut = ordre.filter(function (m) { return m !== "none" && prises.indexOf(m) < 0 && MUT[m]; })[0] || nb2.mut;
+        t[i] = normaliser(nb2);
+        return;
+      }
       if (t[i]) { var nb = normaliser(Object.assign({}, t[i], { perso: v })); if (!specialDe(PAR_NOM[v], nb.special)) nb.special = ""; t[i] = nb; }
       else t[i] = buildChoisi(v);
       return;
@@ -282,7 +292,7 @@ function rendreSoutiens() {
   for (var i = 0; i < n; i++) if (!t[i]) libre = true;
   el("team-soutiens").innerHTML = SOUTIENS.map(function (x) {
     var pose = t.slice(0, n).some(function (b) { return b && b.perso === x.de; });
-    var cible = x.cible === "M" ? T("persos Magiques") : x.cible === "P" ? T("persos Physiques") : x.cible ? T("persos {tag}", { tag: x.cible }) : x.voisin ? (x.voisin === true ? T("ses 2 voisins") : T("alliés à {n} cases", { n: x.voisin })) : T("toute la team");
+    var cible = x.cible === "invoc" ? T("persos qui invoquent") : x.cible === "M" ? T("persos Magiques") : x.cible === "P" ? T("persos Physiques") : x.cible ? T("persos {tag}", { tag: x.cible }) : x.voisin ? (x.voisin === true ? T("ses 2 voisins") : T("alliés à {n} cases", { n: x.voisin })) : T("toute la team");
     return '<div class="soutien"><div class="soutien-tete">' + (PAR_NOM[x.de] ? imageNom(x.de, "ico") + '<button type="button" class="btn lien" data-fiche="' + esc(x.de) + '">' + esc(x.de) + "</button>" : "<b>" + esc(x.de) + "</b>") +
       '<span class="chip">' + esc(cible) + "</span>" + (x.capa ? '<span class="chip">' + T("capacité") + "</span>" : '<span class="chip bon">' + T("toujours") + "</span>") + "</div>" +
       '<p class="aide">' + esc(T(x.txt)) + "</p>" +

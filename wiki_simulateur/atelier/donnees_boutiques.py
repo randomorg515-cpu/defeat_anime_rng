@@ -63,6 +63,11 @@ sortie["guilde"] = {
     "classement": [{"pct": r["MaxPercent"], "coins": sum(x["Amount"] for x in r["Rewards"] if x["Name"] == "Guild Coins")} for r in g["RAID_REWARD_TIERS"]],
     "boutique": [{"n": s["ItemName"], "prix": s["Price"], "nb": s.get("Amount", 1), "semaine": s.get("WeeklyLimit")} for s in g["SHOP"]],
 }
+# Update 16 : modificateurs du Raid de guilde, qui changent chaque semaine (GuildRaidModifiers)
+if os.path.exists(os.path.join(JEU, "GuildRaidModifiers.json")):
+    gm = db("GuildRaidModifiers")
+    sortie["guilde"]["modifs"] = [{"n": m["Name"], "txt": m["Text"], "bon": bool(m.get("Good"))} for m in gm.get("MODIFIERS", [])]
+    sortie["guilde"]["enrage_max"] = gm.get("ENRAGE_CAP_PERCENT")
 
 # ---- boutique des trophées ----
 t = db("TrophyShopDatabase")

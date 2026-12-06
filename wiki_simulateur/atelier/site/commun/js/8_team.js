@@ -75,9 +75,20 @@ function meilleurExemplaire(nom) {
   return best;
 }
 /* les persos posés en double dans une team (dans le jeu, chaque perso ne peut être posé qu'une fois) */
+/* Update 16 : on peut poser jusqu'à 3 fois le même perso, si chaque exemplaire a une mutation DIFFÉRENTE
+   (un exemplaire sans mutation ne compte pas : il ne peut pas être doublé). Meeku et Tote : une seule fois. */
+var MAX_MEME_PERSO = 3;
+var UNE_SEULE_POSE = { "Meeku": true, "Tote": true }; // « Only 1 Placement » dans leur texte du jeu
+function maxPoses(nom) { return UNE_SEULE_POSE[nom] ? 1 : MAX_MEME_PERSO; }
+/* les persos posés plusieurs fois alors que le jeu ne le permet pas */
 function doublesDe(team) {
-  var vus = {}, d = [];
-  team.forEach(function (b) { if (!b) return; if (vus[b.perso] && d.indexOf(b.perso) < 0) d.push(b.perso); vus[b.perso] = 1; });
+  var par = {}, d = [];
+  team.forEach(function (b) { if (b) (par[b.perso] = par[b.perso] || []).push(b.mut || "none"); });
+  Object.keys(par).forEach(function (n) {
+    var muts = par[n]; if (muts.length < 2) return;
+    var distinctes = muts.filter(function (m, i) { return muts.indexOf(m) === i; }).length === muts.length;
+    if (muts.length > maxPoses(n) || !distinctes || muts.indexOf("none") >= 0) d.push(n);
+  });
   return d;
 }
 function persosDispo() { return PERSOS.filter(function (p) { return p.d > 0 && (!filtreMesPersos() || jeLAi(p.n)); }); }
@@ -147,6 +158,7 @@ function noteTeam(team, M, approx) {
     if (portee.indexOf("tag:") === 0) return autres.filter(function (y) { return (y.p.tags || []).indexOf(portee.slice(4)) >= 0; });
     if (portee.indexOf("el:") === 0) return autres.filter(function (y) { return y.p.el === portee.slice(3); });
     if (portee.indexOf("perso:") === 0) return autres.filter(function (y) { return y.p.n === portee.slice(6); });
+    if (portee === "invocations") return autres.filter(function (y) { return y.c && y.c.iv > 0; }); // persos qui font leurs dégâts avec des invocations
     if (portee === "voisins") {
       if (approx) return autres.slice().sort(function (a, b) { return b.d - a.d; }).slice(0, 2);
       var k = PORTEE_VOISINS[x.p.n] || 1;
@@ -167,7 +179,8 @@ function noteTeam(team, M, approx) {
       if (!v) return;
       cibles(x, e[2]).forEach(function (y) {
         if (IMMUNISES[y.p.n]) return;
-        if (e[0] === "ampli") y.ampli = Math.max(y.ampli, v); else y.boost += v * (POIDS_BOOST[e[0]] || 0.5);
+        var part = e[2] === "invocations" ? y.c.iv : 1; // un boost d'invocations ne touche que la part faite par ses invocations
+        if (e[0] === "ampli") y.ampli = Math.max(y.ampli, v * part); else y.boost += v * (POIDS_BOOST[e[0]] || 0.5) * part;
       });
     });
   });
@@ -187,12 +200,26 @@ function noteTeam(team, M, approx) {
    et on essaie d'échanger les places tant que la note monte (boosts entre voisins). */
 function teamConseillee(mode, n, M) {
   M = M || OBJECTIF_DEFAUT[mode] || "raid";
-  // un candidat par perso : dans le jeu, on ne peut pas poser 2 fois le même perso.
-  // Avec « Seulement mes persos », c'est ton meilleur exemplaire de ce perso (buildChoisi).
-  var cands = [];
+  // les candidats : jusqu'à 3 exemplaires par perso, chacun avec une mutation différente (règle du jeu, Update 16).
+  // Sans « Seulement mes persos » : les 3 meilleures mutations du mode. Avec : tes exemplaires (le meilleur par mutation).
+  var cands = [], mien = filtreMesPersos();
   persosDispo().forEach(function (p) {
     if (!tierDe(p, M) || p.so === "forme") return;
-    cands.push({ p: p, b: buildConseil(p.n, M) });
+    var max = maxPoses(p.n), builds = [];
+    if (mien && jeLAi(p.n)) {
+      var ex = exemplaires(p.n), parMut = {};
+      ex.forEach(function (x, k) {
+        if (x.m === "none") return;
+        var b = buildMien(p.n, k), v = calc(p, b, { equipe: true }).dps;
+        if (!parMut[x.m] || v > parMut[x.m].v) parMut[x.m] = { b: b, v: v };
+      });
+      var l = Object.keys(parMut).map(function (m) { return parMut[m]; }).sort(function (a, b) { return b.v - a.v; });
+      builds = l.length >= 2 ? l.slice(0, max).map(function (x) { return x.b; }) : [buildConseil(p.n, M)];
+    } else {
+      var ordre = (tierDe(p, M).o || "G").split("").map(function (lettre) { return LETTRES_MUT[lettre]; });
+      builds = ordre.slice(0, max).map(function (m) { var b = buildConseil(p.n, M); b.mut = m; return b; });
+    }
+    builds.forEach(function (b) { cands.push({ p: p, b: b }); });
   });
   var choisis = [];
   while (choisis.length < n) {

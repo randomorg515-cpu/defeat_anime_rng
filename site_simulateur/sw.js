@@ -2,7 +2,7 @@
    Toujours le réseau d'abord, pour avoir la dernière version ; le cache seulement quand le réseau ne répond pas.
    construire.py remplit VERSION (change à chaque nouvelle version du site) et BASE (fichiers gardés dès l'installation). */
 "use strict";
-var CACHE = "dar-ceb47d646155";
+var CACHE = "dar-90205daeabc3";
 var BASE = ["./", "index.html", "manifest.webmanifest", "commun/icone-180.png", "commun/icone-192.png", "commun/icone-512.png", "commun/icone-maskable-512.png", "commun/style.css", "commun/js/1_langue.js", "commun/js/2_regles.js", "commun/js/3_calcul.js", "commun/js/4_interface.js", "commun/js/5_fiche.js", "commun/js/6_boosts.js", "commun/js/7_partage.js", "commun/js/8_recherche.js", "commun/js/8_team.js", "commun/js/9_demarrage.js", "commun/pages/boutiques.js", "commun/pages/collection.js", "commun/pages/gameplay.js", "commun/pages/gear.js", "commun/pages/index.js", "commun/pages/mutations.js", "commun/pages/news.js", "commun/pages/prestige.js", "commun/pages/team.js", "commun/pages/tierlist.js", "commun/pages/tiers.js", "commun/pages/traits.js", "commun/pages/tree.js", "commun/pages/units.js", "commun/pages/valeurs.js", "commun/pages/world.js", "donnees/jeu.js", "donnees/persos.js"];
 
 self.addEventListener("install", function (e) {

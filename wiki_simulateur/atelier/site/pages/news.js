@@ -1,6 +1,7 @@
 "use strict";
 /* ---------------- nouveautés : le texte est dans la page ; ici, la liste des nouveaux persos de chaque update (avec leur fiche) ---------------- */
 var NOUVEAUX_PERSOS = {
+  "nouv-persos-16": ["Darling", "Asumi", "Mia", "Simo", "Simo (Mecha)", "Simo (Spiral)"],
   "nouv-persos-15": ["4A", "Uhato", "Love", "Phantom", "Vincent", "Daniel"],
   "nouv-persos": ["Boar", "Snake", "Snake (Marked)", "Blaze", "Wind", "Wind (Marked)", "Insect", "Tonjira", "Tonjira (Water)", "Tonjira (Sun)", "Tonjira (Marked)", "Sound", "Thunder"]
 };

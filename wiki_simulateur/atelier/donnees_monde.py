@@ -92,6 +92,19 @@ world_raid = {"boss": unite(WR.get("BOSS_NAME", "")), "toutes": WR.get("INTERVAL
               "resiste": WR.get("RESIST_DAMAGE_PERCENT"), "faiblesse": WR.get("WEAKNESS_DAMAGE_PERCENT"), "pv": WR.get("FIXED_HP"),
               "pv_joueur": WR.get("HP_PER_PLAYER"), "coup_max": WR.get("MAX_HIT_FRACTION"), "roquettes": [WR.get("ROCKET_INTERVAL_SECONDS"), WR.get("ROCKET_TARGETS"), WR.get("ROCKET_STUN_SECONDS")],
               "drops": [recompense(x) for x in WR.get("DROPS", [])]}
+# Update 16 : d'autres boss (BOSSES), qui alternent avec Crusher (SCHEDULE_ROTATION)
+NOMS_BOSS_WR = {"Crusher": world_raid["boss"]}
+world_raid["autres"] = []
+for cle, b in (WR.get("BOSSES") or {}).items():
+    NOMS_BOSS_WR[cle] = b.get("BOSS_NAME") or cle
+    world_raid["autres"].append({
+        "boss": b.get("BOSS_NAME") or cle, "duree": b.get("TIME_LIMIT_SECONDS"), "pv": b.get("FIXED_HP"), "esquive": b.get("DODGE_PERCENT"),
+        "attaque": {"toutes": b.get("ATTACK_INTERVAL_SECONDS"), "stun": b.get("SLAM_STUN_SECONDS"), "part": b.get("SLAM_STUN_FRACTION"), "silence": b.get("SLAM_SILENCE_SECONDS")},
+        "garanti": [{"type": "Money", "nb": g.get("Amount")} if g.get("Kind") == "Gold" else {"type": "Item", "n": objet(g.get("Item") or g.get("Name")), "min": g.get("Min"), "max": g.get("Max")}
+                    for g in b.get("GUARANTEED", [])],
+        "drops": [dict(recompense(x), **({"avec": unite(x["With"])} if x.get("With") else {})) for x in b.get("DROPS", [])],
+    })
+world_raid["rotation"] = [NOMS_BOSS_WR.get(k, k) for k in (WR.get("SCHEDULE_ROTATION") or [])]
 
 # ---------------- tours ----------------
 ET = db("ElementTowerConfig")
@@ -107,8 +120,28 @@ saison = {"jours": TB.get("SEASON_DAYS"), "persos": [unite(x["Unit"]) for x in T
 # seulement les persos qui sont sur le site (Daniel et Rude, persos des saisons de la tour, n'y sont pas : choix de l'équipe)
 saison["persos"] = [n for n in saison["persos"] if n in PERSOS.values()]
 
+# Update 16 : la quête de Simo (où creuser, pièces du Mecha, barres) : SimonQuestConfig
+quete_simo = {}
+if os.path.exists(os.path.join(JEU, "SimonQuestConfig.json")):
+    SQ = db("SimonQuestConfig")
+    quete_simo = {
+        "sites": [{"lieu": x.get("Place"), "type": x.get("Kind"), "zone": x.get("Zone"), "en": x.get("Where")} for x in SQ.get("SITES", [])],
+        "par_partie": SQ.get("SITES_PER_RUN"), "pieces": SQ.get("PARTS", []), "barres": [[b, (SQ.get("GOALS") or {}).get(b)] for b in SQ.get("BARS", [])],
+        "creuser": SQ.get("DIG_RADIUS"), "brille": SQ.get("GLOW_RANGE"), "touche": str(SQ.get("DIG_KEY", "")).split(".")[-1].strip(">"),
+    }
 # ---------------- défis, quêtes, cadeaux, codes ----------------
 CH = db("ChallengeDatabase")
+# Update 16 : les défis sont remplacés par le Bounty Board (BountyDatabase)
+BO = db("BountyDatabase") if os.path.exists(os.path.join(JEU, "BountyDatabase.json")) else {}
+bounty = {}
+if BO:
+    bounty = {
+        "par_jour": BO.get("BOUNTIES_PER_DAY"), "bonus_tout": BO.get("ALL_DONE_BONUS"), "monnaie": objet(BO.get("COIN_ITEM", "")),
+        "raretes": [{"n": r["Name"], "poids": r["Weight"], "taches": r["Tasks"], "pieces": r["Coins"]} for r in BO.get("RARITIES", [])],
+        "taches": [{"id": k, "txt": BO["TASKS"][k].get("Text"), "cibles": BO["TASKS"][k].get("Targets"), "ou": BO["TASKS"][k].get("Where") or BO["TASKS"][k].get("Go")}
+                   for k in BO.get("TASK_ORDER", []) if k in (BO.get("TASKS") or {})],
+        "boutique": [{"n": objet(x["Name"]), "nb": x.get("Amount", 1), "prix": x["Cost"], "limite": None if x.get("Limit") == "inf" else x.get("Limit")} for x in BO.get("SHOP", [])],
+    }
 
 
 def rec_defi(r):
@@ -257,7 +290,7 @@ gameplay = {
 }
 
 sortie = {"zones": zones, "raids": raids, "boutique_raids": boutique, "world_raid": world_raid, "tour_element": tour_element, "saison_tour": saison,
-          "defis": defis, "malus": malus, "quetes": quetes, "quotidien": quotidien, "codes": codes, "objets": objets, "craft": craft,
+          "defis": defis, "malus": malus, "bounty": bounty, "quete_simo": quete_simo, "quetes": quetes, "quotidien": quotidien, "codes": codes, "objets": objets, "craft": craft,
           "evolutions": evolutions, "gameplay": gameplay}
 json.dump(sortie, open(os.path.join(ICI, "monde.json"), "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
 print(len(zones), "zones ·", len(raids), "raids ·", len(objets), "objets ·", len(evolutions), "évolutions ·", len(effets), "effets ·", len(codes), "codes actifs ·",

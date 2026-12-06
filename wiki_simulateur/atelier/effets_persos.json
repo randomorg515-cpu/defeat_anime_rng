@@ -3501,5 +3501,202 @@
    }
   ],
   "notes": "Forme temporaire : décrit dans sa forme (Slayer Mark : +20 % dégâts, +20 % crit, +20 % dégâts crit). Capacité : 200 % + Laceration 10 × 10 % (peut critiquer), zone (~4 ennemis en vagues). Synergie Mysterious Marking (Hunter Mark) : ses attaques posent 2 Laceration à 25 % (+50, peuvent critiquer). Marechi Blood : les ennemis qui l'attaquent sont étourdis 2 s (rare, petite valeur)."
+ },
+ {
+  "n": "Simo",
+  "soi_un": {
+   "dmg": -100
+  },
+  "soi_vagues": {
+   "dmg": -100
+  },
+  "capa": {
+   "declencheur": "aucun",
+   "un": 0,
+   "vagues": 0
+  },
+  "notes": "Il ne combat pas tant qu'il n'a pas son Mecha (No Mecha Yet) : il sert seulement à faire la quête qui le transforme en Simo (Mecha), puis en Simo (Spiral)."
+ },
+ {
+  "n": "Simo (Mecha)",
+  "att_un": 3,
+  "att_vagues": 3,
+  "att_crit": true,
+  "soi_un": {
+   "boss": 15
+  },
+  "soi_vagues": {},
+  "capa": {
+   "declencheur": "recharge",
+   "un": 200,
+   "vagues": 600,
+   "crit": true
+  },
+  "notes": "Il pilote son Mecha (touches Z, X, C : leurs dégâts en plus ne sont pas comptés, ils dépendent du joueur). +15 % aux boss quand un boss est sur la carte ; toutes les 3 attaques +10 % (≈ +3 %). Mecha Impact : 200 % en ligne (≈ 3 ennemis en vagues)."
+ },
+ {
+  "n": "Simo (Spiral)",
+  "att_un": 45,
+  "att_vagues": 90,
+  "att_crit": true,
+  "invocateur": 0,
+  "soi_un": {
+   "dmg": 20,
+   "vit": 10,
+   "boss": 25
+  },
+  "soi_vagues": {
+   "dmg": 20,
+   "vit": 10
+  },
+  "capa": {
+   "declencheur": "recharge",
+   "un": 2000,
+   "vagues": 3100,
+   "crit": true
+  },
+  "ctl": [
+   {
+    "type": "stun",
+    "s": 2,
+    "zone": "cible",
+    "source": "capa",
+    "boss": false
+   },
+   {
+    "type": "stun",
+    "s": 3,
+    "zone": "cible",
+    "source": "attaques",
+    "n": 12,
+    "boss": false
+   }
+  ],
+  "notes": "Toutes les 3 attaques : +20 % de dégâts, +25 % aux boss et 5 saignements à 15 % (≈ +40 % par attaque contre un boss, +32 % en vagues) ; touches Z / X / C du joueur comptées à peu près (+10 % contre un boss, +60 % en vagues avec les coups en ligne et les brûlures). Super Drill Core (jusqu'à +50 % aux boss après 10 boss tués) : pas compté contre un boss seul qui ne meurt pas. Giga Drill Break : 1000 % ×2 sur un boss ; en vagues 1000 % + 300 % à ~7 autres. Lien avec Mia compté (+20 % de dégâts, +10 % de vitesse, +25 % aux boss)."
+ },
+ {
+  "n": "Mia",
+  "soi_un": {
+   "dmg": -100
+  },
+  "soi_vagues": {
+   "dmg": -100
+  },
+  "capa": {
+   "declencheur": "recharge",
+   "un": 0,
+   "vagues": 0
+  },
+  "soutien": [
+   {
+    "stat": "dmg",
+    "val": 15,
+    "portee": "invocations",
+    "source": "toujours",
+    "un": true,
+    "vagues": true
+   },
+   {
+    "stat": "vit",
+    "val": 15,
+    "portee": "invocations",
+    "source": "toujours",
+    "un": true,
+    "vagues": true
+   },
+   {
+    "stat": "dmg",
+    "val": 20,
+    "portee": "invocations",
+    "source": "capa",
+    "dur": 10,
+    "un": true,
+    "vagues": true
+   },
+   {
+    "stat": "vit",
+    "val": 20,
+    "portee": "invocations",
+    "source": "capa",
+    "dur": 10,
+    "un": true,
+    "vagues": true
+   },
+   {
+    "stat": "dmg",
+    "val": 20,
+    "portee": "perso:Simo (Spiral)",
+    "source": "toujours",
+    "un": true,
+    "vagues": true,
+    "si": "perso:Simo (Spiral)"
+   },
+   {
+    "stat": "vit",
+    "val": 10,
+    "portee": "perso:Simo (Spiral)",
+    "source": "toujours",
+    "un": true,
+    "vagues": true,
+    "si": "perso:Simo (Spiral)"
+   },
+   {
+    "stat": "boss",
+    "val": 25,
+    "portee": "perso:Simo (Spiral)",
+    "source": "toujours",
+    "un": true,
+    "vagues": false,
+    "si": "perso:Simo (Spiral)"
+   }
+  ],
+  "notes": "Elle n'attaque pas. Spiral Power : +15 % de dégâts et de vitesse à 3 invocations alliées (toutes, s'il y en a 3 ou moins). Sa capacité les monte à +35 % pendant 10 s pour toutes les invocations (ne s'additionne pas avec Spiral Power : +20 % de plus). Lien avec Simo (Spiral) : son Mecha a +20 % de dégâts, +10 % de vitesse, +25 % aux boss."
+ },
+ {
+  "n": "Asumi",
+  "att_un": 119,
+  "att_vagues": 220,
+  "att_crit": true,
+  "invocateur": 1,
+  "soi_un": {
+   "dmg": -25,
+   "cc": 90
+  },
+  "soi_vagues": {
+   "dmg": -25,
+   "cc": -20
+  },
+  "capa": {
+   "declencheur": "recharge",
+   "un": 0,
+   "vagues": 0,
+   "soi": {
+    "cc": 50,
+    "cd": 100,
+    "dur": 20
+   }
+  },
+  "notes": "Elle n'attaque pas : Ignis-02 est là 45 s sur 60 (−25 %). Il frappe 2 fois par attaque (+100 %, petite zone en vagues) et à 3★ poignarde toutes les 5 attaques (3 Laceration à 30 % qui critent : +19 %). Il commence à 0 % de crit, puis +10 % tous les 10 coups sur le même ennemi : contre un boss il crit tout le temps, en vagues presque jamais (supposé −20 % de crit chance). Beast Mode : +50 % de crit chance et +100 % de dégâts crit pendant 20 s (recharge 180 s)."
+ },
+ {
+  "n": "Darling",
+  "att_un": 19,
+  "att_vagues": 110,
+  "att_crit": true,
+  "invocateur": 1,
+  "soi_un": {
+   "dmg": 20,
+   "vit": 10
+  },
+  "soi_vagues": {
+   "dmg": 20,
+   "vit": -2
+  },
+  "capa": {
+   "declencheur": "aucun",
+   "un": 0,
+   "vagues": 0
+  },
+  "notes": "Elle n'attaque pas : Rosaline (là tout le temps) copie ses dégâts, sa vitesse et ses crits, et charge en ligne (en vagues ≈ +90 % avec les ennemis transpercés). Synchronization supposée à +15 % en moyenne, et son coup à 250 % toutes les ~8 attaques (+19 %) : ça dépend des follow-ups des alliés. Magma Energy avec 1 à 4 invocations : +5 % de dégâts, −5 % de vitesse. 3★ : +15 % de vitesse sans kill (toujours contre un boss, peu en vagues)."
  }
 ]

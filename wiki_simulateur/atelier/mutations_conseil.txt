@@ -1,172 +1,178 @@
-4A                   un 0.306 vagues 0.259 ctl 0.000 sup 0.000/0.000 capa 0/0%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
-Aiben                un 0.092 vagues 0.074 ctl 0.035 sup 0.000/0.000 capa 0/0%  tour:HGSctl zones:GSHcrit raid:GSHcrit boss:GSHcrit
-Ant                  un 0.136 vagues 0.099 ctl 0.000 sup 0.000/0.059 capa 6/6%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
+4A                   un 0.298 vagues 0.257 ctl 0.000 sup 0.000/0.000 capa 0/0%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
+Aiben                un 0.090 vagues 0.073 ctl 0.035 sup 0.000/0.000 capa 0/0%  tour:HGSctl zones:GSHcrit raid:GSHcrit boss:GSHcrit
+Ant                  un 0.133 vagues 0.098 ctl 0.000 sup 0.000/0.059 capa 6/6%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
 Apa                  un 0.004 vagues 0.004 ctl 0.000 sup 0.100/0.100 capa 0/0%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
-Ari                  un 0.201 vagues 0.135 ctl 0.002 sup 0.000/0.125 capa 4/4%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
+Ari                  un 0.196 vagues 0.134 ctl 0.002 sup 0.000/0.125 capa 4/4%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
 Artist               un 0.013 vagues 0.014 ctl 0.000 sup 0.005/0.005 capa 8/29%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
-Asura                un 0.208 vagues 0.490 ctl 0.000 sup 0.000/0.000 capa 0/66%  tour:GHScrit zones:GHScrit raid:GHScrit boss:GSHcrit
-Atomic               un 0.244 vagues 0.252 ctl 0.000 sup 0.000/0.000 capa 4/26%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
-Badi                 un 0.240 vagues 0.244 ctl 0.000 sup 0.000/0.000 capa 4/24%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
-Bald                 un 0.066 vagues 0.055 ctl 0.000 sup 0.000/0.000 capa 15/15%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
-Bald (Serious)       un 0.222 vagues 0.185 ctl 0.013 sup 0.000/0.000 capa 13/2%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
-Bambie               un 0.074 vagues 0.103 ctl 0.000 sup 0.000/0.000 capa 2/1%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
-Beast                un 0.052 vagues 0.048 ctl 0.000 sup 0.000/0.125 capa 8/20%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
-Bera                 un 0.067 vagues 0.081 ctl 0.019 sup 0.000/0.000 capa 0/19%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
-Blaze                un 0.257 vagues 0.200 ctl 0.000 sup 0.000/0.000 capa 0/0%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
-Blood                un 0.006 vagues 0.005 ctl 0.000 sup 0.000/0.125 capa 0/0%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
-Blood Captain        un 0.149 vagues 0.119 ctl 0.000 sup 0.000/0.000 capa 1/1%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
+Asumi                un 0.396 vagues 0.399 ctl 0.000 sup 0.000/0.000 capa 0/0%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
+Asura                un 0.203 vagues 0.487 ctl 0.000 sup 0.000/0.000 capa 0/66%  tour:GHScrit zones:GHScrit raid:GHScrit boss:GSHcrit
+Atomic               un 0.238 vagues 0.250 ctl 0.000 sup 0.000/0.000 capa 4/26%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
+Badi                 un 0.234 vagues 0.242 ctl 0.000 sup 0.000/0.000 capa 4/24%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
+Bald                 un 0.065 vagues 0.054 ctl 0.000 sup 0.000/0.000 capa 15/15%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
+Bald (Serious)       un 0.217 vagues 0.183 ctl 0.013 sup 0.000/0.000 capa 13/2%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
+Bambie               un 0.072 vagues 0.102 ctl 0.000 sup 0.000/0.000 capa 2/1%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
+Beast                un 0.050 vagues 0.048 ctl 0.000 sup 0.000/0.063 capa 8/20%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
+Bera                 un 0.065 vagues 0.080 ctl 0.019 sup 0.000/0.000 capa 0/19%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
+Blaze                un 0.250 vagues 0.198 ctl 0.000 sup 0.000/0.000 capa 0/0%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
+Blood                un 0.005 vagues 0.005 ctl 0.000 sup 0.000/0.125 capa 0/0%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
+Blood Captain        un 0.145 vagues 0.118 ctl 0.000 sup 0.000/0.000 capa 1/1%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
 Boar                 un 0.005 vagues 0.004 ctl 0.000 sup 0.000/0.000 capa 0/0%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
 Bomb                 un 0.019 vagues 0.020 ctl 0.000 sup 0.000/0.000 capa 0/0%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
-Bomb (Hybrid)        un 0.167 vagues 0.174 ctl 0.000 sup 0.000/0.000 capa 13/13%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
-Brawler              un 0.055 vagues 0.051 ctl 0.000 sup 0.000/0.000 capa 6/19%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
-Buffy                un 0.016 vagues 0.013 ctl 0.000 sup 0.000/0.000 capa 0/0%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
-Buffy (Joy)          un 0.137 vagues 0.143 ctl 0.000 sup 0.000/0.000 capa 4/27%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
+Bomb (Hybrid)        un 0.163 vagues 0.173 ctl 0.000 sup 0.000/0.000 capa 13/13%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
+Brawler              un 0.053 vagues 0.051 ctl 0.000 sup 0.000/0.000 capa 6/19%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
+Buffy                un 0.015 vagues 0.013 ctl 0.000 sup 0.000/0.000 capa 0/0%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
+Buffy (Joy)          un 0.133 vagues 0.142 ctl 0.000 sup 0.000/0.000 capa 4/27%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
 Busan                un 0.000 vagues 0.000 ctl 0.000 sup 0.000/0.000 capa 0/0%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
-Captain              un 0.297 vagues 0.154 ctl 0.000 sup 0.000/0.000 capa 5/8%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
+Captain              un 0.290 vagues 0.153 ctl 0.000 sup 0.000/0.000 capa 5/8%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
 Choco                un 0.000 vagues 0.000 ctl 0.000 sup 0.000/0.000 capa 0/0%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
-Choi                 un 0.175 vagues 0.209 ctl 0.000 sup 0.000/0.000 capa 6/37%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
+Choi                 un 0.171 vagues 0.207 ctl 0.000 sup 0.000/0.000 capa 6/37%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
 Clown                un 0.005 vagues 0.004 ctl 0.000 sup 0.000/0.000 capa 0/0%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
-Control              un 0.168 vagues 0.148 ctl 0.101 sup 0.020/0.125 capa 0/0%  tour:HGSctl zones:GHScrit raid:GHScrit boss:GSHcrit
-Crimson              un 0.217 vagues 0.209 ctl 0.020 sup 0.022/0.035 capa 3/21%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
-Crusher              un 0.620 vagues 0.660 ctl 0.000 sup 0.000/0.000 capa 6/32%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
+Control              un 0.164 vagues 0.146 ctl 0.101 sup 0.020/0.125 capa 0/0%  tour:HGSctl zones:GHScrit raid:GHScrit boss:GSHcrit
+Crimson              un 0.212 vagues 0.208 ctl 0.020 sup 0.022/0.035 capa 3/21%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
+Crusher              un 0.604 vagues 0.655 ctl 0.000 sup 0.000/0.000 capa 6/32%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
 Cyborg               un 0.002 vagues 0.002 ctl 0.000 sup 0.000/0.000 capa 0/0%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
-Cyborg (Tanktop)     un 0.103 vagues 0.107 ctl 0.007 sup 0.000/0.000 capa 3/20%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
-Daniel               un 0.306 vagues 0.321 ctl 0.000 sup 0.122/0.122 capa 0/0%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
+Cyborg (Tanktop)     un 0.100 vagues 0.106 ctl 0.007 sup 0.000/0.000 capa 3/20%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
+Daniel               un 0.298 vagues 0.319 ctl 0.000 sup 0.122/0.122 capa 0/0%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
 Danji                un 0.000 vagues 0.000 ctl 0.000 sup 0.000/0.125 capa 0/0%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
-Demon                un 0.071 vagues 0.066 ctl 0.020 sup 0.000/0.025 capa 2/16%  tour:GHScrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
-Dino                 un 0.106 vagues 0.067 ctl 0.078 sup 0.000/0.000 capa 2/7%  tour:SGHctl_att zones:GSHcrit raid:GSHcrit boss:GSHcrit
-Dominator            un 0.212 vagues 0.219 ctl 0.000 sup 0.000/0.000 capa 0/12%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
-Dracula              un 0.217 vagues 0.220 ctl 0.004 sup 0.004/0.004 capa 4/23%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
-Elf Mage             un 0.142 vagues 0.227 ctl 0.000 sup 0.000/0.000 capa 0/0%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
-Ereh                 un 0.116 vagues 0.106 ctl 0.000 sup 0.000/0.000 capa 0/0%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
+Darling              un 0.324 vagues 0.415 ctl 0.000 sup 0.000/0.000 capa 0/0%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
+Demon                un 0.069 vagues 0.066 ctl 0.020 sup 0.000/0.025 capa 2/16%  tour:GHScrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
+Dino                 un 0.103 vagues 0.067 ctl 0.078 sup 0.000/0.000 capa 2/7%  tour:SGHctl_att zones:GSHcrit raid:GSHcrit boss:GSHcrit
+Dominator            un 0.207 vagues 0.217 ctl 0.000 sup 0.000/0.000 capa 0/12%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
+Dracula              un 0.211 vagues 0.218 ctl 0.004 sup 0.004/0.004 capa 4/23%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
+Elf Mage             un 0.138 vagues 0.225 ctl 0.000 sup 0.000/0.000 capa 0/0%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
+Ereh                 un 0.113 vagues 0.105 ctl 0.000 sup 0.000/0.000 capa 0/0%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
 Euno                 un 0.002 vagues 0.001 ctl 0.019 sup 0.000/0.000 capa 0/0%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
-Explosion            un 0.145 vagues 0.250 ctl 0.000 sup 0.100/0.100 capa 17/61%  tour:GHScrit zones:GHScrit raid:GHScrit boss:GSHcrit
-Fan                  un 0.210 vagues 0.168 ctl 0.000 sup 0.000/0.000 capa 0/0%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
+Explosion            un 0.141 vagues 0.248 ctl 0.000 sup 0.100/0.100 capa 17/61%  tour:GHScrit zones:GHScrit raid:GHScrit boss:GSHcrit
+Fan                  un 0.205 vagues 0.167 ctl 0.000 sup 0.000/0.000 capa 0/0%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
 Fire                 un 0.001 vagues 0.001 ctl 0.000 sup 0.000/0.000 capa 0/0%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
-Fire Captain         un 0.183 vagues 0.144 ctl 0.000 sup 0.000/0.000 capa 2/1%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
-Gab                  un 0.249 vagues 0.227 ctl 0.000 sup 0.000/0.000 capa 2/16%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
-Gigamash             un 0.040 vagues 0.031 ctl 0.000 sup 0.000/0.000 capa 13/9%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
+Fire Captain         un 0.179 vagues 0.143 ctl 0.000 sup 0.000/0.000 capa 2/1%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
+Gab                  un 0.243 vagues 0.226 ctl 0.000 sup 0.000/0.000 capa 2/16%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
+Gigamash             un 0.039 vagues 0.030 ctl 0.000 sup 0.000/0.000 capa 13/9%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
 Gobu                 un 0.000 vagues 0.000 ctl 0.000 sup 0.000/0.000 capa 0/0%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
 Gobu (Super)         un 0.003 vagues 0.003 ctl 0.000 sup 0.000/0.000 capa 0/0%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
-Gometa               un 0.250 vagues 0.200 ctl 0.000 sup 0.000/0.000 capa 0/0%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
+Gometa               un 0.244 vagues 0.198 ctl 0.000 sup 0.000/0.000 capa 0/0%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
 Gone                 un 0.000 vagues 0.000 ctl 0.000 sup 0.000/0.000 capa 0/0%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
 Gowo                 un 0.002 vagues 0.002 ctl 0.036 sup 0.000/0.000 capa 0/0%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
-Gowo (Awakened)      un 0.072 vagues 0.058 ctl 0.049 sup 0.000/0.000 capa 0/0%  tour:HGSctl zones:GHScrit raid:GHScrit boss:GSHcrit
+Gowo (Awakened)      un 0.071 vagues 0.058 ctl 0.049 sup 0.000/0.000 capa 0/0%  tour:HGSctl zones:GHScrit raid:GHScrit boss:GSHcrit
 Grey                 un 0.000 vagues 0.000 ctl 0.063 sup 0.000/0.000 capa 0/0%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
 Griffon              un 0.000 vagues 0.000 ctl 0.000 sup 0.020/0.150 capa 0/0%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
-Griffon (Dark)       un 0.307 vagues 0.264 ctl 0.016 sup -0.173/-0.143 capa 0/0%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
-Griffon (Light)      un 0.172 vagues 0.148 ctl 0.068 sup 0.094/0.094 capa 1/9%  tour:HGSctl zones:GSHcrit raid:GSHcrit boss:GSHcrit
-Gummy                un 0.144 vagues 0.115 ctl 0.000 sup 0.000/0.000 capa 6/6%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
+Griffon (Dark)       un 0.299 vagues 0.262 ctl 0.016 sup -0.173/-0.143 capa 0/0%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
+Griffon (Light)      un 0.167 vagues 0.147 ctl 0.068 sup 0.094/0.094 capa 1/9%  tour:HGSctl zones:GSHcrit raid:GSHcrit boss:GSHcrit
+Gummy                un 0.140 vagues 0.114 ctl 0.000 sup 0.000/0.000 capa 6/6%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
 Gura                 un 0.001 vagues 0.001 ctl 0.000 sup 0.000/0.000 capa 0/0%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
-Hero                 un 0.167 vagues 0.175 ctl 0.000 sup 0.000/0.000 capa 3/26%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
-Hunter               un 0.001 vagues 0.000 ctl 0.000 sup 0.000/0.000 capa 0/0%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
-Hunter (Cosmic)      un 0.350 vagues 0.300 ctl 0.000 sup 0.000/0.100 capa 2/2%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
-Hunter (Monster)     un 0.051 vagues 0.040 ctl 0.000 sup 0.000/0.000 capa 5/3%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
+Hero                 un 0.163 vagues 0.174 ctl 0.000 sup 0.000/0.000 capa 3/26%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
+Hunter               un 0.000 vagues 0.000 ctl 0.000 sup 0.000/0.000 capa 0/0%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
+Hunter (Cosmic)      un 0.341 vagues 0.298 ctl 0.000 sup 0.000/0.100 capa 2/2%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
+Hunter (Monster)     un 0.050 vagues 0.040 ctl 0.000 sup 0.000/0.000 capa 5/3%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
 Ibiko                un 0.000 vagues 0.000 ctl 0.000 sup 0.000/0.000 capa 0/0%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
-Ibiko (Chains)       un 0.263 vagues 0.258 ctl 0.000 sup 0.000/0.000 capa 6/24%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
+Ibiko (Chains)       un 0.256 vagues 0.256 ctl 0.000 sup 0.000/0.000 capa 6/24%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
 Ibiko (Hollow)       un 0.004 vagues 0.003 ctl 0.000 sup 0.000/0.000 capa 0/0%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
-Ibiko (Mugen)        un 0.040 vagues 0.037 ctl 0.000 sup 0.000/0.000 capa 5/16%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
+Ibiko (Mugen)        un 0.039 vagues 0.036 ctl 0.000 sup 0.000/0.000 capa 5/16%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
 Ikabi                un 0.003 vagues 0.002 ctl 0.000 sup 0.000/0.000 capa 0/0%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
-Ikabi (Ego)          un 0.067 vagues 0.041 ctl 0.000 sup 0.074/0.074 capa 0/0%  tour:GHScrit zones:GHScrit raid:GHScrit boss:GHScrit
+Ikabi (Ego)          un 0.066 vagues 0.041 ctl 0.000 sup 0.074/0.074 capa 0/0%  tour:GHScrit zones:GHScrit raid:GHScrit boss:GHScrit
 Ikatori              un 0.000 vagues 0.000 ctl 0.000 sup 0.000/0.000 capa 0/0%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
 Inel                 un 0.004 vagues 0.003 ctl 0.000 sup 0.000/0.000 capa 0/0%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
-Insect               un 0.095 vagues 0.059 ctl 0.013 sup 0.000/0.075 capa 4/5%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
-Ipachi               un 0.164 vagues 0.136 ctl 0.088 sup 0.000/0.000 capa 0/0%  tour:HSGctl zones:GSHcrit raid:GSHcrit boss:GSHcrit
+Insect               un 0.092 vagues 0.059 ctl 0.013 sup 0.000/0.075 capa 4/5%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
+Ipachi               un 0.160 vagues 0.135 ctl 0.088 sup 0.000/0.000 capa 0/0%  tour:HSGctl zones:GSHcrit raid:GSHcrit boss:GSHcrit
 Isel                 un 0.001 vagues 0.001 ctl 0.000 sup 0.000/0.000 capa 0/0%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
-Jaji                 un 0.010 vagues 0.015 ctl 0.000 sup 0.000/0.000 capa 0/0%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
-Jaw                  un 0.154 vagues 0.182 ctl 0.000 sup 0.000/0.000 capa 0/5%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
-Jazz                 un 0.050 vagues 0.052 ctl 0.034 sup 0.000/0.000 capa 0/0%  tour:SGHctl_att zones:SGHctl_att raid:GSHcrit boss:GSHcrit
+Jaji                 un 0.009 vagues 0.015 ctl 0.000 sup 0.000/0.000 capa 0/0%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
+Jaw                  un 0.150 vagues 0.180 ctl 0.000 sup 0.000/0.000 capa 0/5%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
+Jazz                 un 0.049 vagues 0.052 ctl 0.034 sup 0.000/0.000 capa 0/0%  tour:SGHctl_att zones:SGHctl_att raid:GSHcrit boss:GSHcrit
 Joe (Act 1)          un 0.000 vagues 0.000 ctl 0.000 sup 0.011/0.011 capa 0/0%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
 Joe (Act 2)          un 0.007 vagues 0.008 ctl 0.000 sup 0.020/0.020 capa 0/0%  tour:GHScrit zones:GHScrit raid:GHScrit boss:GHScrit
-Joe (Act 3)          un 0.102 vagues 0.053 ctl 0.000 sup 0.033/0.133 capa 0/0%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
-Joe (Act 4)          un 0.334 vagues 0.217 ctl 0.040 sup 0.000/0.300 capa 0/0%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
+Joe (Act 3)          un 0.099 vagues 0.053 ctl 0.000 sup 0.033/0.133 capa 0/0%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
+Joe (Act 4)          un 0.325 vagues 0.216 ctl 0.040 sup 0.000/0.300 capa 0/0%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
 Johi                 un 0.005 vagues 0.004 ctl 0.000 sup 0.052/0.052 capa 0/0%  tour:HGSeq zones:HGSeq raid:HGSeq boss:HGSeq
 Junwo                un 0.015 vagues 0.013 ctl 0.000 sup 0.000/0.000 capa 0/0%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
-Junwo (Monarch)      un 0.303 vagues 0.611 ctl 0.000 sup 0.000/0.000 capa 3/1%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
+Junwo (Monarch)      un 0.295 vagues 0.606 ctl 0.000 sup 0.000/0.000 capa 3/1%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
 Kami                 un 0.008 vagues 0.006 ctl 0.000 sup 0.000/0.000 capa 0/0%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
 Karusa               un 0.001 vagues 0.001 ctl 0.000 sup 0.063/0.063 capa 0/0%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
-Kazuma               un 0.025 vagues 0.020 ctl 0.000 sup 0.120/0.120 capa 0/0%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
-Ken                  un 0.054 vagues 0.062 ctl 0.000 sup 0.000/0.000 capa 0/0%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
-Ken (Centipede)      un 1.005 vagues 0.247 ctl 0.000 sup 0.000/0.000 capa 0/0%  tour:GSHcrit zones:GSHcrit raid:SGHvitesse boss:SGHvitesse
-Ken (Investigator)   un 0.226 vagues 0.246 ctl 0.000 sup 0.000/0.000 capa 0/0%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
+Kazuma               un 0.024 vagues 0.020 ctl 0.000 sup 0.120/0.120 capa 0/0%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
+Ken                  un 0.052 vagues 0.061 ctl 0.000 sup 0.000/0.000 capa 0/0%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
+Ken (Centipede)      un 0.979 vagues 0.246 ctl 0.000 sup 0.000/0.000 capa 0/0%  tour:GSHcrit zones:GSHcrit raid:SGHvitesse boss:SGHvitesse
+Ken (Investigator)   un 0.220 vagues 0.244 ctl 0.000 sup 0.000/0.000 capa 0/0%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
 Kyran                un 0.002 vagues 0.002 ctl 0.000 sup 0.000/0.000 capa 0/0%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
-Levitate             un 0.086 vagues 0.100 ctl 0.031 sup 0.013/0.000 capa 6/36%  tour:HGSctl zones:GHScrit raid:GHScrit boss:GSHcrit
-Light                un 0.240 vagues 0.404 ctl 0.000 sup 0.000/0.000 capa 0/0%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
-Lord                 un 0.413 vagues 0.330 ctl 0.010 sup 0.030/0.075 capa 44/44%  tour:GHScrit zones:GHScrit raid:GHScrit boss:SGHeq_att
-Love                 un 0.647 vagues 0.294 ctl 0.000 sup 0.000/0.000 capa 11/9%  tour:GSHcrit zones:GSHcrit raid:SGHvitesse boss:SGHvitesse
+Levitate             un 0.084 vagues 0.100 ctl 0.031 sup 0.013/0.000 capa 6/36%  tour:HGSctl zones:GHScrit raid:GHScrit boss:GSHcrit
+Light                un 0.234 vagues 0.401 ctl 0.000 sup 0.000/0.000 capa 0/0%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
+Lord                 un 0.402 vagues 0.328 ctl 0.010 sup 0.030/0.075 capa 44/44%  tour:GHScrit zones:GHScrit raid:GHScrit boss:SGHeq_att
+Love                 un 0.631 vagues 0.291 ctl 0.000 sup 0.000/0.000 capa 11/9%  tour:GSHcrit zones:GSHcrit raid:SGHvitesse boss:SGHvitesse
 Mab                  un 0.000 vagues 0.000 ctl 0.000 sup 0.000/0.000 capa 0/0%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
-Mab (100%)           un 0.277 vagues 0.274 ctl 0.000 sup 0.000/0.000 capa 0/0%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
+Mab (100%)           un 0.269 vagues 0.272 ctl 0.000 sup 0.000/0.000 capa 0/0%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
 Maturo               un 0.001 vagues 0.001 ctl 0.000 sup 0.000/0.000 capa 0/0%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
-Maturo (Fox)         un 0.223 vagues 0.209 ctl 0.043 sup 0.015/0.050 capa 5/19%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
-Maturo (Sage)        un 0.045 vagues 0.035 ctl 0.000 sup 0.000/0.000 capa 5/5%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
-Medallion            un 0.057 vagues 0.053 ctl 0.000 sup 0.000/0.000 capa 2/15%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
-Meeku                un 0.006 vagues 0.005 ctl 0.000 sup 0.300/0.300 capa 0/0%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
+Maturo (Fox)         un 0.217 vagues 0.207 ctl 0.043 sup 0.015/0.050 capa 5/19%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
+Maturo (Sage)        un 0.044 vagues 0.035 ctl 0.000 sup 0.000/0.000 capa 5/5%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
+Medallion            un 0.056 vagues 0.053 ctl 0.000 sup 0.000/0.000 capa 2/15%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
+Meeku                un 0.006 vagues 0.004 ctl 0.000 sup 0.300/0.300 capa 0/0%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
+Mia                  un 0.000 vagues 0.000 ctl 0.000 sup 0.178/0.241 capa 0/0%  tour:HSGeq zones:HSGeq raid:HSGeq boss:HSGeq
 Michael              un 0.001 vagues 0.000 ctl 0.000 sup 0.000/0.000 capa 0/0%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
-Mirumu               un 0.102 vagues 0.081 ctl 0.018 sup 0.092/0.092 capa 0/0%  tour:HGSeq zones:GHScrit raid:GHScrit boss:GHScrit
+Mirumu               un 0.099 vagues 0.081 ctl 0.018 sup 0.092/0.092 capa 0/0%  tour:HGSeq zones:GHScrit raid:GHScrit boss:GHScrit
 Misona               un 0.001 vagues 0.000 ctl 0.000 sup 0.000/0.000 capa 0/0%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
-Moon                 un 0.064 vagues 0.051 ctl 0.000 sup 0.000/0.000 capa 0/0%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
-Mozzarella           un 0.062 vagues 0.085 ctl 0.028 sup 0.000/0.000 capa 0/37%  tour:HGSctl zones:GHScrit raid:GHScrit boss:GSHcrit
+Moon                 un 0.062 vagues 0.051 ctl 0.000 sup 0.000/0.000 capa 0/0%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
+Mozzarella           un 0.060 vagues 0.085 ctl 0.028 sup 0.000/0.000 capa 0/37%  tour:HGSctl zones:GHScrit raid:GHScrit boss:GSHcrit
 Myukei               un 0.001 vagues 0.000 ctl 0.000 sup 0.045/0.142 capa 0/0%  tour:SGHeq_att zones:SGHeq_att raid:SGHeq_att boss:SGHeq_att
 Niss                 un 0.007 vagues 0.005 ctl 0.000 sup 0.180/0.000 capa 0/0%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
-Nomad                un 0.169 vagues 0.135 ctl 0.050 sup 0.007/0.007 capa 0/0%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
+Nomad                un 0.165 vagues 0.134 ctl 0.050 sup 0.007/0.007 capa 0/0%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
 Paper                un 0.006 vagues 0.007 ctl 0.000 sup 0.000/0.000 capa 0/0%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
-Parizel              un 0.039 vagues 0.026 ctl 0.000 sup 0.000/0.000 capa 0/0%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
+Parizel              un 0.038 vagues 0.026 ctl 0.000 sup 0.000/0.000 capa 0/0%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
 Pasta                un 0.001 vagues 0.001 ctl 0.000 sup 0.000/0.000 capa 0/0%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
 Pasta (Demon)        un 0.015 vagues 0.012 ctl 0.000 sup 0.000/0.000 capa 0/0%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
-Pemiel               un 0.081 vagues 0.090 ctl 0.000 sup 0.000/0.000 capa 11/36%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
-Petal                un 0.047 vagues 0.046 ctl 0.003 sup 0.000/0.000 capa 4/22%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
-Phantom              un 0.261 vagues 0.217 ctl 0.059 sup 0.094/0.108 capa 0/0%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
+Pemiel               un 0.079 vagues 0.089 ctl 0.000 sup 0.000/0.000 capa 11/36%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
+Petal                un 0.046 vagues 0.046 ctl 0.003 sup 0.000/0.000 capa 4/22%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
+Phantom              un 0.254 vagues 0.216 ctl 0.059 sup 0.094/0.108 capa 0/0%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
 Potential            un 0.021 vagues 0.017 ctl 0.000 sup 0.000/0.000 capa 0/0%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
-Powder               un 0.202 vagues 0.174 ctl 0.000 sup 0.000/0.000 capa 3/7%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
-President            un 0.137 vagues 0.251 ctl 0.002 sup 0.011/0.011 capa 0/0%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
-Prodigy              un 0.081 vagues 0.065 ctl 0.000 sup 0.139/0.139 capa 0/0%  tour:SGHeq_att zones:SGHeq_att raid:SGHeq_att boss:SGHeq_att
-Qiora                un 0.176 vagues 0.140 ctl 0.000 sup 0.000/0.000 capa 2/2%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
+Powder               un 0.197 vagues 0.173 ctl 0.000 sup 0.000/0.000 capa 3/7%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
+President            un 0.133 vagues 0.249 ctl 0.002 sup 0.011/0.011 capa 0/0%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
+Prodigy              un 0.079 vagues 0.064 ctl 0.000 sup 0.139/0.139 capa 0/0%  tour:SGHeq_att zones:SGHeq_att raid:SGHeq_att boss:SGHeq_att
+Qiora                un 0.171 vagues 0.139 ctl 0.000 sup 0.000/0.000 capa 2/2%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
 Queen                un 0.000 vagues 0.000 ctl 0.000 sup 0.000/0.000 capa 0/0%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
-Rabbit               un 0.008 vagues 0.007 ctl 0.000 sup 0.000/0.000 capa 0/0%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
-Radama               un 0.287 vagues 0.361 ctl 0.000 sup 0.000/0.000 capa 5/21%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
-Raijin               un 0.088 vagues 0.070 ctl 0.000 sup 0.000/0.000 capa 0/0%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
-Rio                  un 0.179 vagues 0.195 ctl 0.064 sup 0.000/0.000 capa 7/32%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
-Rio (Heaven)         un 0.161 vagues 0.125 ctl 0.050 sup 0.219/0.286 capa 0/0%  tour:SGHeq_att zones:SGHeq_att raid:SGHeq_att boss:GSHcrit
-Run                  un 0.332 vagues 0.210 ctl 0.000 sup 0.000/0.000 capa 0/0%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
+Rabbit               un 0.007 vagues 0.007 ctl 0.000 sup 0.000/0.000 capa 0/0%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
+Radama               un 0.279 vagues 0.358 ctl 0.000 sup 0.000/0.000 capa 5/21%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
+Raijin               un 0.086 vagues 0.070 ctl 0.000 sup 0.000/0.000 capa 0/0%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
+Rio                  un 0.174 vagues 0.193 ctl 0.064 sup 0.000/0.000 capa 7/32%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
+Rio (Heaven)         un 0.156 vagues 0.125 ctl 0.050 sup 0.219/0.286 capa 0/0%  tour:SGHeq_att zones:SGHeq_att raid:SGHeq_att boss:GSHcrit
+Run                  un 0.323 vagues 0.209 ctl 0.000 sup 0.000/0.000 capa 0/0%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
 Salamander           un 0.001 vagues 0.001 ctl 0.000 sup 0.000/0.000 capa 0/0%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
 Sensei               un 0.007 vagues 0.006 ctl 0.000 sup 0.000/0.000 capa 0/0%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
-Shaman               un 0.118 vagues 0.091 ctl 0.000 sup 0.000/0.033 capa 16/16%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
-Shark                un 0.081 vagues 0.064 ctl 0.089 sup 0.051/0.051 capa 0/0%  tour:HGSctl zones:GSHcrit raid:GSHcrit boss:GSHcrit
+Shaman               un 0.115 vagues 0.091 ctl 0.000 sup 0.000/0.033 capa 16/16%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
+Shark                un 0.078 vagues 0.064 ctl 0.089 sup 0.051/0.051 capa 0/0%  tour:HGSctl zones:GSHcrit raid:GSHcrit boss:GSHcrit
 Sheenka              un 0.001 vagues 0.001 ctl 0.000 sup 0.000/0.000 capa 0/0%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
-Slayer               un 0.051 vagues 0.052 ctl 0.000 sup 0.000/0.000 capa 0/0%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
-Slayer (Berserk)     un 0.220 vagues 0.245 ctl 0.000 sup 0.050/0.050 capa 2/30%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
-Snake                un 0.114 vagues 0.096 ctl 0.021 sup 0.000/0.000 capa 7/10%  tour:GHScrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
-Snake (Marked)       un 0.159 vagues 0.125 ctl 0.000 sup 0.058/0.058 capa 0/0%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
+Simo                 un 0.000 vagues 0.000 ctl 0.000 sup 0.000/0.000 capa 0/0%  tour:SGHvitesse zones:SGHvitesse raid:SGHvitesse boss:SGHvitesse
+Simo (Mecha)         un 0.019 vagues 0.016 ctl 0.000 sup 0.000/0.000 capa 7/20%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
+Simo (Spiral)        un 0.283 vagues 0.252 ctl 0.033 sup 0.000/0.000 capa 19/27%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
+Slayer               un 0.049 vagues 0.052 ctl 0.000 sup 0.000/0.000 capa 0/0%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
+Slayer (Berserk)     un 0.214 vagues 0.244 ctl 0.000 sup 0.050/0.050 capa 2/30%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
+Snake                un 0.111 vagues 0.095 ctl 0.021 sup 0.000/0.000 capa 7/10%  tour:GHScrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
+Snake (Marked)       un 0.155 vagues 0.124 ctl 0.000 sup 0.058/0.058 capa 0/0%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
 Sonje                un 0.000 vagues 0.000 ctl 0.000 sup 0.000/0.000 capa 0/0%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
-Sound                un 0.224 vagues 0.637 ctl 0.011 sup 0.015/0.015 capa 1/7%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
-Speed                un 0.056 vagues 0.045 ctl 0.000 sup 0.000/0.000 capa 7/7%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
-Stack                un 0.172 vagues 0.288 ctl 0.000 sup 0.000/0.000 capa 2/6%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
-Star                 un 0.046 vagues 0.037 ctl 0.036 sup 0.000/0.000 capa 0/0%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
-Streetkid            un 0.066 vagues 0.053 ctl 0.000 sup 0.000/0.000 capa 0/0%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
-Streetkid (Ts)       un 0.205 vagues 0.183 ctl 0.000 sup 0.000/0.000 capa 0/0%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
-Subuna               un 0.289 vagues 0.463 ctl 0.000 sup 0.000/0.000 capa 14/57%  tour:GHScrit zones:GHScrit raid:GHScrit boss:GSHcrit
-Superstar            un 0.051 vagues 0.063 ctl 0.000 sup 0.000/0.000 capa 0/0%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
+Sound                un 0.218 vagues 0.632 ctl 0.011 sup 0.015/0.015 capa 1/7%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
+Speed                un 0.054 vagues 0.044 ctl 0.000 sup 0.000/0.000 capa 7/7%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
+Stack                un 0.168 vagues 0.286 ctl 0.000 sup 0.000/0.000 capa 2/6%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
+Star                 un 0.045 vagues 0.037 ctl 0.036 sup 0.000/0.000 capa 0/0%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
+Streetkid            un 0.064 vagues 0.052 ctl 0.000 sup 0.000/0.000 capa 0/0%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
+Streetkid (Ts)       un 0.200 vagues 0.182 ctl 0.000 sup 0.000/0.000 capa 0/0%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
+Subuna               un 0.282 vagues 0.460 ctl 0.000 sup 0.000/0.000 capa 14/57%  tour:GHScrit zones:GHScrit raid:GHScrit boss:GSHcrit
+Superstar            un 0.049 vagues 0.062 ctl 0.000 sup 0.000/0.000 capa 0/0%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
 Tasuke               un 0.001 vagues 0.001 ctl 0.000 sup 0.000/0.000 capa 0/0%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
-Tasuke (Susan)       un 0.279 vagues 0.249 ctl 0.000 sup 0.000/0.000 capa 5/17%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
-Tasuke (Ts)          un 0.044 vagues 0.040 ctl 0.000 sup 0.000/0.000 capa 0/0%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
+Tasuke (Susan)       un 0.272 vagues 0.247 ctl 0.000 sup 0.000/0.000 capa 5/17%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
+Tasuke (Ts)          un 0.042 vagues 0.040 ctl 0.000 sup 0.000/0.000 capa 0/0%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
 Tezu                 un 0.003 vagues 0.002 ctl 0.000 sup 0.000/0.000 capa 0/0%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
-Thunder              un 0.047 vagues 0.047 ctl 0.000 sup 0.000/0.000 capa 0/0%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
-Tiger                un 0.003 vagues 0.002 ctl 0.026 sup 0.000/0.000 capa 0/0%  tour:SGHctl_att zones:GSHcrit raid:GSHcrit boss:GSHcrit
-Tiger (Beast)        un 0.125 vagues 0.100 ctl 0.003 sup 0.000/0.002 capa 10/10%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
+Thunder              un 0.045 vagues 0.046 ctl 0.000 sup 0.000/0.000 capa 0/0%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
+Tiger                un 0.002 vagues 0.002 ctl 0.026 sup 0.000/0.000 capa 0/0%  tour:SGHctl_att zones:GSHcrit raid:GSHcrit boss:GSHcrit
+Tiger (Beast)        un 0.121 vagues 0.099 ctl 0.003 sup 0.000/0.002 capa 10/10%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
 Tobeni               un 0.007 vagues 0.005 ctl 0.000 sup 0.000/0.115 capa 0/0%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
 Tonjira              un 0.001 vagues 0.001 ctl 0.000 sup 0.000/0.000 capa 0/0%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
-Tonjira (Marked)     un 0.525 vagues 0.686 ctl 0.039 sup 0.000/0.000 capa 9/43%  tour:HGSctl zones:GHScrit raid:GHScrit boss:GSHcrit
-Tonjira (Sun)        un 0.284 vagues 0.327 ctl 0.000 sup 0.000/0.000 capa 14/22%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
-Tonjira (Water)      un 0.049 vagues 0.040 ctl 0.000 sup 0.000/0.000 capa 0/0%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
+Tonjira (Marked)     un 0.511 vagues 0.681 ctl 0.039 sup 0.000/0.000 capa 9/43%  tour:HGSctl zones:GHScrit raid:GHScrit boss:GSHcrit
+Tonjira (Sun)        un 0.276 vagues 0.325 ctl 0.000 sup 0.000/0.000 capa 14/22%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
+Tonjira (Water)      un 0.048 vagues 0.039 ctl 0.000 sup 0.000/0.000 capa 0/0%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
 Top                  un 0.000 vagues 0.000 ctl 0.000 sup 0.000/0.000 capa 0/0%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
 Totako               un 0.000 vagues 0.000 ctl 0.000 sup 0.000/0.000 capa 0/0%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
-Totako (The World)   un 0.183 vagues 0.194 ctl 0.020 sup 0.002/0.002 capa 0/0%  tour:GHScrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
-Tote                 un 0.026 vagues 0.021 ctl 0.000 sup 0.250/0.250 capa 0/0%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
-Uhato                un 0.292 vagues 0.276 ctl 0.000 sup 0.000/0.000 capa 3/17%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
-UwU                  un 0.255 vagues 0.611 ctl 0.129 sup 0.050/0.050 capa 0/0%  tour:SGHctl_att zones:GSHcrit raid:GSHcrit boss:GSHcrit
-Vampire              un 0.031 vagues 0.025 ctl 0.000 sup 0.000/0.000 capa 0/0%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
+Totako (The World)   un 0.178 vagues 0.193 ctl 0.020 sup 0.002/0.002 capa 0/0%  tour:GHScrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
+Tote                 un 0.025 vagues 0.021 ctl 0.000 sup 0.250/0.250 capa 0/0%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
+Uhato                un 0.285 vagues 0.274 ctl 0.000 sup 0.000/0.000 capa 3/17%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
+UwU                  un 0.248 vagues 0.606 ctl 0.129 sup 0.050/0.050 capa 0/0%  tour:SGHctl_att zones:GSHcrit raid:GSHcrit boss:GSHcrit
+Vampire              un 0.030 vagues 0.024 ctl 0.000 sup 0.000/0.000 capa 0/0%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
 Veteka               un 0.000 vagues 0.000 ctl 0.000 sup 0.000/0.000 capa 0/0%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
-Vincent              un 0.306 vagues 0.597 ctl 0.126 sup 0.000/0.000 capa 0/0%  tour:SGHctl_att zones:GSHcrit raid:GSHcrit boss:GSHcrit
-White Reaper         un 0.201 vagues 0.168 ctl 0.024 sup 0.000/0.000 capa 3/7%  tour:GHScrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
-Wind                 un 0.227 vagues 0.312 ctl 0.000 sup 0.000/0.000 capa 6/20%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
-Wind (Marked)        un 0.617 vagues 0.574 ctl 0.013 sup 0.000/0.000 capa 5/19%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
+Vincent              un 0.298 vagues 0.593 ctl 0.126 sup 0.000/0.000 capa 0/0%  tour:SGHctl_att zones:GSHcrit raid:GSHcrit boss:GSHcrit
+White Reaper         un 0.195 vagues 0.166 ctl 0.024 sup 0.000/0.000 capa 3/7%  tour:GHScrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
+Wind                 un 0.221 vagues 0.309 ctl 0.000 sup 0.000/0.000 capa 6/20%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit
+Wind (Marked)        un 0.601 vagues 0.570 ctl 0.013 sup 0.000/0.000 capa 5/19%  tour:GSHcrit zones:GSHcrit raid:GSHcrit boss:GSHcrit

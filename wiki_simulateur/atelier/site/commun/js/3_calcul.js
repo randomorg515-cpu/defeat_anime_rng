@@ -93,6 +93,10 @@ function calc(p, b, ex) {
     // la Laceration (« comme un Bleed ») ne déclenche pas le set Ken : le jeu le dit
     r.cond = 0;
     r.condInfo = { set: "ken", rien: true };
+  } else if (setActif === "drillers" && !/(every|all|each) (other )?enem|entire (map|battlefield)|whole (map|battlefield)|pierc|AOE|in a line|line of enemies|split/i.test(String(p.k || ""))) {
+    // Driller's : il faut qu'une seule attaque touche plus de 10 ennemis (attaques de zone, en ligne, sur toute la carte)
+    r.cond = 0;
+    r.condInfo = { set: "drillers", rien: true };
   }
   r.jason = (s && s.combatCd && /ghoul/i.test(p.tg)) ? s.combatCd : 0;
   r.boss = tr.boss; r.bas = tr.bas;

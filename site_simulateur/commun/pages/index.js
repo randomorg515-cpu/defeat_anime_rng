@@ -57,7 +57,7 @@ function rendrePrixEtoiles() {
       (n0 > 0 ? "<td>" + (k > n0 ? texte(depuis) : "—") + "</td>" : "") + "</tr>");
   }
   var mut = MUT[b.mut] || MUT.none;
-  boite.innerHTML = "<p>" + T("Pour {perso} ({rar}, mutation {mut}) : chaque étoile coûte des Star Shards, ou de l'Essence pour les Limited, Exclusive et Champion jusqu'à 5★. Au-delà de 5★, chaque étoile demande aussi un Limit Break : 1 doublon du perso. Le prix est multiplié par celui de la mutation ({x}).",
+  boite.innerHTML = "<p>" + T("Pour {perso} ({rar}, mutation {mut}) : chaque étoile coûte des Star Shards, ou de l'Essence pour les Limited, Exclusive et Champion jusqu'à 5★. Au-delà de 5★, chaque étoile demande aussi un Limit Break : 1 doublon du perso, ou 3 persos de la même rareté (depuis l'Update 16). Le prix est multiplié par celui de la mutation ({x}).",
       { perso: esc(p.n), rar: esc(T(p.ra)), mut: esc(T(mut.nom)), x: fois(PRIX_MUT[b.mut] || 1) }) + "</p>" +
     '<div class="tableau"><table><thead><tr><th>' + T("Palier") + "</th><th>" + T("Prix de ce palier") + "</th><th>" + T("Total depuis 0★") + "</th>" +
     (n0 > 0 ? "<th>" + T("Total depuis tes {n}★", { n: n0 }) + "</th>" : "") + "</tr></thead><tbody>" + lignes.join("") + "</tbody></table></div>" +

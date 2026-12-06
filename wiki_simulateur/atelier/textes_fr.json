@@ -276,7 +276,7 @@
  },
  {
   "id": "t058",
-  "fr": "Les 172 persos, avec les stats lues dans la base de données du jeu. « DPS max » = le DPS affiché du perso avec son meilleur build (10★ avec le Limit Break, la meilleure mutation des tirages, le meilleur trait, sets et stats, et son accessoire spécial s'il en a un). « DPS nu » = le perso à 0★ sans rien, comme dans l'Index du jeu. Clique sur un perso pour voir sa fiche.",
+  "fr": "Les 178 persos, avec les stats lues dans la base de données du jeu. « DPS max » = le DPS affiché du perso avec son meilleur build (10★ avec le Limit Break, la meilleure mutation des tirages, le meilleur trait, sets et stats, et son accessoire spécial s'il en a un). « DPS nu » = le perso à 0★ sans rien, comme dans l'Index du jeu. Clique sur un perso pour voir sa fiche.",
   "ou": "page : p"
  },
  {
@@ -2310,11 +2310,6 @@
   "ou": "set Streetkid : bonus du set"
  },
  {
-  "id": "t476",
-  "fr": "12,5 % de chance au raid Night City World",
-  "ou": "set Streetkid : où l'avoir"
- },
- {
   "id": "t477",
   "fr": "Non (buffs d'alliés)",
   "ou": "set Streetkid : compté dans le DPS affiché ?"
@@ -3726,7 +3721,7 @@
  },
  {
   "id": "t771",
-  "fr": "Update 15 · bac à sable",
+  "fr": "Update 16 · bac à sable",
   "ou": "page : span"
  },
  {
@@ -3736,7 +3731,7 @@
  },
  {
   "id": "t775",
-  "fr": "Les règles du jeu expliquées simplement : invocations, dégâts, crits, recharge des capacités, éléments, effets sur les ennemis, contrôles, météo et gains hors ligne. Les chiffres viennent du jeu (Update 15).",
+  "fr": "Les règles du jeu expliquées simplement : invocations, dégâts, crits, recharge des capacités, éléments, effets sur les ennemis, contrôles, météo et gains hors ligne. Les chiffres viennent du jeu (Update 16).",
   "ou": "page : p"
  },
  {
@@ -4431,7 +4426,7 @@
  },
  {
   "id": "t921",
-  "fr": "Où farmer, ce que donne chaque zone et chaque raid, les tours, les défis, les quêtes et les codes. Tous les chiffres viennent du jeu (Update 15).",
+  "fr": "Où farmer, ce que donne chaque zone et chaque raid, les tours, le Bounty Board, les quêtes et les codes. Tous les chiffres viennent du jeu (Update 16).",
   "ou": "page : p"
  },
  {
@@ -4457,11 +4452,6 @@
  {
   "id": "t926",
   "fr": "Element Tower",
-  "ou": "menu : groupe ou lien"
- },
- {
-  "id": "t927",
-  "fr": "Défis",
   "ou": "menu : groupe ou lien"
  },
  {
@@ -4550,19 +4540,9 @@
   "ou": "page : th"
  },
  {
-  "id": "t945",
-  "fr": "World Raid : Night City",
-  "ou": "page : h3"
- },
- {
   "id": "t946",
   "fr": "Tour infinie : saisons",
   "ou": "page : h3"
- },
- {
-  "id": "t947",
-  "fr": "Un défi te met dans une zone avec des malus tirés au hasard. Finis-le à temps pour gagner les récompenses.",
-  "ou": "page : p"
  },
  {
   "id": "t948",
@@ -5062,11 +5042,6 @@
  {
   "id": "t1048",
   "fr": "Toujours",
-  "ou": "script : rendreQuetes"
- },
- {
-  "id": "t1049",
-  "fr": "Les quêtes d'événement donnent la monnaie de l'événement (Slayer Coins).",
   "ou": "script : rendreQuetes"
  },
  {
@@ -6361,7 +6336,7 @@
  },
  {
   "id": "t1312",
-  "fr": "Mis à jour le 29 novembre 2026 (Update 15).",
+  "fr": "Mis à jour le 6 décembre 2026 (Update 16).",
   "ou": "page : span"
  },
  {
@@ -7073,11 +7048,6 @@
   "id": "t1455",
   "fr": "{n} doublons",
   "ou": "script : texte"
- },
- {
-  "id": "t1456",
-  "fr": "Pour {perso} ({rar}, mutation {mut}) : chaque étoile coûte des Star Shards, ou de l'Essence pour les Limited, Exclusive et Champion jusqu'à 5★. Au-delà de 5★, chaque étoile demande aussi un Limit Break : 1 doublon du perso. Le prix est multiplié par celui de la mutation ({x}).",
-  "ou": "script : ajouter"
  },
  {
   "id": "t1457",
@@ -8345,18 +8315,588 @@
   "ou": "script : ligneCol"
  },
  {
-  "id": "t1720",
-  "fr": "tu peux avoir plusieurs fois le même perso, chaque exemplaire avec ses étoiles, sa mutation et son trait. Avec « Seulement mes persos », le créateur de team prend ton meilleur exemplaire : dans le jeu, on ne peut poser chaque perso qu'une fois. Nouveau : « Importer un lien » pour charger une liste, une team ou un build. Le lien de ta liste garde maintenant les 10★.",
+  "id": "t1723",
+  "fr": "Bounty Board",
+  "ou": "menu : groupe ou lien"
+ },
+ {
+  "id": "t1724",
+  "fr": "Raid de guilde : les modificateurs de la semaine",
+  "ou": "page : h4"
+ },
+ {
+  "id": "t1725",
+  "fr": "Depuis la mise à jour 16, le Raid de guilde change chaque semaine : quelques modificateurs sont tirés parmi cette liste (des bonus pour toi, des malus pour toi). Regarde ceux de la semaine en jeu et choisis ta team avec.",
+  "ou": "page : p"
+ },
+ {
+  "id": "t1726",
+  "fr": "Update 16 : Spiral Rising",
+  "ou": "page : h3"
+ },
+ {
+  "id": "t1727",
+  "fr": "6 nouveaux persos.",
+  "ou": "page : b"
+ },
+ {
+  "id": "t1728",
+  "fr": "Événement Mecha",
+  "ou": "page : b"
+ },
+ {
+  "id": "t1729",
+  "fr": "(jusqu'au 20 décembre 2026) : des Mecha Coins avec les quêtes de l'événement (doublés). Dans sa boutique : Darling (Limited, 10 000 coins), Asumi (Cosmic, 7 500 coins), des Limited Essence, des Trait Shards et des potions. Nouvelle arme à la roue des tickets : la Mecha Spear.",
   "ou": "page : li"
  },
  {
-  "id": "t1721",
-  "fr": "En double : {liste}. Dans le jeu, on ne peut poser chaque perso qu'une fois : enlève les doubles.",
+  "id": "t1730",
+  "fr": "World Raid Anti-Spiral :",
+  "ou": "page : b"
+ },
+ {
+  "id": "t1731",
+  "fr": "un nouveau boss qui alterne avec Crusher toutes les 2 h. 30 % de chance d'avoir Simo, et 30 % pour chaque pièce du nouveau set Driller's (+35 % de dégâts pendant 15 s quand une attaque touche plus de 10 ennemis).",
+  "ou": "page : li"
+ },
+ {
+  "id": "t1732",
+  "fr": "Voir le World Raid",
+  "ou": "page : a"
+ },
+ {
+  "id": "t1733",
+  "fr": "Quête de Simo :",
+  "ou": "page : b"
+ },
+ {
+  "id": "t1734",
+  "fr": "avec la Hand Drill, creuse aux 4 endroits que le jeu te donne pour trouver les pièces du Mecha. Simo devient Simo (Mecha), puis Simo (Spiral) quand son Mecha est chargé et qu'il affronte l'Anti-Spiral. Mia (Cosmic) tombe dans la Tour infinie entre les vagues 300 et 349.",
+  "ou": "page : li"
+ },
+ {
+  "id": "t1735",
+  "fr": "Le même perso jusqu'à 3 fois :",
+  "ou": "page : b"
+ },
+ {
+  "id": "t1736",
+  "fr": "tu peux poser jusqu'à 3 exemplaires du même perso, si chacun a une mutation différente. Le créateur de team suit cette règle.",
+  "ou": "page : li"
+ },
+ {
+  "id": "t1737",
+  "fr": "Bounty Board :",
+  "ou": "page : b"
+ },
+ {
+  "id": "t1738",
+  "fr": "il remplace les défis. 10 primes par jour, qui donnent des Bounty Coins pour une nouvelle boutique (Trait Shards, Star Shards, Secret, Divine et Cosmic Crates).",
+  "ou": "page : li"
+ },
+ {
+  "id": "t1739",
+  "fr": "Voir le Bounty Board",
+  "ou": "page : a"
+ },
+ {
+  "id": "t1740",
+  "fr": "Raid de guilde :",
+  "ou": "page : b"
+ },
+ {
+  "id": "t1741",
+  "fr": "des modificateurs qui changent chaque semaine (résistances, saignements ou brûlures +50 %, capacités plus rapides…). Les récompenses de la Tour infinie et du Raid de guilde arrivent dans la Mailbox.",
+  "ou": "page : li"
+ },
+ {
+  "id": "t1742",
+  "fr": "Voir les modificateurs",
+  "ou": "page : a"
+ },
+ {
+  "id": "t1743",
+  "fr": "Star-Up et Limit Break :",
+  "ou": "page : b"
+ },
+ {
+  "id": "t1744",
+  "fr": "la fusion avec un double revient. Chaque Limit Break demande 3 persos de la même rareté, ou 1 copie du perso.",
+  "ou": "page : li"
+ },
+ {
+  "id": "t1745",
+  "fr": "Changements :",
+  "ou": "page : b"
+ },
+ {
+  "id": "t1746",
+  "fr": "les drops du World Raid Crusher sont doublés, la Crossover Capsule passe de 10 % à 20 %, et les raids Hellsing Manor, Rio's Mansion et 11th Ward donnent moins de Trait Shards. Nouveaux réglages des ennemis (nombre, vitesse, chance d'élite et de boss).",
+  "ou": "page : li"
+ },
+ {
+  "id": "t1747",
+  "fr": "Voir les codes",
+  "ou": "page : a"
+ },
+ {
+  "id": "t1748",
+  "fr": "6 décembre 2026",
+  "ou": "page : span"
+ },
+ {
+  "id": "t1749",
+  "fr": "L'Update 16 sur tout le site : les 6 nouveaux persos dans la tier list, les mutations conseillées et le créateur de team, le set Driller's, les nouvelles armes, le World Raid Anti-Spiral, le Bounty Board et les modificateurs du Raid de guilde. Le créateur de team accepte jusqu'à 3 fois le même perso avec des mutations différentes.",
+  "ou": "page : li"
+ },
+ {
+  "id": "t1750",
+  "fr": "tu peux avoir plusieurs fois le même perso, chaque exemplaire avec ses étoiles, sa mutation et son trait. Avec « Seulement mes persos », le créateur de team prend ton meilleur exemplaire. Nouveau : « Importer un lien » pour charger une liste, une team ou un build. Le lien de ta liste garde maintenant les 10★.",
+  "ou": "page : li"
+ },
+ {
+  "id": "t1751",
+  "fr": "Crusher (Night City)",
+  "ou": "page : h4"
+ },
+ {
+  "id": "t1752",
+  "fr": "Depuis la mise à jour 16, le Bounty Board remplace les défis. Chaque jour, tu as des primes à finir : chaque prime donne des Bounty Coins, à dépenser dans la boutique du Bounty Board.",
+  "ou": "page : p"
+ },
+ {
+  "id": "t1753",
+  "fr": "Ignis-02 : +10 % de chance crit tous les 10 coups de suite sur le même ennemi (il commence à 0 %, pas compté ici).",
+  "ou": "script : mark"
+ },
+ {
+  "id": "t1754",
+  "fr": "+50 % de chance crit et +100 % de dégâts crit pendant 20 s, quand Ignis-02 est sur la carte.",
+  "ou": "script : mark"
+ },
+ {
+  "id": "t1755",
+  "fr": "+5 % de dégâts par follow-up d'un allié, jusqu'à +30 % : ensuite son attaque fait 250 % et ça repart à 0.",
+  "ou": "script : mark"
+ },
+ {
+  "id": "t1756",
+  "fr": "+1 % de vitesse d'attaque par seconde sans kill, jusqu'à +15 % (3★).",
+  "ou": "script : mark"
+ },
+ {
+  "id": "t1757",
+  "fr": "Lien Spiral Soulmates (Mia posée)",
+  "ou": "script : mark"
+ },
+ {
+  "id": "t1758",
+  "fr": "+20 % de dégâts, +10 % de vitesse d'attaque et +25 % de dégâts aux boss (les dégâts aux boss ne sont pas comptés ici).",
+  "ou": "script : mark"
+ },
+ {
+  "id": "t1759",
+  "fr": "Spiral Power : +15 % de dégâts et de vitesse d'attaque à 3 invocations alliées (Asumi, Darling…). Sa capacité les monte à +35 % pendant 10 s.",
+  "ou": "script : mark"
+ },
+ {
+  "id": "t1760",
+  "fr": "Mia, lien Spiral Soulmates : +20 % de dégâts, +10 % de vitesse",
+  "ou": "script : soutiensValides"
+ },
+ {
+  "id": "t1761",
+  "fr": "Mia, Spiral Power : +15 % de dégâts et de vitesse (invocations)",
+  "ou": "script : soutiensValides"
+ },
+ {
+  "id": "t1762",
+  "fr": "le boss prend 25 % de dégâts en moins des persos Magiques",
+  "ou": "script : rendreGuilde"
+ },
+ {
+  "id": "t1763",
+  "fr": "le boss prend 25 % de dégâts en moins des persos Physiques",
+  "ou": "script : rendreGuilde"
+ },
+ {
+  "id": "t1764",
+  "fr": "les brûlures font 50 % de dégâts en plus",
+  "ou": "script : rendreGuilde"
+ },
+ {
+  "id": "t1765",
+  "fr": "les saignements font 50 % de dégâts en plus",
+  "ou": "script : rendreGuilde"
+ },
+ {
+  "id": "t1766",
+  "fr": "les invocations font 25 % de dégâts en plus",
+  "ou": "script : rendreGuilde"
+ },
+ {
+  "id": "t1767",
+  "fr": "les capacités se rechargent 2 fois plus vite (−50 %)",
+  "ou": "script : rendreGuilde"
+ },
+ {
+  "id": "t1768",
+  "fr": "tes persos attaquent 50 % plus vite",
+  "ou": "script : rendreGuilde"
+ },
+ {
+  "id": "t1769",
+  "fr": "le boss arrive avec un bouclier de 50 points",
+  "ou": "script : rendreGuilde"
+ },
+ {
+  "id": "t1770",
+  "fr": "le boss prend de moins en moins de dégâts avec le temps (jusqu'à −{n} %)",
+  "ou": "script : rendreGuilde"
+ },
+ {
+  "id": "t1771",
+  "fr": "bonus",
+  "ou": "script : rendreGuilde"
+ },
+ {
+  "id": "t1772",
+  "fr": "malus",
+  "ou": "script : rendreGuilde"
+ },
+ {
+  "id": "t1773",
+  "fr": "Pour {perso} ({rar}, mutation {mut}) : chaque étoile coûte des Star Shards, ou de l'Essence pour les Limited, Exclusive et Champion jusqu'à 5★. Au-delà de 5★, chaque étoile demande aussi un Limit Break : 1 doublon du perso, ou 3 persos de la même rareté (depuis l'Update 16). Le prix est multiplié par celui de la mutation ({x}).",
+  "ou": "script : ajouter"
+ },
+ {
+  "id": "t1774",
+  "fr": "{liste} : dans le jeu, tu peux poser jusqu'à 3 fois le même perso, mais chaque exemplaire doit avoir une mutation différente (et pas « Aucune »). Meeku et Tote : une seule fois.",
   "ou": "script : rendreTeam"
  },
  {
-  "id": "t1722",
-  "fr": "Ce perso est déjà dans la team : dans le jeu, on ne peut pas poser 2 fois le même perso.",
+  "id": "t1775",
+  "fr": "Ce perso est déjà posé le nombre de fois maximum : 3 fois (chacun avec une mutation différente), ou 1 fois pour Meeku et Tote.",
   "ou": "script : majTeam"
+ },
+ {
+  "id": "t1776",
+  "fr": "persos qui invoquent",
+  "ou": "script : rendreSoutiens"
+ },
+ {
+  "id": "t1777",
+  "fr": "Les World Raids alternent : {liste}, chacun à son tour, toutes les {t}.",
+  "ou": "script : rendreWorldRaid"
+ },
+ {
+  "id": "t1778",
+  "fr": "Il a {pv} PV et tu as {d} pour le battre.",
+  "ou": "script : rendreWorldRaid"
+ },
+ {
+  "id": "t1779",
+  "fr": "Toutes les {s}, il frappe le sol : la moitié de tes persos sont étourdis {e} et réduits au silence {c} (plus de capacité).",
+  "ou": "script : rendreWorldRaid"
+ },
+ {
+  "id": "t1780",
+  "fr": "Récompenses sûres",
+  "ou": "script : rendreWorldRaid"
+ },
+ {
+  "id": "t1781",
+  "fr": "(seulement si {n} tombe aussi)",
+  "ou": "script : rendreWorldRaid"
+ },
+ {
+  "id": "t1782",
+  "fr": "Battre {n} ennemis dans une zone",
+  "ou": "script : rendreSaison"
+ },
+ {
+  "id": "t1783",
+  "fr": "Battre {n} élites dans une zone",
+  "ou": "script : rendreSaison"
+ },
+ {
+  "id": "t1784",
+  "fr": "Battre {n} boss dans une zone",
+  "ou": "script : rendreSaison"
+ },
+ {
+  "id": "t1785",
+  "fr": "Faire {n} rolls",
+  "ou": "script : rendreSaison"
+ },
+ {
+  "id": "t1786",
+  "fr": "Finir {n} vagues de la Tour infinie",
+  "ou": "script : rendreSaison"
+ },
+ {
+  "id": "t1787",
+  "fr": "Finir {n} étages d'une Element Tower",
+  "ou": "script : rendreSaison"
+ },
+ {
+  "id": "t1788",
+  "fr": "Gagner {n} raids",
+  "ou": "script : rendreSaison"
+ },
+ {
+  "id": "t1789",
+  "fr": "Finir {n} portails (il faut une clé)",
+  "ou": "script : rendreSaison"
+ },
+ {
+  "id": "t1790",
+  "fr": "{n} primes par jour, plus {b} Bounty Coins si tu les finis toutes.",
+  "ou": "script : rendreBounty"
+ },
+ {
+  "id": "t1791",
+  "fr": "Rareté de la prime",
+  "ou": "script : rendreBounty"
+ },
+ {
+  "id": "t1792",
+  "fr": "Tâches",
+  "ou": "script : rendreBounty"
+ },
+ {
+  "id": "t1793",
+  "fr": "Bounty Coins",
+  "ou": "script : rendreBounty"
+ },
+ {
+  "id": "t1794",
+  "fr": "Les tâches possibles",
+  "ou": "script : rendreBounty"
+ },
+ {
+  "id": "t1795",
+  "fr": "Boutique du Bounty Board",
+  "ou": "script : rendreBounty"
+ },
+ {
+  "id": "t1796",
+  "fr": "Les quêtes d'événement donnent la monnaie de l'événement ({m}).",
+  "ou": "script : rendreQuetes"
+ },
+ {
+  "id": "t1797",
+  "fr": "25 % de chance par pièce au World Raid Crusher (Night City)",
+  "ou": "set Streetkid : où l'avoir"
+ },
+ {
+  "id": "t1798",
+  "fr": "Quand une seule attaque touche plus de 10 ennemis : +35 % de dégâts pendant 15 s",
+  "ou": "set Driller's : bonus du set"
+ },
+ {
+  "id": "t1799",
+  "fr": "30 % de chance par pièce au World Raid Anti-Spiral",
+  "ou": "set Driller's : où l'avoir"
+ },
+ {
+  "id": "t1800",
+  "fr": "Non, seulement en combat (attaques qui touchent beaucoup d'ennemis)",
+  "ou": "set Driller's : compté dans le DPS affiché ?"
+ },
+ {
+  "id": "t1801",
+  "fr": "Roue des tickets de l'événement Mecha (Update 16)",
+  "ou": "épée Mecha Spear : où l'avoir"
+ },
+ {
+  "id": "t1802",
+  "fr": "World Raid Anti-Spiral : 30 %, seulement quand Simo tombe aussi. Sert à creuser pour la quête de Simo",
+  "ou": "épée Hand Drill : où l'avoir"
+ },
+ {
+  "id": "t1803",
+  "fr": "Elle n'attaque pas : toutes les 60 s, elle invoque Ignis-02 pendant 45 s. Ignis-02 copie ses dégâts, sa vitesse et ses dégâts crit, frappe 2 fois par attaque (petite zone) et commence à 0 % de chance crit : chaque attaque sur le même ennemi donne +1 cumul d'Aggression, et tous les 10 cumuls +10 % de chance crit (jusqu'à +100 %). Sa capacité Beast Mode (recharge 180 s) : +50 % de chance crit et +100 % de dégâts crit pendant 20 s.",
+  "ou": "perso Asumi : à quoi il sert"
+ },
+ {
+  "id": "t1804",
+  "fr": "Événement Mecha (jusqu'au 20 décembre 2026) : boutique de l'événement, 7 500 Mecha Coins (gagnés avec les quêtes de l'événement). À 3★, toutes les 5 attaques, Ignis-02 poignarde avec le Progressive Knife : 3 ticks de Laceration à 30 % (ils peuvent critter). Contre un boss, l'Aggression monte au maximum : elle crit tout le temps.",
+  "ou": "perso Asumi : conseil"
+ },
+ {
+  "id": "t1805",
+  "fr": "Elle n'attaque pas : elle invoque Rosaline pour toujours. Rosaline copie ses dégâts, sa vitesse et ses crits, et charge avec sa lance en ligne (elle transperce). Chaque follow-up d'un allié lui donne +5 % de dégâts (max +30 %), puis son attaque suivante fait 250 % et les cumuls repartent. Plus il y a d'invocations sur la carte, plus elle fait de dégâts (+5 à +25 %) mais attaque moins vite (−5 à −25 %).",
+  "ou": "perso Darling : à quoi il sert"
+ },
+ {
+  "id": "t1806",
+  "fr": "Événement Mecha (jusqu'au 20 décembre 2026) : boutique de l'événement, 10 000 Mecha Coins (gagnés avec les quêtes de l'événement). À 3★, chaque seconde sans tuer ni aider à tuer lui donne +1 % de vitesse d'attaque (max +15 %) : contre un boss, elle est toujours au max.",
+  "ou": "perso Darling : conseil"
+ },
+ {
+  "id": "t1807",
+  "fr": "Elle n'attaque pas : elle donne Spiral Power à 3 invocations alliées au hasard (+15 % de dégâts, de vitesse d'attaque et de vitesse de marche). Sa capacité (recharge 105 s) donne Super Spiral Power à toutes les invocations pendant 10 s : +35 % de dégâts, de vitesse d'attaque et de vitesse de marche.",
+  "ou": "perso Mia : à quoi il sert"
+ },
+ {
+  "id": "t1808",
+  "fr": "Tour infinie : elle tombe entre les vagues 300 et 349. Lien avec Simo (Spiral) : son Mecha a toujours +20 % de dégâts, +10 % de vitesse d'attaque et +25 % de dégâts aux boss. À poser avec des persos qui invoquent (Asumi, Darling, Junwo (Monarch)…).",
+  "ou": "perso Mia : conseil"
+ },
+ {
+  "id": "t1809",
+  "fr": "Il ne combat pas : il reste sur sa place tant qu'il n'a pas de Mecha. Il sert à faire la quête qui le transforme en Simo (Mecha), puis en Simo (Spiral).",
+  "ou": "perso Simo : à quoi il sert"
+ },
+ {
+  "id": "t1810",
+  "fr": "30 % de chance au World Raid Anti-Spiral (il alterne avec Crusher toutes les 2 h). La Hand Drill (arme) tombe aussi à 30 %, seulement avec lui. Quête de Simo : parle au gamin de la Plaza, puis creuse avec la Hand Drill (touche F) aux 4 endroits que le jeu te donne pour trouver les 4 pièces du Mecha, et lie-les à un Simo.",
+  "ou": "perso Simo : conseil"
+ },
+ {
+  "id": "t1811",
+  "fr": "Il pilote son Mecha avec Z (Slam), X (Drill Punch) et C (Headbutt). Quand un boss est sur la carte, +15 % de dégâts aux boss. Toutes les 3 attaques, la suivante fait +10 %. Sa capacité (recharge 80 s) fonce en ligne et transperce tous les ennemis à 200 %.",
+  "ou": "perso Simo (Mecha) : à quoi il sert"
+ },
+ {
+  "id": "t1812",
+  "fr": "Quête de Simo : parle au gamin de la Plaza, puis creuse avec la Hand Drill (touche F) aux 4 endroits que le jeu te donne pour trouver les 4 pièces du Mecha, et lie-les à un Simo. Ensuite, fais combattre le Mecha pour remplir ses 4 barres (Core, Face, Arms, Legs) ; une fois chargé, fais-lui taper l'Anti-Spiral pour qu'il devienne Simo (Spiral).",
+  "ou": "perso Simo (Mecha) : conseil"
+ },
+ {
+  "id": "t1813",
+  "fr": "Il pilote son Mecha avec Z (Double Boomerang, 2 coups), X (Blazing Chariot : coup de pied en ligne qui brûle 3 × 20 %) et C (Space Time Spinning Punch : soulève sa cible 3 s). Toutes les 3 attaques, la suivante fait +20 % de dégâts, +25 % aux boss et saigne (5 × 15 %). Chaque boss tué par le Mecha monte Super Drill Core : jusqu'à +50 % de dégâts aux boss (10 boss). Sa capacité Giga Drill Break (recharge 115 s) : 1000 % sur 1 ennemi qu'elle étourdit 2 s, 300 % aux autres, ×2 sur les boss.",
+  "ou": "perso Simo (Spiral) : à quoi il sert"
+ },
+ {
+  "id": "t1814",
+  "fr": "Évolution de Simo (Mecha) : charge les 4 barres du Mecha, puis fais-lui taper l'Anti-Spiral au World Raid. Lien avec Mia : tant que Mia est posée, son Mecha a +20 % de dégâts, +10 % de vitesse d'attaque et +25 % de dégâts aux boss.",
+  "ou": "perso Simo (Spiral) : conseil"
+ },
+ {
+  "id": "t1815",
+  "fr": "Derrière tes persos, derrière le pilier.",
+  "ou": "script : imageObjet"
+ },
+ {
+  "id": "t1816",
+  "fr": "Le jeu de base (là où tu arrives)",
+  "ou": "script : imageObjet"
+ },
+ {
+  "id": "t1817",
+  "fr": "À gauche du portail des raids.",
+  "ou": "script : imageObjet"
+ },
+ {
+  "id": "t1818",
+  "fr": "Raid Rio's Mansion (n'importe quelle difficulté)",
+  "ou": "script : imageObjet"
+ },
+ {
+  "id": "t1819",
+  "fr": "Au pilier le plus proche de Rio, de son côté.",
+  "ou": "script : imageObjet"
+ },
+ {
+  "id": "t1820",
+  "fr": "Zone 22 : 11th Ward",
+  "ou": "script : imageObjet"
+ },
+ {
+  "id": "t1821",
+  "fr": "En haut à gauche de la zone.",
+  "ou": "script : imageObjet"
+ },
+ {
+  "id": "t1822",
+  "fr": "Raid Crimson Gate, le portail d'Igris (n'importe quelle difficulté)",
+  "ou": "script : imageObjet"
+ },
+ {
+  "id": "t1823",
+  "fr": "À gauche du boss.",
+  "ou": "script : imageObjet"
+ },
+ {
+  "id": "t1824",
+  "fr": "Zone 3 : Planek",
+  "ou": "script : imageObjet"
+ },
+ {
+  "id": "t1825",
+  "fr": "Dans le coin en haut à droite, derrière l'arbre.",
+  "ou": "script : imageObjet"
+ },
+ {
+  "id": "t1826",
+  "fr": "Zone 23 : Falconia",
+  "ou": "script : imageObjet"
+ },
+ {
+  "id": "t1827",
+  "fr": "Au centre de la carte.",
+  "ou": "script : imageObjet"
+ },
+ {
+  "id": "t1828",
+  "fr": "Raid de guilde (entraînement ou vrai)",
+  "ou": "script : imageObjet"
+ },
+ {
+  "id": "t1829",
+  "fr": "Derrière le support des persos.",
+  "ou": "script : imageObjet"
+ },
+ {
+  "id": "t1830",
+  "fr": "La quête de Simo : où creuser les pièces du Mecha",
+  "ou": "script : blocQueteSimo"
+ },
+ {
+  "id": "t1831",
+  "fr": "Il te faut un Simo et une Hand Drill. Les deux tombent au World Raid Anti-Spiral (30 % chacun ; la Hand Drill seulement si Simo tombe aussi).",
+  "ou": "script : blocQueteSimo"
+ },
+ {
+  "id": "t1832",
+  "fr": "Parle au gamin dans la Plaza : il te donne {n} endroits où creuser, tirés au hasard parmi les {t} du tableau.",
+  "ou": "script : blocQueteSimo"
+ },
+ {
+  "id": "t1833",
+  "fr": "Tiens la Hand Drill en main : elle brille quand tu es à moins de {b} studs d'un de tes endroits, de plus en plus fort quand tu t'approches. À moins de {r} studs, appuie sur {k} pour creuser.",
+  "ou": "script : blocQueteSimo"
+ },
+ {
+  "id": "t1834",
+  "fr": "Chaque endroit donne une pièce : {liste}. Avec les {n}, retourne voir le gamin et lie-les à un Simo : il devient Simo (Mecha).",
+  "ou": "script : blocQueteSimo"
+ },
+ {
+  "id": "t1835",
+  "fr": "Fais combattre Simo (Mecha) pour charger les 4 barres du Mecha (objectifs du jeu : {b}).",
+  "ou": "script : blocQueteSimo"
+ },
+ {
+  "id": "t1836",
+  "fr": "Quand le Mecha est chargé, fais-lui taper l'Anti-Spiral au World Raid : il devient Simo (Spiral).",
+  "ou": "script : blocQueteSimo"
+ },
+ {
+  "id": "t1837",
+  "fr": "Où",
+  "ou": "script : blocQueteSimo"
+ },
+ {
+  "id": "t1838",
+  "fr": "Endroit exact",
+  "ou": "script : blocQueteSimo"
+ },
+ {
+  "id": "t1839",
+  "fr": "Tes endroits ne sont pas les mêmes que ceux des autres joueurs. Si ta Hand Drill reste éteinte à un endroit du tableau, ce n'est pas un des tiens (le jeu dit « Your drill feels no spiral energy here »). Le gamin peut tout recommencer : la foreuse montre alors de nouveaux endroits, et tu gardes les pièces déjà trouvées.",
+  "ou": "script : blocQueteSimo"
  }
 ]

@@ -16,6 +16,16 @@ var MECA = {
     { id: "liege", type: "barre", nom: N("Crits comptés (lien My Liege avec Junwo (Monarch))"), max: 5553, pas: 1, par: { dmg: 0.015 }, txt: N("+0,015 % de dégâts par crit, jusqu'à +83,3 %.") }
   ],
   "Asura": [{ id: "capa", type: "case", capa: true, nom: "Compass Needle", e: { dmg: 10 }, txt: N("+10 % de dégâts pendant 20 s.") }],
+  // Update 16
+  "Asumi": [
+    { id: "agg", type: "barre", nom: "Aggression", max: 100, pas: 10, unite: N("cumuls"), paliers: [10, 20, 30, 40, 50, 60, 70, 80, 90, 100].map(function (n) { return [n, { cc: n }]; }), txt: N("Ignis-02 : +10 % de chance crit tous les 10 coups de suite sur le même ennemi (il commence à 0 %, pas compté ici).") },
+    { id: "capa", type: "case", capa: true, nom: "Beast Mode", e: { cc: 50, cd: 100 }, txt: N("+50 % de chance crit et +100 % de dégâts crit pendant 20 s, quand Ignis-02 est sur la carte.") }
+  ],
+  "Darling": [
+    { id: "sync", type: "barre", nom: "Synchronization", max: 30, pas: 5, unite: "%", par: { dmg: 1 }, txt: N("+5 % de dégâts par follow-up d'un allié, jusqu'à +30 % : ensuite son attaque fait 250 % et ça repart à 0.") },
+    { id: "bloodlust", type: "barre", etoiles: 3, nom: "Klaxosaur Bloodlust", max: 15, pas: 1, unite: "%", par: { vit: 1 }, txt: N("+1 % de vitesse d'attaque par seconde sans kill, jusqu'à +15 % (3★).") }
+  ],
+  "Simo (Spiral)": [{ id: "mia", type: "case", auto: true, nom: N("Lien Spiral Soulmates (Mia posée)"), e: { dmg: 20, vit: 10 }, txt: N("+20 % de dégâts, +10 % de vitesse d'attaque et +25 % de dégâts aux boss (les dégâts aux boss ne sont pas comptés ici).") }],
   "Atomic": [{ id: "mana", type: "case", auto: true, nom: N("Mana Emission (2 voisins Magiques)"), e: { dmg: 15 } }],
   "Bald (Serious)": [{ id: "capa", type: "case", capa: true, nom: "Serious Side Hops", e: { dmg: 25, vit: 25 }, txt: N("+25 % de dégâts et +25 % de vitesse d'attaque pendant 15 s, quand aucun autre coup de sa capacité ne se lance.") }],
   "Blaze": [{ id: "capa", type: "case", capa: true, auto: true, nom: N("Ninth Form (synergie The Pillars, 3 Hashira)"), e: { dmg: 10 }, txt: N("+10 % de dégâts pour toute la team pendant 60 s.") }],
@@ -132,7 +142,8 @@ var SOUTIENS = [
   { de: "Crimson", capa: true, cible: "P", e: { ampli: 20 }, txt: N("Capacité : les ennemis sont 20 % Broken pendant 10 s.") },
   { de: "Maturo (Fox)", cible: "M", e: { ampli: 10 }, txt: N("Ses orbes rendent les ennemis Exposed : +10 % de dégâts Magiques reçus.") },
   { de: "Shaman", e: { ampli: 10 }, txt: N("Une attaque sur 3 rend les ennemis touchés 10 % Vulnerable pendant 10 s.") },
-  { de: "Joe (Act 4)", e: { ampli: 10 }, txt: N("Infinite Spin rend l'ennemi jusqu'à 10 % Vulnerable (20 % à 3★).") }
+  { de: "Joe (Act 4)", e: { ampli: 10 }, txt: N("Infinite Spin rend l'ennemi jusqu'à 10 % Vulnerable (20 % à 3★).") },
+  { de: "Mia", cible: "invoc", e: { dmg: 15, vit: 15 }, txt: N("Spiral Power : +15 % de dégâts et de vitesse d'attaque à 3 invocations alliées (Asumi, Darling…). Sa capacité les monte à +35 % pendant 10 s.") }
 ];
 var SOUTIEN = {}; SOUTIENS.forEach(function (s) { SOUTIEN[s.de] = s; });
 
@@ -197,11 +208,14 @@ function effetsPerso(p, b, enEquipe) {
   return ex;
 }
 /* boosts des alliés cochés dans le simulateur (b.soutiens) */
+/* un perso qui fait ses dégâts avec des invocations (Asumi, Darling…) : la tier list le sait (p.mc[mode].iv) */
+function estInvocateur(p) { return !!(p && p.mc && Object.keys(p.mc).some(function (m) { return p.mc[m] && p.mc[m].iv >= 0.3; })); }
 function effetsSoutiens(p, b) {
   var ex = exVide(), s = b.soutiens || {};
   Object.keys(s).forEach(function (de) {
     var x = SOUTIEN[de], v = s[de]; if (!x || !v || de === p.n) return;
     if (x.cible === "M" || x.cible === "P") { if (p.ca !== x.cible && p.ca !== "X") return; }
+    else if (x.cible === "invoc") { if (!estInvocateur(p)) return; }
     else if (x.cible && (p.tags || []).indexOf(x.cible) < 0) return;
     var e = x.e;
     if (x.par) { var n = typeof v === "number" ? v : x.param.defaut; e = {}; Object.keys(x.par).forEach(function (k) { e[k] = x.par[k] * n + ((x.base || {})[k] || 0); }); }
@@ -242,6 +256,13 @@ var REGLES_CAPA = [
   { de: "Tasuke (Susan)", fn: function (c, i) { if (c.place("Maturo (Fox)")) c.donne(i, i, "dmg", 10, T("Tasuke (Susan), lien Indra & Asura : +10 % de dégâts")); } },
   { de: "Shaman", fn: function (c, i) { c.tous(function (j) { c.donne(i, j, "ampli", 10, T("Shaman : ennemis 10 % Vulnerable")); }); } },
   { de: "Joe (Act 4)", fn: function (c, i) { var v = (c.b(i).etoiles || 0) >= 3 ? 20 : 10; c.tous(function (j) { c.donne(i, j, "ampli", v, T("Joe (Act 4) : ennemis {v} % Vulnerable", { v: v })); }); } },
+  { de: "Mia", fn: function (c, i) {
+    c.tous(function (j) {
+      if (j === i) return;
+      if (c.p(j).n === "Simo (Spiral)") c.donneE(i, j, { dmg: 20, vit: 10 }, T("Mia, lien Spiral Soulmates : +20 % de dégâts, +10 % de vitesse"));
+      else if (estInvocateur(c.p(j))) c.donneE(i, j, { dmg: 15, vit: 15 }, T("Mia, Spiral Power : +15 % de dégâts et de vitesse (invocations)"));
+    });
+  } },
   { de: "Junwo (Monarch)", fn: function (c, i) {
     if (c.place("Crimson")) c.donne(i, i, "dmg", 10, T("Junwo (Monarch), lien Crimson : +10 % de dégâts"));
     if (c.place("Ant")) c.donne(i, i, "cd", 30, T("Junwo (Monarch), lien Ant : +30 % de dégâts crit"));
@@ -298,7 +319,7 @@ function htmlSoutiens(p, b) {
   var s = b.soutiens || {};
   return SOUTIENS.map(function (x) {
     if (x.de === p.n) return "";
-    var touche = !x.cible || ((x.cible === "M" || x.cible === "P") ? (p.ca === x.cible || p.ca === "X") : (p.tags || []).indexOf(x.cible) >= 0);
+    var touche = !x.cible || (x.cible === "invoc" ? estInvocateur(p) : (x.cible === "M" || x.cible === "P") ? (p.ca === x.cible || p.ca === "X") : (p.tags || []).indexOf(x.cible) >= 0);
     var coche = !!s[x.de], param = "";
     if (x.param && coche) {
       var pv = typeof s[x.de] === "number" ? s[x.de] : x.param.defaut;

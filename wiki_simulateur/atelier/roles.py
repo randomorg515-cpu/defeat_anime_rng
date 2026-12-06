@@ -76,6 +76,8 @@ CC = {
     "Vincent": (5, [["stun", "carte", "3e"], ["stun", "cible", "syn"]]),  # Judgement Cut End : gel 3 s de tous (ignore le CC Lockout)
     "Phantom": (3, [["slow", "cible", "att"], ["stun", "cible", "att"]]),  # Nightveil : Sukunda (85 % ralentit, 15 % gèle 2 s)
     "4A": (3, [["slow", "zone", "cap"]]),  # Pod réglé sur Slow : −35 % pendant 6 s, toutes les 17 s
+    # Update 16 (Spiral Rising)
+    "Simo (Spiral)": (3, [["stun", "cible", "cap"], ["stun", "cible", "att"]]),  # Giga Drill Break : étourdit 2 s ; touche C : soulève 3 s
 }
 
 # inv : invocations alliées (pour le set Crimson : +10 % pendant 10 s à chaque invocation, max +30 %)
@@ -96,6 +98,7 @@ INVOC = {
     "Ereh": ["", 0, 1],
     "Potential": ["", 0, 1],
     "Tezu": ["", 0, 1],
+    "Asumi": ["cap", 60, 0],  # Ignis-02 toutes les 60 s (pendant 45 s)
 }
 
 P = json.load(open(os.path.join(ICI, "persos.json"), encoding="utf-8"))

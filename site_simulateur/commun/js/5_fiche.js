@@ -50,6 +50,39 @@ function imageObjet(n, classe) {
   var f = (JEU.imgObj || {})[n];
   return f ? '<span class="' + classe + '"><img src="../commun/objets/' + esc(f) + '.webp" alt="" loading="lazy" decoding="async"></span>' : "";
 }
+/* ---------- Update 16 : la quête de Simo, sur les fiches de Simo, Simo (Mecha) et Simo (Spiral) ----------
+   Les 8 endroits viennent du jeu (JEU.quete_simo.sites, dans le même ordre) : le jeu en donne 4 à chaque joueur. */
+var PERSOS_QUETE_SIMO = { "Simo": 1, "Simo (Mecha)": 1, "Simo (Spiral)": 1 };
+var ENDROITS_SIMO = [
+  [N("Tour infinie"), N("Derrière tes persos, derrière le pilier.")],
+  [N("Le jeu de base (là où tu arrives)"), N("À gauche du portail des raids.")],
+  [N("Raid Rio's Mansion (n'importe quelle difficulté)"), N("Au pilier le plus proche de Rio, de son côté.")],
+  [N("Zone 22 : 11th Ward"), N("En haut à gauche de la zone.")],
+  [N("Raid Crimson Gate, le portail d'Igris (n'importe quelle difficulté)"), N("À gauche du boss.")],
+  [N("Zone 3 : Planek"), N("Dans le coin en haut à droite, derrière l'arbre.")],
+  [N("Zone 23 : Falconia"), N("Au centre de la carte.")],
+  [N("Raid de guilde (entraînement ou vrai)"), N("Derrière le support des persos.")]
+];
+function blocQueteSimo(p) {
+  var q = JEU.quete_simo; if (!PERSOS_QUETE_SIMO[p.n] || !q || !q.sites) return "";
+  var lignes = q.sites.map(function (x, i) {
+    var fr = ENDROITS_SIMO[i], ou = fr ? T(fr[0]) : String(x.en || "").split(" - ")[0], quoi = fr ? T(fr[1]) : String(x.en || "").split(" - ").slice(1).join(" - ");
+    return '<tr><td class="num">' + (i + 1) + "</td><td><b>" + esc(ou) + "</b></td><td>" + esc(quoi) + "</td></tr>";
+  }).join("");
+  var barres = (q.barres || []).map(function (b) { return esc(b[0]) + " " + nb(b[1]); }).join(" · ");
+  return '<details class="pli quete-simo" open><summary>' + T("La quête de Simo : où creuser les pièces du Mecha") + "</summary>" +
+    '<ol class="etapes">' +
+    "<li>" + T("Il te faut un Simo et une Hand Drill. Les deux tombent au World Raid Anti-Spiral (30 % chacun ; la Hand Drill seulement si Simo tombe aussi).") + "</li>" +
+    "<li>" + T("Parle au gamin dans la Plaza : il te donne {n} endroits où creuser, tirés au hasard parmi les {t} du tableau.", { n: q.par_partie || 4, t: q.sites.length }) + "</li>" +
+    "<li>" + T("Tiens la Hand Drill en main : elle brille quand tu es à moins de {b} studs d'un de tes endroits, de plus en plus fort quand tu t'approches. À moins de {r} studs, appuie sur {k} pour creuser.", { b: q.brille || 220, r: q.creuser || 7, k: esc(q.touche || "F") }) + "</li>" +
+    "<li>" + T("Chaque endroit donne une pièce : {liste}. Avec les {n}, retourne voir le gamin et lie-les à un Simo : il devient Simo (Mecha).", { liste: (q.pieces || []).map(esc).join(", "), n: (q.pieces || []).length || 4 }) + "</li>" +
+    "<li>" + T("Fais combattre Simo (Mecha) pour charger les 4 barres du Mecha (objectifs du jeu : {b}).", { b: barres }) + "</li>" +
+    "<li>" + T("Quand le Mecha est chargé, fais-lui taper l'Anti-Spiral au World Raid : il devient Simo (Spiral).") + "</li>" +
+    "</ol>" +
+    '<div class="tableau"><table><thead><tr><th>#</th><th>' + T("Où") + "</th><th>" + T("Endroit exact") + "</th></tr></thead><tbody>" + lignes + "</tbody></table></div>" +
+    '<p class="aide">' + T("Tes endroits ne sont pas les mêmes que ceux des autres joueurs. Si ta Hand Drill reste éteinte à un endroit du tableau, ce n'est pas un des tiens (le jeu dit « Your drill feels no spiral energy here »). Le gamin peut tout recommencer : la foreuse montre alors de nouveaux endroits, et tu gardes les pièces déjà trouvées.") + "</p>" +
+    "</details>";
+}
 function ouvrirFiche(nom, garderFocus) {
   var p = PAR_NOM[nom]; if (!p) return;
   if (!garderFocus) dernierFocus = document.activeElement;
@@ -67,7 +100,7 @@ function ouvrirFiche(nom, garderFocus) {
       (p.sy && p.sy.nom ? "<div><dt>" + T("Synergie") + "</dt><dd>" + esc(p.sy.nom) + (p.sy.condition ? dp() + esc(condSyn(p.sy.condition)) : "") + "</dd></div>" : "") +
       (p.de && p.de.length ? "<div><dt>" + T("Vient de") + "</dt><dd>" + p.de.map(lienFiche).join(", ") + "</dd></div>" : "") +
       (p.ev && p.ev.length ? "<div><dt>" + T("Évolue en") + "</dt><dd>" + p.ev.map(lienFiche).join(", ") + "</dd></div>" : "") +
-    "</dl>" +
+    "</dl>" + blocQueteSimo(p) +
     '<div class="ligne-btn"><button type="button" class="btn prim" id="fen-simuler">' + T("Tester ce perso") + '</button><button type="button" class="btn" id="fen-jelai" aria-pressed="' + jeLAi(p.n) + '">' + (jeLAi(p.n) ? "✓ " + T("Je l'ai") : T("Je l'ai")) + "</button>" + (p.t ? '<a class="btn" href="https://trello.com/c/' + esc(p.t) + '" target="_blank" rel="noopener">' + T("Carte Trello") + "</a>" : "") + "</div>" +
     "<h3>" + T("Capacités (texte du jeu)") + '</h3><div class="kit" style="max-height:none">' + kitHtml(p.k) + "</div>";
   el("voile").hidden = false;

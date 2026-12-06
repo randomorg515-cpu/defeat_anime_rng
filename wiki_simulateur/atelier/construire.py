@@ -55,7 +55,7 @@ MENU = [
     ("Persos", [("units.html", "Tous les persos"), ("tierlist.html", "Index et tier list"), ("tiers.html", "Tier list par mode"), ("traits.html", "Traits"), ("mutations.html", "Mutations")]),
     ("Objets", [("gear.html", "Objets et accessoires"), ("gear.html#caisses", "Caisses et capsules"), ("boutiques.html", "Boutiques et passes")]),
     ("Monde", [("world.html#zones", "Zones"), ("world.html#raids", "Raids"), ("world.html#world-raid", "World Raid"), ("world.html#element-tower", "Element Tower"),
-               ("world.html#tour-infinie", "Tour infinie"), ("world.html#defis", "Défis"), ("world.html#quetes", "Quêtes"), ("world.html#codes", "Codes")]),
+               ("world.html#tour-infinie", "Tour infinie"), ("world.html#defis", "Bounty Board"), ("world.html#quetes", "Quêtes"), ("world.html#codes", "Codes")]),
     ("Progression", [("gameplay.html", "Règles du jeu"), ("tree.html", "Arbre de compétences"), ("prestige.html", "Prestiges")]),
     ("Nouveautés", "news.html"),
 ]  # fin du menu
