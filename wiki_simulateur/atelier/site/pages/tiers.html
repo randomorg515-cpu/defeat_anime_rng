@@ -1,0 +1,20 @@
+<section id="vue-tiers">
+  <div class="vue-tete">
+    <h2>Tier list par mode</h2>
+    <p>Une tier list calculée par le site, pour chaque mode de jeu, sans reprendre les tier lists des joueurs. Chaque perso est noté avec son build max (10★, meilleur trait, meilleurs accessoires) et sa meilleure mutation pour ce mode : ses dégâts (sur un boss ou en vagues), ses contrôles et ses boosts d'équipe. Clique sur un perso pour voir sa fiche.</p>
+  </div>
+
+  <div class="section">
+    <div class="filtres trois">
+      <label class="champ" for="t-mode">Mode de jeu<select id="t-mode"></select></label>
+      <label class="champ" for="t-elem">Élément<select id="t-elem"></select></label>
+      <label class="col-case t-mien"><input type="checkbox" id="t-mien"> <span>Seulement mes persos <span class="aide" id="t-mien-aide"></span></span></label>
+    </div>
+    <p class="aide" id="t-explique"></p>
+    <p class="aide">Touche ou survole un perso pour voir pourquoi il est à cette place.</p>
+    <div class="tiers" id="t-liste"></div>
+    <div class="t-bulle" id="t-bulle" role="dialog" aria-label="Pourquoi cette place" hidden></div>
+    <p class="aide">Ce qui dépend des kills ou de la cible change selon le mode : en vagues, les ennemis meurent vite (la Faim de Ken (Centipede) reste basse, les cumuls sur un même ennemi restent petits, les bonus de kills marchent) ; contre un boss seul, c'est l'inverse. Tout le texte de chaque perso est compté (passifs, passif 3★, capacité, synergie, lien) ; les synergies et les liens sont comptés comme actifs, comme si tu jouais la famille ou le perso lié.</p>
+    <p class="aide">Avec un élément choisi, les rangs sont faits seulement entre les persos de cet élément (pratique pour les Element Towers). Les formes temporaires (Marked) ne sont pas classées : elles viennent de leur forme normale. C'est un calcul : le placement, les synergies et ta façon de jouer peuvent changer les choses.</p>
+  </div>
+</section>

@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="{{LOCALE}}" data-langue="{{LANGUE}}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>{{TITRE}}</title>
+<meta name="description" content="Simulateur de build, créateur de team et wiki de Defeat Anime RNG (site de fan, non officiel).">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Defeat Anime RNG">
+<meta property="og:title" content="{{TITRE}}">
+<meta property="og:description" content="Simulateur de build, créateur de team et wiki de Defeat Anime RNG (site de fan, non officiel).">
+<meta property="og:url" content="{{SITE}}/{{LANGUE}}/{{FICHIER}}">
+<meta property="og:image" content="{{SITE}}/commun/apercu.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="{{LOCALE_OG}}">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#b45309">
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="192x192" href="../commun/icone-192.png">
+<link rel="apple-touch-icon" href="../commun/icone-180.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="DA RNG Wiki">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="../commun/style.css">
+{{AUTRES_LANGUES}}
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <div class="marque"><b>Simulateur Defeat Anime RNG</b><span>Update 15 · bac à sable</span></div>
+    <div class="recherche-site" id="recherche-site" role="search">
+      <button type="button" class="rs-bouton" id="rs-bouton" aria-label="Chercher dans le site"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></button>
+      <label class="sr" for="rs-champ">Chercher dans le site</label>
+      <input id="rs-champ" type="search" placeholder="Chercher un perso, un objet…" autocomplete="off" spellcheck="false" role="combobox" aria-expanded="false" aria-controls="rs-liste" aria-autocomplete="list">
+      <div class="liste-choix rs-liste" id="rs-liste" role="listbox" aria-label="Résultats" hidden></div>
+    </div>
+    <details class="langue" id="langue">
+      <summary><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg><span class="sr">Langue : </span><span id="langue-code">FR</span><svg class="chevron" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5"/></svg></summary>
+      <div class="langue-menu" id="langue-menu"></div>
+    </details>
+    <nav class="onglets" aria-label="Pages du wiki">
+{{NAV}}
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+
+{{PAGE}}
+
+<div class="pied">
+  <span>Sources : chiffres officiels du jeu (persos, capacités, traits, mutations, objets, zones, raids, chances, pitié, améliorations, calcul du DPS), Trello officiel (où trouver les persos, images), joueurs de la communauté (tier list, conseils).</span>
+  <span>Mis à jour le 29 novembre 2026 (Update 15).</span>
+  <span>Le DPS affiché a été testé sur 8 vrais persos posés dans le jeu : même chiffre que le jeu.</span>
+  <span>Site de fan, non officiel. Il n'est pas lié aux créateurs de Defeat Anime RNG ni à Roblox.</span>
+  <span>Sur téléphone, ajoute le site à ton écran d'accueil (menu du navigateur, ou bouton Partager puis « Sur l'écran d'accueil ») : il s'ouvre comme une appli, même sans internet. <button type="button" class="btn petit" id="btn-installer" hidden>Installer le site</button></span>
+</div>
+</main>
+
+<div class="voile" id="voile" hidden><div class="fenetre" role="dialog" aria-modal="true" aria-labelledby="fen-titre" id="fenetre"></div></div>
+
+{{SCRIPTS}}
+</body>
+</html>

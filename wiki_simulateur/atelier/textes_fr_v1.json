@@ -1,0 +1,3567 @@
+[
+ {
+  "id": "t001",
+  "fr": "Simulateur Defeat Anime RNG",
+  "ou": "page : b"
+ },
+ {
+  "id": "t002",
+  "fr": "Update 13 · bac à sable",
+  "ou": "page : span"
+ },
+ {
+  "id": "t003",
+  "fr": "Langue :",
+  "ou": "page : span"
+ },
+ {
+  "id": "t004",
+  "fr": "FR",
+  "ou": "page : span"
+ },
+ {
+  "id": "t005",
+  "fr": "Pages du wiki",
+  "ou": "page : attribut aria-label"
+ },
+ {
+  "id": "t006",
+  "fr": "Simulateur",
+  "ou": "page : a"
+ },
+ {
+  "id": "t007",
+  "fr": "Team",
+  "ou": "page : a"
+ },
+ {
+  "id": "t008",
+  "fr": "Persos",
+  "ou": "page : a"
+ },
+ {
+  "id": "t009",
+  "fr": "Index",
+  "ou": "page : a"
+ },
+ {
+  "id": "t010",
+  "fr": "Objets",
+  "ou": "page : a"
+ },
+ {
+  "id": "t011",
+  "fr": "Mutations",
+  "ou": "page : a"
+ },
+ {
+  "id": "t012",
+  "fr": "Traits",
+  "ou": "page : a"
+ },
+ {
+  "id": "t013",
+  "fr": "Arbre",
+  "ou": "page : a"
+ },
+ {
+  "id": "t014",
+  "fr": "Prestiges",
+  "ou": "page : a"
+ },
+ {
+  "id": "t015",
+  "fr": "Simulateur de build",
+  "ou": "page : h2"
+ },
+ {
+  "id": "t016",
+  "fr": "Choisis un perso, puis donne-lui ses étoiles, sa mutation, son trait et ses accessoires. Le DPS se met à jour tout de suite. Les chiffres des traits, des mutations et des accessoires viennent de la base de données du jeu.",
+  "ou": "page : p"
+ },
+ {
+  "id": "t017",
+  "fr": "Perso à tester",
+  "ou": "page : label"
+ },
+ {
+  "id": "t018",
+  "fr": "Tape un nom : Asura, Ken, Mab…",
+  "ou": "page : attribut placeholder"
+ },
+ {
+  "id": "t019",
+  "fr": "Étoiles",
+  "ou": "page : h3"
+ },
+ {
+  "id": "t020",
+  "fr": "Mutation",
+  "ou": "page : h3"
+ },
+ {
+  "id": "t021",
+  "fr": "Trait",
+  "ou": "page : h3"
+ },
+ {
+  "id": "t022",
+  "fr": "Trait du perso",
+  "ou": "page : label"
+ },
+ {
+  "id": "t023",
+  "fr": "Accessoires",
+  "ou": "page : h3"
+ },
+ {
+  "id": "t024",
+  "fr": "Mode créatif : tes propres bonus",
+  "ou": "page : summary"
+ },
+ {
+  "id": "t025",
+  "fr": "Ajoute des bonus qui n'existent pas encore dans le simulateur (un buff, un passif, une nouvelle mise à jour…). Laisse à 0 pour rester comme le vrai jeu.",
+  "ou": "page : p"
+ },
+ {
+  "id": "t026",
+  "fr": "Dégâts +%",
+  "ou": "page : label"
+ },
+ {
+  "id": "t027",
+  "fr": "Vitesse +%",
+  "ou": "page : label"
+ },
+ {
+  "id": "t028",
+  "fr": "Chance crit +%",
+  "ou": "page : label"
+ },
+ {
+  "id": "t029",
+  "fr": "Dégâts crit +%",
+  "ou": "page : label"
+ },
+ {
+  "id": "t030",
+  "fr": "Changer les stats de base du perso (si le jeu a changé ses chiffres) :",
+  "ou": "page : p"
+ },
+ {
+  "id": "t031",
+  "fr": "Dégâts de base (ex : 1.7M)",
+  "ou": "page : label"
+ },
+ {
+  "id": "t032",
+  "fr": "du jeu",
+  "ou": "page : attribut placeholder"
+ },
+ {
+  "id": "t033",
+  "fr": "Secondes entre 2 attaques",
+  "ou": "page : label"
+ },
+ {
+  "id": "t034",
+  "fr": "Build max",
+  "ou": "page : button"
+ },
+ {
+  "id": "t035",
+  "fr": "Tout enlever",
+  "ou": "page : button"
+ },
+ {
+  "id": "t036",
+  "fr": "« Build max » essaie toutes les mutations des tirages, tous les traits, les sets et les stats, et garde le build qui donne le plus gros DPS à ce perso.",
+  "ou": "page : p"
+ },
+ {
+  "id": "t037",
+  "fr": "DPS affiché",
+  "ou": "page : span"
+ },
+ {
+  "id": "t038",
+  "fr": "Le DPS que le jeu affiche au-dessus du perso : coups critiques moyens compris, sans passif ni buff d'allié.",
+  "ou": "page : span"
+ },
+ {
+  "id": "t039",
+  "fr": "En combat, au mieux",
+  "ou": "page : span"
+ },
+ {
+  "id": "t040",
+  "fr": "Dégâts par coup",
+  "ou": "page : span"
+ },
+ {
+  "id": "t041",
+  "fr": "Temps entre 2 coups",
+  "ou": "page : span"
+ },
+ {
+  "id": "t042",
+  "fr": "Crit : chance · un crit fait",
+  "ou": "page : span"
+ },
+ {
+  "id": "t043",
+  "fr": "Recharge de la capacité",
+  "ou": "page : span"
+ },
+ {
+  "id": "t044",
+  "fr": "Gain sur le perso nu",
+  "ou": "page : span"
+ },
+ {
+  "id": "t045",
+  "fr": "×1",
+  "ou": "page : b"
+ },
+ {
+  "id": "t046",
+  "fr": "Le calcul, étape par étape",
+  "ou": "page : summary"
+ },
+ {
+  "id": "t047",
+  "fr": "Comparer avec le jeu",
+  "ou": "page : span"
+ },
+ {
+  "id": "t048",
+  "fr": "Mets le perso comme dans ton jeu, puis tape le DPS affiché au-dessus de lui.",
+  "ou": "page : p"
+ },
+ {
+  "id": "t049",
+  "fr": "ex : 19.9M",
+  "ou": "page : attribut placeholder"
+ },
+ {
+  "id": "t050",
+  "fr": "DPS affiché dans le jeu",
+  "ou": "page : attribut aria-label"
+ },
+ {
+  "id": "t051",
+  "fr": "Tes améliorations (menu Upgrades)",
+  "ou": "page : span"
+ },
+ {
+  "id": "t052",
+  "fr": "Unit Damage : niveau (0 à 10)",
+  "ou": "page : label"
+ },
+ {
+  "id": "t053",
+  "fr": "Unit Crit Chance : niveau (0 à 5)",
+  "ou": "page : label"
+ },
+ {
+  "id": "t054",
+  "fr": "Elles comptent pour tous tes persos. Unit Damage : +0,5 % de dégâts par niveau. Unit Crit Chance : le menu affiche +3 % par niveau, mais le DPS affiché ne compte que +1 % de chance de crit par niveau (vérifié dans le jeu).",
+  "ou": "page : p"
+ },
+ {
+  "id": "t055",
+  "fr": "Garder ce build pour comparer",
+  "ou": "page : button"
+ },
+ {
+  "id": "t056",
+  "fr": "Builds gardés",
+  "ou": "page : h3"
+ },
+ {
+  "id": "t057",
+  "fr": "Tous les persos",
+  "ou": "page : h2"
+ },
+ {
+  "id": "t058",
+  "fr": "Les 153 persos, avec les stats lues dans la base de données du jeu. « DPS max » = le DPS affiché du perso avec son meilleur build (5★, la meilleure mutation des tirages, le meilleur trait, sets et stats, et son accessoire spécial s'il en a un). « DPS nu » = le perso à 0★ sans rien, comme dans l'Index du jeu. Clique sur un perso pour voir sa fiche.",
+  "ou": "page : p"
+ },
+ {
+  "id": "t059",
+  "fr": "Pitié des invocations : le jeu te garantit un Legendary au bout de 50 tirages sans en avoir, un Mythic au bout de 120, un Secret au bout de 300.",
+  "ou": "page : p"
+ },
+ {
+  "id": "t060",
+  "fr": "Chercher",
+  "ou": "page : label"
+ },
+ {
+  "id": "t061",
+  "fr": "Nom, vrai nom, tag (Ghoul, Hollow…)",
+  "ou": "page : attribut placeholder"
+ },
+ {
+  "id": "t062",
+  "fr": "Type",
+  "ou": "page : label"
+ },
+ {
+  "id": "t063",
+  "fr": "Tous",
+  "ou": "page : option"
+ },
+ {
+  "id": "t064",
+  "fr": "Physique",
+  "ou": "page : option"
+ },
+ {
+  "id": "t065",
+  "fr": "Magique",
+  "ou": "page : option"
+ },
+ {
+  "id": "t066",
+  "fr": "Rareté",
+  "ou": "page : label"
+ },
+ {
+  "id": "t067",
+  "fr": "Obtention",
+  "ou": "page : label"
+ },
+ {
+  "id": "t068",
+  "fr": "Encore obtenable",
+  "ou": "page : option"
+ },
+ {
+  "id": "t069",
+  "fr": "Plus obtenable",
+  "ou": "page : option"
+ },
+ {
+  "id": "t070",
+  "fr": "Trier par",
+  "ou": "page : label"
+ },
+ {
+  "id": "t071",
+  "fr": "DPS max",
+  "ou": "page : option"
+ },
+ {
+  "id": "t072",
+  "fr": "DPS de base",
+  "ou": "page : option"
+ },
+ {
+  "id": "t073",
+  "fr": "Nom",
+  "ou": "page : option"
+ },
+ {
+  "id": "t074",
+  "fr": "Chaque perso porte 2 accessoires : un en haut, un en bas. Si les 2 viennent du même set, le perso gagne le bonus du set. Certains persos ont aussi un accessoire spécial rien qu'à eux, dans une 3e case : « Relic ».",
+  "ou": "page : p"
+ },
+ {
+  "id": "t075",
+  "fr": "Les stats d'un accessoire",
+  "ou": "page : h3"
+ },
+ {
+  "id": "t076",
+  "fr": "Chaque pièce a 1 à 3 étoiles, une stat principale et une stat secondaire, tirées au hasard. Plus d'étoiles = stat plus forte.",
+  "ou": "page : p"
+ },
+ {
+  "id": "t077",
+  "fr": "Stat",
+  "ou": "page : th"
+ },
+ {
+  "id": "t078",
+  "fr": "Ce que ça fait",
+  "ou": "page : th"
+ },
+ {
+  "id": "t079",
+  "fr": "Dans le DPS affiché ?",
+  "ou": "page : th"
+ },
+ {
+  "id": "t080",
+  "fr": "Les 12 sets",
+  "ou": "page : h3"
+ },
+ {
+  "id": "t081",
+  "fr": "Le bonus marche seulement quand les 2 pièces du même set sont équipées.",
+  "ou": "page : p"
+ },
+ {
+  "id": "t082",
+  "fr": "Set",
+  "ou": "page : th"
+ },
+ {
+  "id": "t083",
+  "fr": "Pièce du haut",
+  "ou": "page : th"
+ },
+ {
+  "id": "t084",
+  "fr": "Pièce du bas",
+  "ou": "page : th"
+ },
+ {
+  "id": "t085",
+  "fr": "Bonus du set",
+  "ou": "page : th"
+ },
+ {
+  "id": "t086",
+  "fr": "Où l'avoir",
+  "ou": "page : th"
+ },
+ {
+  "id": "t087",
+  "fr": "Accessoires spéciaux",
+  "ou": "page : h3"
+ },
+ {
+  "id": "t088",
+  "fr": "Un seul perso peut porter chacun d'eux. Ils vont dans la case « Relic », en plus du haut et du bas. Sauf l'Egg et le Completed Egg : ils prennent la place de la pièce du haut.",
+  "ou": "page : p"
+ },
+ {
+  "id": "t089",
+  "fr": "Accessoire",
+  "ou": "page : th"
+ },
+ {
+  "id": "t090",
+  "fr": "Pour",
+  "ou": "page : th"
+ },
+ {
+  "id": "t091",
+  "fr": "Bonus",
+  "ou": "page : th"
+ },
+ {
+  "id": "t092",
+  "fr": "Effet en plus",
+  "ou": "page : th"
+ },
+ {
+  "id": "t093",
+  "fr": "Épées",
+  "ou": "page : h3"
+ },
+ {
+  "id": "t094",
+  "fr": "Les épées sont pour ton avatar, pas pour les persos : elles ne changent pas le DPS des persos.",
+  "ou": "page : p"
+ },
+ {
+  "id": "t095",
+  "fr": "Épée",
+  "ou": "page : th"
+ },
+ {
+  "id": "t096",
+  "fr": "Dégâts",
+  "ou": "page : th"
+ },
+ {
+  "id": "t097",
+  "fr": "Vitesse",
+  "ou": "page : th"
+ },
+ {
+  "id": "t098",
+  "fr": "La mutation multiplie les dégâts du perso, et certaines ajoutent un bonus. Les météos donnent les 6 meilleures : une forte (×3) et une faible (×2,5) par météo. Chiffres lus dans la base de données du jeu.",
+  "ou": "page : p"
+ },
+ {
+  "id": "t099",
+  "fr": "Trait ou mutation : la différence",
+  "ou": "page : h3"
+ },
+ {
+  "id": "t100",
+  "fr": "Comment l'avoir",
+  "ou": "page : b"
+ },
+ {
+  "id": "t101",
+  "fr": "Tu le tires toi-même avec des Trait Shards, autant de fois que tu veux.",
+  "ou": "page : td"
+ },
+ {
+  "id": "t102",
+  "fr": "Elle vient avec le perso au moment où tu l'invoques. La météo du moment change les chances.",
+  "ou": "page : td"
+ },
+ {
+  "id": "t103",
+  "fr": "Combien",
+  "ou": "page : b"
+ },
+ {
+  "id": "t104",
+  "fr": "13 : Instinct, Psychic, Berserker, Limitless, Hollow, Awakened, Midas, Blitz, Marksman, Assassin, Precise, Superior, Swift",
+  "ou": "page : td"
+ },
+ {
+  "id": "t105",
+  "fr": "8 : Seraph, Genius, Honored, Angelic, Blossom, Astral, Diamond, Gold",
+  "ou": "page : td"
+ },
+ {
+  "id": "t106",
+  "fr": "Ce que ça donne",
+  "ou": "page : b"
+ },
+ {
+  "id": "t107",
+  "fr": "+ % de dégâts, vitesse, crit, recharge de la capacité",
+  "ou": "page : td"
+ },
+ {
+  "id": "t108",
+  "fr": "Multiplie les dégâts (×1,5 à ×3), parfois avec un petit bonus",
+  "ou": "page : td"
+ },
+ {
+  "id": "t109",
+  "fr": "Instinct, Psychic, Berserker… sont des traits, pas des mutations.",
+  "ou": "page : p"
+ },
+ {
+  "id": "t110",
+  "fr": "Bonus en plus",
+  "ou": "page : th"
+ },
+ {
+  "id": "t111",
+  "fr": "Bonne pour",
+  "ou": "page : th"
+ },
+ {
+  "id": "t112",
+  "fr": "Gain de DPS",
+  "ou": "page : th"
+ },
+ {
+  "id": "t113",
+  "fr": "« Gain de DPS » : sur un perso normal sans accessoire (10 % de crit). Sur un build qui a déjà beaucoup de crit, Genius peut passer devant Seraph : teste-le dans le Simulateur.",
+  "ou": "page : p"
+ },
+ {
+  "id": "t114",
+  "fr": "Comment on a une mutation",
+  "ou": "page : h3"
+ },
+ {
+  "id": "t115",
+  "fr": "Diamond (×2) : 2,5 % de chance, et Gold (×1,5) : 5 %, à tout moment.",
+  "ou": "page : li"
+ },
+ {
+  "id": "t116",
+  "fr": "Pendant une météo, ses 2 mutations peuvent tomber. Evangelion : Seraph / Angelic. Sakura : Genius / Blossom. Celestial : Honored / Astral. Dans le jeu : 10 % pour la forte, 15 % pour la faible.",
+  "ou": "page : li"
+ },
+ {
+  "id": "t117",
+  "fr": "Dreamscape (météo rare) : n'importe quelle mutation de météo peut tomber (10 % une forte au hasard, 15 % une faible au hasard).",
+  "ou": "page : li"
+ },
+ {
+  "id": "t118",
+  "fr": "On en trouve aussi dans les boutiques de raid, les butins de raid et les boutiques d'événement.",
+  "ou": "page : li"
+ },
+ {
+  "id": "t119",
+  "fr": "Le gamepass « x2 Mutations » double les chances de mutation de tous les persos. Dans la Tour infinie, la chance de mutation des persos gagnés passe de 40 % à 60 %.",
+  "ou": "page : li"
+ },
+ {
+  "id": "t120",
+  "fr": "Ce que donne chaque météo",
+  "ou": "page : h3"
+ },
+ {
+  "id": "t121",
+  "fr": "Météo",
+  "ou": "page : th"
+ },
+ {
+  "id": "t122",
+  "fr": "Evangelion",
+  "ou": "page : b"
+ },
+ {
+  "id": "t123",
+  "fr": "Seraph 10 % · Angelic 15 %",
+  "ou": "page : td"
+ },
+ {
+  "id": "t124",
+  "fr": "Or ×2",
+  "ou": "page : td"
+ },
+ {
+  "id": "t125",
+  "fr": "Sakura",
+  "ou": "page : b"
+ },
+ {
+  "id": "t126",
+  "fr": "Genius 10 % · Blossom 15 %",
+  "ou": "page : td"
+ },
+ {
+  "id": "t127",
+  "fr": "Chance (luck) ×2",
+  "ou": "page : td"
+ },
+ {
+  "id": "t128",
+  "fr": "Celestial",
+  "ou": "page : b"
+ },
+ {
+  "id": "t129",
+  "fr": "Honored 10 % · Astral 15 %",
+  "ou": "page : td"
+ },
+ {
+  "id": "t130",
+  "fr": "Tirages ×1,25 plus rapides",
+  "ou": "page : td"
+ },
+ {
+  "id": "t131",
+  "fr": "Dreamscape",
+  "ou": "page : b"
+ },
+ {
+  "id": "t132",
+  "fr": "météo rare",
+  "ou": "page : span"
+ },
+ {
+  "id": "t133",
+  "fr": "Une forte au hasard 10 % · une faible au hasard 15 %",
+  "ou": "page : td"
+ },
+ {
+  "id": "t134",
+  "fr": "Or ×2 · chance ×2 · tirages ×1,25 plus rapides",
+  "ou": "page : td"
+ },
+ {
+  "id": "t135",
+  "fr": "Chiffres du jeu. Celestial : le jeu annonce « x1.25 Roll Speed » (une ancienne annonce disait ×1,5).",
+  "ou": "page : p"
+ },
+ {
+  "id": "t136",
+  "fr": "Quelle mutation pour quel perso",
+  "ou": "page : h3"
+ },
+ {
+  "id": "t137",
+  "fr": "D'après la tier list des mutations des joueurs. Un perso peut être bon dans plusieurs lignes. Clique sur un nom pour le tester.",
+  "ou": "page : p"
+ },
+ {
+  "id": "t138",
+  "fr": "Le trait se tire avec des Trait Shards. Chiffres, chances et pitié lus dans la base de données du jeu.",
+  "ou": "page : p"
+ },
+ {
+  "id": "t139",
+  "fr": "Chance",
+  "ou": "page : th"
+ },
+ {
+  "id": "t140",
+  "fr": "Pitié",
+  "ou": "page : th"
+ },
+ {
+  "id": "t141",
+  "fr": "Ce qu'il donne",
+  "ou": "page : th"
+ },
+ {
+  "id": "t142",
+  "fr": "Pitié : au bout de ce nombre de tirages, le jeu te donne le trait. « Gain de DPS » : sur un perso normal sans accessoire (10 % de crit, 25 % de dégâts crit). « Temps entre 2 attaques » plus court = le perso tape plus souvent.",
+  "ou": "page : p"
+ },
+ {
+  "id": "t143",
+  "fr": "Comment le jeu calcule le DPS affiché",
+  "ou": "page : h3"
+ },
+ {
+  "id": "t144",
+  "fr": "Dégâts d'un coup = dégâts de base × étoiles × trait × mutation × stats Dégâts × set × accessoire spécial × set Union / Emperor.",
+  "ou": "page : li"
+ },
+ {
+  "id": "t145",
+  "fr": "Temps entre 2 coups = temps de base × trait × stats Cooldown, divisé par la vitesse de la mutation.",
+  "ou": "page : li"
+ },
+ {
+  "id": "t146",
+  "fr": "Chance de crit = 10 % + ton amélioration Unit Crit Chance + trait + mutation + stats Chance crit. Un crit fait (1 + 25 % + dégâts crit du trait et des stats) × la mutation. Le set Berserker coupe les crits.",
+  "ou": "page : li"
+ },
+ {
+  "id": "t147",
+  "fr": "DPS affiché = dégâts ÷ temps × coups critiques moyens × ton amélioration Unit Damage.",
+  "ou": "page : li"
+ },
+ {
+  "id": "t148",
+  "fr": "C'est le même calcul que le jeu. Testé sur 8 persos posés dans le jeu : le simulateur tombe au chiffre près. Quelques persos ont un passif que le jeu compte aussi dans ce chiffre (par exemple Joe (Act 4) : ×1,15 ; Ken (Centipede) : sa Faim) : pour eux, le jeu affiche un peu plus.",
+  "ou": "page : p"
+ },
+ {
+  "id": "t149",
+  "fr": "Comment on tire un trait",
+  "ou": "page : h3"
+ },
+ {
+  "id": "t150",
+  "fr": "Chaque tirage coûte des Trait Shards.",
+  "ou": "page : li"
+ },
+ {
+  "id": "t151",
+  "fr": "Les chances du tableau sont fixes : ta chance (luck), la météo et les potions ne les changent pas.",
+  "ou": "page : li"
+ },
+ {
+  "id": "t152",
+  "fr": "Le tirage ne te redonne jamais le trait que ton perso a déjà : les chances des autres traits montent un tout petit peu.",
+  "ou": "page : li"
+ },
+ {
+  "id": "t153",
+  "fr": "La pitié est comptée pour chaque trait rare (Instinct, Psychic, Berserker, Limitless, Hollow, Awakened). Arrivé au chiffre, le jeu te donne le trait.",
+  "ou": "page : li"
+ },
+ {
+  "id": "t154",
+  "fr": "« Auto Stop » : coche les traits que tu veux garder. Le jeu te prévient avant de relancer un perso qui en a un.",
+  "ou": "page : li"
+ },
+ {
+  "id": "t155",
+  "fr": "Chaque perso peut garder un 2e trait en réserve et l'échanger avec le sien.",
+  "ou": "page : li"
+ },
+ {
+  "id": "t156",
+  "fr": "Règles du jeu.",
+  "ou": "page : p"
+ },
+ {
+  "id": "t157",
+  "fr": "Les conseils des joueurs",
+  "ou": "page : h3"
+ },
+ {
+  "id": "t158",
+  "fr": "Pour faire des dégâts : Instinct, puis Psychic, puis Berserker.",
+  "ou": "page : li"
+ },
+ {
+  "id": "t159",
+  "fr": "Perso qui fait surtout des dégâts dans le temps (brûlure, saignement) : Hollow.",
+  "ou": "page : li"
+ },
+ {
+  "id": "t160",
+  "fr": "Perso qui vit de sa capacité active : Limitless ou Psychic (−30 % de recharge).",
+  "ou": "page : li"
+ },
+ {
+  "id": "t161",
+  "fr": "Si tu n'as plus beaucoup de Trait Shards : vise au moins Awakened.",
+  "ou": "page : li"
+ },
+ {
+  "id": "t162",
+  "fr": "Créateur de team",
+  "ou": "page : h2"
+ },
+ {
+  "id": "t163",
+  "fr": "Pose tes persos dans la base, comme dans le jeu. Chaque perso a ses étoiles, sa mutation, son trait et ses accessoires. Le DPS compte tes améliorations de l'arbre et les boosts que les persos se donnent entre eux (voisins, synergies, supports).",
+  "ou": "page : p"
+ },
+ {
+  "id": "t164",
+  "fr": "Mode de jeu",
+  "ou": "page : attribut aria-label"
+ },
+ {
+  "id": "t165",
+  "fr": "DPS de la team",
+  "ou": "page : span"
+ },
+ {
+  "id": "t166",
+  "fr": "Mettre les meilleurs persos",
+  "ou": "page : button"
+ },
+ {
+  "id": "t167",
+  "fr": "Tout en build max",
+  "ou": "page : button"
+ },
+ {
+  "id": "t168",
+  "fr": "Vider la team",
+  "ou": "page : button"
+ },
+ {
+  "id": "t169",
+  "fr": "Synergies et boosts",
+  "ou": "page : h3"
+ },
+ {
+  "id": "t170",
+  "fr": "L'ordre compte : les persos côte à côte sont « voisins » (Griffon (Light), Atomic, Run…). Utilise les flèches pour les déplacer. Les effets qui marchent seulement pendant une capacité ou sous condition (kills, boss, saignement…) sont listés dans les synergies, mais pas comptés dans le DPS.",
+  "ou": "page : p"
+ },
+ {
+  "id": "t171",
+  "fr": "Index du jeu",
+  "ou": "page : h2"
+ },
+ {
+  "id": "t172",
+  "fr": "Tous les persos rangés par rareté, puis toutes les familles de synergies. Une synergie marche quand 3 persos de la même famille sont posés. Clique sur un perso pour voir sa fiche.",
+  "ou": "page : p"
+ },
+ {
+  "id": "t173",
+  "fr": "Nom, vrai nom, famille…",
+  "ou": "page : attribut placeholder"
+ },
+ {
+  "id": "t174",
+  "fr": "Les familles de synergies",
+  "ou": "page : h3"
+ },
+ {
+  "id": "t175",
+  "fr": "Arbre de compétences et prestige",
+  "ou": "page : h2"
+ },
+ {
+  "id": "t176",
+  "fr": "Toutes les améliorations de l'arbre du jeu, niveau par niveau, avec leur prix. L'arbre de prestige s'ouvre avec « Timers » et se paye en points de prestige.",
+  "ou": "page : p"
+ },
+ {
+  "id": "t177",
+  "fr": "Tes niveaux (utilisés par le Simulateur et le Créateur de team)",
+  "ou": "page : h3"
+ },
+ {
+  "id": "t178",
+  "fr": "Unit Damage (0 à 10)",
+  "ou": "page : label"
+ },
+ {
+  "id": "t179",
+  "fr": "Unit Crit (0 à 5)",
+  "ou": "page : label"
+ },
+ {
+  "id": "t180",
+  "fr": "Unit Slot (2 à 10)",
+  "ou": "page : label"
+ },
+ {
+  "id": "t181",
+  "fr": "Unit Damage : +0,5 % de dégâts par niveau. Unit Crit : +1 % de chance de crit par niveau dans le DPS affiché. Unit Slot : nombre de persos posés en mode normal.",
+  "ou": "page : p"
+ },
+ {
+  "id": "t182",
+  "fr": "Tous les prestiges",
+  "ou": "page : h2"
+ },
+ {
+  "id": "t183",
+  "fr": "Chaque prestige remet ton or à 0 et te renvoie à la zone 1, mais te donne plus d'or, plus de chance et des points de prestige pour l'arbre de prestige.",
+  "ou": "page : p"
+ },
+ {
+  "id": "t184",
+  "fr": "Comment ça marche",
+  "ou": "page : h3"
+ },
+ {
+  "id": "t185",
+  "fr": "Chaque prestige donne +10 % d'or et +10 % de chance, pour toujours (ils s'additionnent).",
+  "ou": "page : li"
+ },
+ {
+  "id": "t186",
+  "fr": "Niveau demandé : 10 pour le 1er prestige, puis +5 niveaux par prestige jusqu'au 6e (niveau 35), puis +3 niveaux par prestige.",
+  "ou": "page : li"
+ },
+ {
+  "id": "t187",
+  "fr": "Points de prestige : 1 par prestige pour les prestiges 1 à 4, 2 pour les prestiges 5 à 8, et ainsi de suite, jusqu'à 8 points par prestige au maximum.",
+  "ou": "page : li"
+ },
+ {
+  "id": "t188",
+  "fr": "Rangs : 7 rangs (Bronze, Silver, Gold, Platinum, Diamond, Master, Grandmaster) de 4 niveaux chacun. Après Grandmaster 4 (prestige 28), tu es Challenger.",
+  "ou": "page : li"
+ },
+ {
+  "id": "t189",
+  "fr": "Prestige",
+  "ou": "page : th"
+ },
+ {
+  "id": "t190",
+  "fr": "Rang",
+  "ou": "page : th"
+ },
+ {
+  "id": "t191",
+  "fr": "Niveau demandé",
+  "ou": "page : th"
+ },
+ {
+  "id": "t192",
+  "fr": "Or en plus",
+  "ou": "page : th"
+ },
+ {
+  "id": "t193",
+  "fr": "Chance en plus",
+  "ou": "page : th"
+ },
+ {
+  "id": "t194",
+  "fr": "Points gagnés",
+  "ou": "page : th"
+ },
+ {
+  "id": "t195",
+  "fr": "Points au total",
+  "ou": "page : th"
+ },
+ {
+  "id": "t196",
+  "fr": "« Niveau demandé » : le niveau qu'il faut avoir pour faire ce prestige. Après le prestige 32, ça continue de la même façon (Challenger, +3 niveaux et 8 points à chaque fois).",
+  "ou": "page : p"
+ },
+ {
+  "id": "t197",
+  "fr": "Sources : chiffres officiels du jeu (stats et capacités des persos, traits, mutations, accessoires, chances, pitié, améliorations, calcul du DPS), Trello officiel (épées, où trouver les persos), joueurs de la communauté (tier list, conseils). Mis à jour le 20 novembre 2026.",
+  "ou": "page : span"
+ },
+ {
+  "id": "t198",
+  "fr": "Le DPS affiché a été testé sur 8 vrais persos posés dans le jeu : même chiffre que le jeu.",
+  "ou": "page : span"
+ },
+ {
+  "id": "t199",
+  "fr": "Site de fan, non officiel. Il n'est pas lié aux créateurs de Defeat Anime RNG ni à Roblox.",
+  "ou": "page : span"
+ },
+ {
+  "id": "t200",
+  "fr": "Physique ou Magique",
+  "ou": "script : typeChip"
+ },
+ {
+  "id": "t201",
+  "fr": "{n} persos {tag} différents",
+  "ou": "script : condSyn"
+ },
+ {
+  "id": "t202",
+  "fr": "Pas de capacité écrite dans le jeu.",
+  "ou": "script : kitHtml"
+ },
+ {
+  "id": "t203",
+  "fr": "Son accessoire spécial",
+  "ou": "script : conseilSet"
+ },
+ {
+  "id": "t204",
+  "fr": "Egg (pour évoluer)",
+  "ou": "script : conseilSet"
+ },
+ {
+  "id": "t205",
+  "fr": "Union ou Emperor selon son type",
+  "ou": "script : conseilSet"
+ },
+ {
+  "id": "t206",
+  "fr": "Ses stats ne sont pas connues. Entre-les dans le mode créatif pour le tester.",
+  "ou": "script : rendreFiche"
+ },
+ {
+  "id": "t207",
+  "fr": "Vient de",
+  "ou": "script : rendreFiche"
+ },
+ {
+  "id": "t208",
+  "fr": "Évolue en",
+  "ou": "script : rendreFiche"
+ },
+ {
+  "id": "t209",
+  "fr": "Attaque",
+  "ou": "script : rendreFiche"
+ },
+ {
+  "id": "t210",
+  "fr": "Crit",
+  "ou": "script : rendreFiche"
+ },
+ {
+  "id": "t211",
+  "fr": "Dégâts crit",
+  "ou": "script : rendreFiche"
+ },
+ {
+  "id": "t212",
+  "fr": "DPS nu",
+  "ou": "script : rendreFiche"
+ },
+ {
+  "id": "t213",
+  "fr": "Set conseillé",
+  "ou": "script : rendreFiche"
+ },
+ {
+  "id": "t214",
+  "fr": "(tier list)",
+  "ou": "script : rendreFiche"
+ },
+ {
+  "id": "t215",
+  "fr": "Synergie",
+  "ou": "script : rendreFiche"
+ },
+ {
+  "id": "t216",
+  "fr": "Ses capacités (texte du jeu, en anglais)",
+  "ou": "script : rendreFiche"
+ },
+ {
+  "id": "t217",
+  "fr": "Voir sa carte sur le Trello officiel",
+  "ou": "script : rendreFiche"
+ },
+ {
+  "id": "t218",
+  "fr": "dégâts {x} (chiffre du jeu)",
+  "ou": "script : rendreEtoiles"
+ },
+ {
+  "id": "t219",
+  "fr": "dégâts {x} (pas encore vérifié dans le jeu)",
+  "ou": "script : rendreEtoiles"
+ },
+ {
+  "id": "t220",
+  "fr": "conseillée",
+  "ou": "script : rendreMutations"
+ },
+ {
+  "id": "t221",
+  "fr": "{x} dégâts",
+  "ou": "script : rendreMutations"
+ },
+ {
+  "id": "t222",
+  "fr": "Spéciale",
+  "ou": "script : rendreMutations"
+ },
+ {
+  "id": "t223",
+  "fr": "Pas de mutation.",
+  "ou": "script : rendreMutations"
+ },
+ {
+  "id": "t224",
+  "fr": "Mutation spéciale : elle n'est pas dans les tirages normaux.",
+  "ou": "script : rendreMutations"
+ },
+ {
+  "id": "t225",
+  "fr": "Le bonus de vitesse compte dans le DPS affiché.",
+  "ou": "script : rendreMutations"
+ },
+ {
+  "id": "t226",
+  "fr": "Le bonus de crit compte dans le DPS affiché.",
+  "ou": "script : rendreMutations"
+ },
+ {
+  "id": "t227",
+  "fr": "La recharge de capacité ne change pas le DPS affiché, mais la capacité revient plus vite.",
+  "ou": "script : rendreMutations"
+ },
+ {
+  "id": "t228",
+  "fr": "Seulement des dégâts en plus.",
+  "ou": "script : rendreMutations"
+ },
+ {
+  "id": "t229",
+  "fr": "Où l'avoir : {ou}.",
+  "ou": "script : rendreMutations"
+ },
+ {
+  "id": "t230",
+  "fr": "+{v} % dégâts",
+  "ou": "script : effetsTrait"
+ },
+ {
+  "id": "t231",
+  "fr": "−{v} % de temps entre 2 attaques",
+  "ou": "script : effetsTrait"
+ },
+ {
+  "id": "t232",
+  "fr": "+{v} % chance crit",
+  "ou": "script : effetsTrait"
+ },
+ {
+  "id": "t233",
+  "fr": "+{v} % dégâts crit",
+  "ou": "script : effetsTrait"
+ },
+ {
+  "id": "t234",
+  "fr": "−{v} % recharge de la capacité",
+  "ou": "script : effetsTrait"
+ },
+ {
+  "id": "t235",
+  "fr": "Aucun",
+  "ou": "script : rendreTraits"
+ },
+ {
+  "id": "t236",
+  "fr": "Pas de trait.",
+  "ou": "script : rendreTraits"
+ },
+ {
+  "id": "t237",
+  "fr": "L'{nom} prend la place de la pièce du haut.",
+  "ou": "script : rendrePiece"
+ },
+ {
+  "id": "t238",
+  "fr": "aucune pièce",
+  "ou": "script : rendrePiece"
+ },
+ {
+  "id": "t239",
+  "fr": "Étoiles de la pièce",
+  "ou": "script : rendrePiece"
+ },
+ {
+  "id": "t240",
+  "fr": "Stat principale (+{v} %)",
+  "ou": "script : rendrePiece"
+ },
+ {
+  "id": "t241",
+  "fr": "Stat secondaire (+{v} %)",
+  "ou": "script : rendrePiece"
+ },
+ {
+  "id": "t242",
+  "fr": "En haut",
+  "ou": "script : rendreAccessoires"
+ },
+ {
+  "id": "t243",
+  "fr": "En bas",
+  "ou": "script : rendreAccessoires"
+ },
+ {
+  "id": "t244",
+  "fr": "Ne compte pas : ce perso est Magique.",
+  "ou": "script : rendreAccessoires"
+ },
+ {
+  "id": "t245",
+  "fr": "Compté dans le DPS.",
+  "ou": "script : rendreAccessoires"
+ },
+ {
+  "id": "t246",
+  "fr": "Ne compte pas : ce perso est Physique.",
+  "ou": "script : rendreAccessoires"
+ },
+ {
+  "id": "t247",
+  "fr": "Compté (×1,5). Le perso ne fait plus aucun coup critique.",
+  "ou": "script : rendreAccessoires"
+ },
+ {
+  "id": "t248",
+  "fr": "Pas dans le DPS affiché, compté dans « En combat, au mieux ».",
+  "ou": "script : rendreAccessoires"
+ },
+ {
+  "id": "t249",
+  "fr": "Ne change pas le DPS.",
+  "ou": "script : rendreAccessoires"
+ },
+ {
+  "id": "t250",
+  "fr": "Set {nom} actif",
+  "ou": "script : rendreAccessoires"
+ },
+ {
+  "id": "t251",
+  "fr": "Pas de bonus de set : l'{nom} prend la place de la pièce du haut.",
+  "ou": "script : rendreAccessoires"
+ },
+ {
+  "id": "t252",
+  "fr": "Pas de bonus de set : il faut les 2 pièces du même set.",
+  "ou": "script : rendreAccessoires"
+ },
+ {
+  "id": "t253",
+  "fr": "Pas d'accessoire équipé.",
+  "ou": "script : rendreAccessoires"
+ },
+ {
+  "id": "t254",
+  "fr": "Accessoire spécial (rien qu'à {nom})",
+  "ou": "script : rendreAccessoires"
+ },
+ {
+  "id": "t255",
+  "fr": "(+{v} % dégâts)",
+  "ou": "script : rendreAccessoires"
+ },
+ {
+  "id": "t256",
+  "fr": "à la place du haut",
+  "ou": "script : rendreAccessoires"
+ },
+ {
+  "id": "t257",
+  "fr": "case Relic",
+  "ou": "script : rendreAccessoires"
+ },
+ {
+  "id": "t258",
+  "fr": "Ce perso n'a pas d'accessoire spécial.",
+  "ou": "script : rendreAccessoires"
+ },
+ {
+  "id": "t259",
+  "fr": "Avec ce même build, {nom} est <b>{rang}</b> sur {total} persos.",
+  "ou": "script : rendreResultat"
+ },
+ {
+  "id": "t260",
+  "fr": "Dégâts de base (tes chiffres)",
+  "ou": "script : temps"
+ },
+ {
+  "id": "t261",
+  "fr": "Dégâts de base",
+  "ou": "script : temps"
+ },
+ {
+  "id": "t262",
+  "fr": "Mutation {nom}",
+  "ou": "script : temps"
+ },
+ {
+  "id": "t263",
+  "fr": "Trait {nom}",
+  "ou": "script : temps"
+ },
+ {
+  "id": "t264",
+  "fr": "Stat Dégâts des accessoires",
+  "ou": "script : temps"
+ },
+ {
+  "id": "t265",
+  "fr": "Set Union / Emperor",
+  "ou": "script : temps"
+ },
+ {
+  "id": "t266",
+  "fr": "Set Berserker",
+  "ou": "script : temps"
+ },
+ {
+  "id": "t267",
+  "fr": "Accessoire spécial",
+  "ou": "script : temps"
+ },
+ {
+  "id": "t268",
+  "fr": "Mode créatif (dégâts)",
+  "ou": "script : temps"
+ },
+ {
+  "id": "t269",
+  "fr": "Secondes entre 2 coups (base)",
+  "ou": "script : temps"
+ },
+ {
+  "id": "t270",
+  "fr": "Trait {nom} (temps)",
+  "ou": "script : temps"
+ },
+ {
+  "id": "t271",
+  "fr": "Mutation {nom} (vitesse)",
+  "ou": "script : temps"
+ },
+ {
+  "id": "t272",
+  "fr": "Stat Cooldown des accessoires",
+  "ou": "script : temps"
+ },
+ {
+  "id": "t273",
+  "fr": "Mode créatif (vitesse)",
+  "ou": "script : temps"
+ },
+ {
+  "id": "t274",
+  "fr": "Dégâts ÷ temps",
+  "ou": "script : temps"
+ },
+ {
+  "id": "t275",
+  "fr": "Coups critiques : coupés par le set Berserker",
+  "ou": "script : temps"
+ },
+ {
+  "id": "t276",
+  "fr": "Coups critiques : {cc} de chance (bloquée par son passif), un crit fait {x}",
+  "ou": "script : temps"
+ },
+ {
+  "id": "t277",
+  "fr": "Coups critiques : {cc} de chance (dont +{u} % de Unit Crit Chance), un crit fait {x}",
+  "ou": "script : temps"
+ },
+ {
+  "id": "t278",
+  "fr": "Coups critiques : {cc} de chance, un crit fait {x}",
+  "ou": "script : temps"
+ },
+ {
+  "id": "t279",
+  "fr": "Amélioration Unit Damage (niveau {n})",
+  "ou": "script : temps"
+ },
+ {
+  "id": "t280",
+  "fr": "set {nom} au maximum (+{v} %)",
+  "ou": "script : temps"
+ },
+ {
+  "id": "t281",
+  "fr": "set Jason : +20 % de dégâts crit (perso Ghoul, 20 kills)",
+  "ou": "script : temps"
+ },
+ {
+  "id": "t282",
+  "fr": "trait {nom} contre un boss (+{v} %)",
+  "ou": "script : temps"
+ },
+ {
+  "id": "t283",
+  "fr": "trait {nom} contre un ennemi sous 50 % de PV (+{v} %)",
+  "ou": "script : temps"
+ },
+ {
+  "id": "t284",
+  "fr": "« En combat, au mieux » ajoute : {liste}.",
+  "ou": "script : temps"
+ },
+ {
+  "id": "t285",
+  "fr": "« En combat, au mieux » : ce build n'a pas de bonus qui demande une condition, donc c'est le même chiffre.",
+  "ou": "script : temps"
+ },
+ {
+  "id": "t286",
+  "fr": "Les passifs et la capacité active du perso ne sont pas comptés.",
+  "ou": "script : temps"
+ },
+ {
+  "id": "t287",
+  "fr": "La recharge de la capacité (−{v}) ne change pas le DPS affiché.",
+  "ou": "script : temps"
+ },
+ {
+  "id": "t288",
+  "fr": "Le jeu bloque trait + stats + Astral à −50 % (seul Honored passe au-dessus).",
+  "ou": "script : temps"
+ },
+ {
+  "id": "t289",
+  "fr": "Le simulateur colle au jeu (écart {v}).",
+  "ou": "script : rendreEcart"
+ },
+ {
+  "id": "t290",
+  "fr": "Le simulateur est au-dessus du jeu de {v}. Vérifie tes améliorations, les étoiles et les accessoires.",
+  "ou": "script : rendreEcart"
+ },
+ {
+  "id": "t291",
+  "fr": "Le simulateur est en dessous du jeu de {v}. Vérifie tes améliorations, les étoiles et les accessoires, ou un passif que le jeu compte en plus.",
+  "ou": "script : rendreEcart"
+ },
+ {
+  "id": "t292",
+  "fr": "Aucun build gardé. Clique sur « Garder ce build pour comparer » pour en mettre un ici.",
+  "ou": "script : rendreGardes"
+ },
+ {
+  "id": "t293",
+  "fr": "sans accessoire",
+  "ou": "script : rendreGardes"
+ },
+ {
+  "id": "t294",
+  "fr": "Recharger",
+  "ou": "script : rendreGardes"
+ },
+ {
+  "id": "t295",
+  "fr": "Retirer",
+  "ou": "script : rendreGardes"
+ },
+ {
+  "id": "t296",
+  "fr": "Build gardé",
+  "ou": "script : changerNiveaux"
+ },
+ {
+  "id": "t297",
+  "fr": "Aucun perso trouvé.",
+  "ou": "script : filtrerChoix"
+ },
+ {
+  "id": "t298",
+  "fr": "Toutes",
+  "ou": "script : rendreFiltreRar"
+ },
+ {
+  "id": "t299",
+  "fr": "{n} perso affiché",
+  "ou": "script : rendreCartes"
+ },
+ {
+  "id": "t300",
+  "fr": "{n} persos affichés",
+  "ou": "script : rendreCartes"
+ },
+ {
+  "id": "t301",
+  "fr": "Aucun perso ne correspond. Enlève un filtre.",
+  "ou": "script : rendreCartes"
+ },
+ {
+  "id": "t302",
+  "fr": "Fermer",
+  "ou": "script : ouvrirFiche"
+ },
+ {
+  "id": "t303",
+  "fr": "Tester ce perso",
+  "ou": "script : ouvrirFiche"
+ },
+ {
+  "id": "t304",
+  "fr": "Carte Trello",
+  "ou": "script : ouvrirFiche"
+ },
+ {
+  "id": "t305",
+  "fr": "Capacités (texte du jeu, en anglais)",
+  "ou": "script : ouvrirFiche"
+ },
+ {
+  "id": "t306",
+  "fr": "Principale",
+  "ou": "script : rendreObjets"
+ },
+ {
+  "id": "t307",
+  "fr": "Secondaire",
+  "ou": "script : rendreObjets"
+ },
+ {
+  "id": "t308",
+  "fr": "Oui",
+  "ou": "script : rendreObjets"
+ },
+ {
+  "id": "t309",
+  "fr": "Non",
+  "ou": "script : rendreObjets"
+ },
+ {
+  "id": "t310",
+  "fr": "+{v} % dégâts ({x})",
+  "ou": "script : rendreObjets"
+ },
+ {
+  "id": "t311",
+  "fr": "Aucun dégât",
+  "ou": "script : rendreObjets"
+ },
+ {
+  "id": "t312",
+  "fr": "{n} perso",
+  "ou": "script : rendreMutationsPage"
+ },
+ {
+  "id": "t313",
+  "fr": "{n} persos",
+  "ou": "script : rendreMutationsPage"
+ },
+ {
+  "id": "t314",
+  "fr": "Raid",
+  "ou": "script : rendreTableTraits"
+ },
+ {
+  "id": "t315",
+  "fr": "5 persos",
+  "ou": "script : rendreTableTraits"
+ },
+ {
+  "id": "t316",
+  "fr": "Tour infinie",
+  "ou": "script : rendreTableTraits"
+ },
+ {
+  "id": "t317",
+  "fr": "10 persos",
+  "ou": "script : rendreTableTraits"
+ },
+ {
+  "id": "t318",
+  "fr": "Normal",
+  "ou": "script : rendreTableTraits"
+ },
+ {
+  "id": "t319",
+  "fr": "2 à 10 persos (Unit Slot)",
+  "ou": "script : rendreTableTraits"
+ },
+ {
+  "id": "t320",
+  "fr": "Apa : −{v} % de temps entre 2 attaques",
+  "ou": "script : teamVisible"
+ },
+ {
+  "id": "t321",
+  "fr": "Kazuma : +{v} % de chance de crit",
+  "ou": "script : teamVisible"
+ },
+ {
+  "id": "t322",
+  "fr": "Explosion : +{v} % de dégâts (persos Magiques)",
+  "ou": "script : teamVisible"
+ },
+ {
+  "id": "t323",
+  "fr": "Meeku : +{v} % de dégâts",
+  "ou": "script : teamVisible"
+ },
+ {
+  "id": "t324",
+  "fr": "Tote : +15 % de dégâts",
+  "ou": "script : teamVisible"
+ },
+ {
+  "id": "t325",
+  "fr": "Tote : +10 % de vitesse d'attaque",
+  "ou": "script : teamVisible"
+ },
+ {
+  "id": "t326",
+  "fr": "Griffon (Light), voisin : +35 % de dégâts crit",
+  "ou": "script : teamVisible"
+ },
+ {
+  "id": "t327",
+  "fr": "Griffon (Light), voisin : +5 % de chance de crit",
+  "ou": "script : teamVisible"
+ },
+ {
+  "id": "t328",
+  "fr": "Atomic : ses 2 voisins sont Magiques, +15 % de dégâts",
+  "ou": "script : teamVisible"
+ },
+ {
+  "id": "t329",
+  "fr": "Run : 2 voisins Egoist, +20 % de dégâts",
+  "ou": "script : teamVisible"
+ },
+ {
+  "id": "t330",
+  "fr": "Run : 2 voisins Egoist, +10 % de dégâts crit",
+  "ou": "script : teamVisible"
+ },
+ {
+  "id": "t331",
+  "fr": "Run, synergie : +{v} % de dégâts ({n} Egoist)",
+  "ou": "script : teamVisible"
+ },
+ {
+  "id": "t332",
+  "fr": "Run, synergie : +{v} % de dégâts crit",
+  "ou": "script : teamVisible"
+ },
+ {
+  "id": "t333",
+  "fr": "Isel, synergie : −15 % de temps entre 2 attaques",
+  "ou": "script : teamVisible"
+ },
+ {
+  "id": "t334",
+  "fr": "Ibiko (Chains), synergie : +25 % de dégâts",
+  "ou": "script : teamVisible"
+ },
+ {
+  "id": "t335",
+  "fr": "Ibiko (Chains), synergie : −10 % de temps entre 2 attaques",
+  "ou": "script : teamVisible"
+ },
+ {
+  "id": "t336",
+  "fr": "Sensei, synergie : −20 % de temps entre 2 attaques",
+  "ou": "script : teamVisible"
+ },
+ {
+  "id": "t337",
+  "fr": "Maturo, synergie : +5 % de vitesse d'attaque",
+  "ou": "script : teamVisible"
+ },
+ {
+  "id": "t338",
+  "fr": "Karusa, synergie : +2,5 % de dégâts",
+  "ou": "script : teamVisible"
+ },
+ {
+  "id": "t339",
+  "fr": "Karusa, synergie : +2,5 % de vitesse d'attaque",
+  "ou": "script : teamVisible"
+ },
+ {
+  "id": "t340",
+  "fr": "Karusa, synergie : +25 % de dégâts crit (Team 7)",
+  "ou": "script : teamVisible"
+ },
+ {
+  "id": "t341",
+  "fr": "Tasuke, synergie : +5 % de dégâts",
+  "ou": "script : teamVisible"
+ },
+ {
+  "id": "t342",
+  "fr": "Tasuke (Susan), synergie : +10 % de chance de crit",
+  "ou": "script : teamVisible"
+ },
+ {
+  "id": "t343",
+  "fr": "Speed, synergie : +20 % de chance de crit",
+  "ou": "script : teamVisible"
+ },
+ {
+  "id": "t344",
+  "fr": "UwU, synergie : +5 % de vitesse d'attaque",
+  "ou": "script : teamVisible"
+ },
+ {
+  "id": "t345",
+  "fr": "UwU, synergie : +10 % de vitesse d'attaque (Quincy Blood)",
+  "ou": "script : teamVisible"
+ },
+ {
+  "id": "t346",
+  "fr": "Aucune",
+  "ou": "script : calcTeam"
+ },
+ {
+  "id": "t347",
+  "fr": "Cooldown + Cooldown",
+  "ou": "script : calcTeam"
+ },
+ {
+  "id": "t348",
+  "fr": "Cooldown + Dégâts",
+  "ou": "script : calcTeam"
+ },
+ {
+  "id": "t349",
+  "fr": "Dégâts + Dégâts",
+  "ou": "script : calcTeam"
+ },
+ {
+  "id": "t350",
+  "fr": "Cooldown + Dégâts crit",
+  "ou": "script : calcTeam"
+ },
+ {
+  "id": "t351",
+  "fr": "Dégâts + Dégâts crit",
+  "ou": "script : calcTeam"
+ },
+ {
+  "id": "t352",
+  "fr": "Dégâts crit + Dégâts crit",
+  "ou": "script : calcTeam"
+ },
+ {
+  "id": "t353",
+  "fr": "Chance crit + Chance crit",
+  "ou": "script : calcTeam"
+ },
+ {
+  "id": "t354",
+  "fr": "Chance crit + Cooldown capacité",
+  "ou": "script : calcTeam"
+ },
+ {
+  "id": "t355",
+  "fr": "Cooldown capacité ×2",
+  "ou": "script : calcTeam"
+ },
+ {
+  "id": "t356",
+  "fr": "Chance crit + DOT",
+  "ou": "script : calcTeam"
+ },
+ {
+  "id": "t357",
+  "fr": "Cooldown capacité + DOT",
+  "ou": "script : calcTeam"
+ },
+ {
+  "id": "t358",
+  "fr": "DOT + DOT",
+  "ou": "script : calcTeam"
+ },
+ {
+  "id": "t359",
+  "fr": "Autres",
+  "ou": "script : indexPaire"
+ },
+ {
+  "id": "t360",
+  "fr": "{n} persos (Unit Slot {s})",
+  "ou": "script : rendreModes"
+ },
+ {
+  "id": "t361",
+  "fr": "Déplacer à gauche",
+  "ou": "script : rendreSlot"
+ },
+ {
+  "id": "t362",
+  "fr": "Déplacer à droite",
+  "ou": "script : rendreSlot"
+ },
+ {
+  "id": "t363",
+  "fr": "Retirer ce perso",
+  "ou": "script : rendreSlot"
+ },
+ {
+  "id": "t364",
+  "fr": "Perso de la place {n}",
+  "ou": "script : rendreSlot"
+ },
+ {
+  "id": "t365",
+  "fr": "— Place vide —",
+  "ou": "script : rendreSlot"
+ },
+ {
+  "id": "t366",
+  "fr": "Set (2 pièces)",
+  "ou": "script : rendreSlot"
+ },
+ {
+  "id": "t367",
+  "fr": "Pièces",
+  "ou": "script : rendreSlot"
+ },
+ {
+  "id": "t368",
+  "fr": "Stats principales",
+  "ou": "script : rendreSlot"
+ },
+ {
+  "id": "t369",
+  "fr": "Stats secondaires",
+  "ou": "script : rendreSlot"
+ },
+ {
+  "id": "t370",
+  "fr": "Full Borg : il ne reçoit aucun buff d'allié",
+  "ou": "script : rendreSlot"
+ },
+ {
+  "id": "t371",
+  "fr": "DPS dans la team",
+  "ou": "script : rendreSlot"
+ },
+ {
+  "id": "t372",
+  "fr": "seul : {v}",
+  "ou": "script : rendreSlot"
+ },
+ {
+  "id": "t373",
+  "fr": "boosts : {x}",
+  "ou": "script : rendreSlot"
+ },
+ {
+  "id": "t374",
+  "fr": "Ouvrir dans le simulateur",
+  "ou": "script : rendreSlot"
+ },
+ {
+  "id": "t375",
+  "fr": "{a} / {b} persos",
+  "ou": "script : rendreSynergies"
+ },
+ {
+  "id": "t376",
+  "fr": "active",
+  "ou": "script : rendreSynergies"
+ },
+ {
+  "id": "t377",
+  "fr": "pas active",
+  "ou": "script : rendreSynergies"
+ },
+ {
+  "id": "t378",
+  "fr": "(compté)",
+  "ou": "script : rendreSynergies"
+ },
+ {
+  "id": "t379",
+  "fr": "Aucun perso posé de cette famille n'a de synergie.",
+  "ou": "script : rendreSynergies"
+ },
+ {
+  "id": "t380",
+  "fr": "Pose des persos pour voir leurs familles et leurs synergies.",
+  "ou": "script : rendreSynergies"
+ },
+ {
+  "id": "t381",
+  "fr": "Boosts de support comptés : {liste}.",
+  "ou": "script : rendreSynergies"
+ },
+ {
+  "id": "t382",
+  "fr": "DPS de la team · {mode}",
+  "ou": "script : rendreTeam"
+ },
+ {
+  "id": "t383",
+  "fr": "{a} / {b} persos posés · sans les boosts entre persos : {v}",
+  "ou": "script : rendreTeam"
+ },
+ {
+  "id": "t384",
+  "fr": "(boosts : {x})",
+  "ou": "script : rendreTeam"
+ },
+ {
+  "id": "t385",
+  "fr": "Arbre de compétences : Unit Damage niveau {a}, Unit Crit niveau {b}, Unit Slot niveau {c}. Change-les dans l'onglet Arbre.",
+  "ou": "script : rendreTeam"
+ },
+ {
+  "id": "t386",
+  "fr": "Arbre principal",
+  "ou": "script : majTeam"
+ },
+ {
+  "id": "t387",
+  "fr": "Payé en or (¥).",
+  "ou": "script : majTeam"
+ },
+ {
+  "id": "t388",
+  "fr": "S'ouvre avec « Loot » dans l'arbre principal. Payé en or.",
+  "ou": "script : majTeam"
+ },
+ {
+  "id": "t389",
+  "fr": "S'ouvre avec « Player » dans l'arbre principal. Payé en or.",
+  "ou": "script : majTeam"
+ },
+ {
+  "id": "t390",
+  "fr": "Arbre de prestige",
+  "ou": "script : majTeam"
+ },
+ {
+  "id": "t391",
+  "fr": "S'ouvre avec « Timers » dans l'arbre principal. Payé en points de prestige.",
+  "ou": "script : majTeam"
+ },
+ {
+  "id": "t392",
+  "fr": "compte dans le DPS",
+  "ou": "script : majTeam"
+ },
+ {
+  "id": "t393",
+  "fr": "taille de la team normale",
+  "ou": "script : majTeam"
+ },
+ {
+  "id": "t394",
+  "fr": "Gratuit",
+  "ou": "script : valArbre"
+ },
+ {
+  "id": "t395",
+  "fr": "Niveau {n}",
+  "ou": "script : valArbre"
+ },
+ {
+  "id": "t396",
+  "fr": "{n} points",
+  "ou": "script : valArbre"
+ },
+ {
+  "id": "t397",
+  "fr": "{n} amélioration",
+  "ou": "script : rendreArbre"
+ },
+ {
+  "id": "t398",
+  "fr": "{n} améliorations",
+  "ou": "script : rendreArbre"
+ },
+ {
+  "id": "t399",
+  "fr": "Amélioration",
+  "ou": "script : rendreArbre"
+ },
+ {
+  "id": "t400",
+  "fr": "Niveaux",
+  "ou": "script : rendreArbre"
+ },
+ {
+  "id": "t401",
+  "fr": "Au départ → au max",
+  "ou": "script : rendreArbre"
+ },
+ {
+  "id": "t402",
+  "fr": "Coût total",
+  "ou": "script : rendreArbre"
+ },
+ {
+  "id": "t403",
+  "fr": "Il faut : {x}",
+  "ou": "script : rendreArbre"
+ },
+ {
+  "id": "t404",
+  "fr": "Voir chaque niveau",
+  "ou": "script : rendreArbre"
+ },
+ {
+  "id": "t405",
+  "fr": "Niv. {n}",
+  "ou": "script : rendreArbre"
+ },
+ {
+  "id": "t406",
+  "fr": "({n} persos)",
+  "ou": "script : garde"
+ },
+ {
+  "id": "t407",
+  "fr": "Pas de synergie pour cette famille.",
+  "ou": "script : garde"
+ },
+ {
+  "id": "t408",
+  "fr": "Pas de bonus",
+  "ou": "mutation Aucune : txt"
+ },
+ {
+  "id": "t409",
+  "fr": "+15 % vitesse d'attaque",
+  "ou": "mutation Seraph : txt"
+ },
+ {
+  "id": "t410",
+  "fr": "Tous les persos qui tapent beaucoup.",
+  "ou": "mutation Seraph : pour"
+ },
+ {
+  "id": "t411",
+  "fr": "Météo Evangelion : 10 % · Dreamscape : 3,3 %",
+  "ou": "mutation Seraph : ou"
+ },
+ {
+  "id": "t412",
+  "fr": "+15 % chance crit · crits ×1,25",
+  "ou": "mutation Genius : txt"
+ },
+ {
+  "id": "t413",
+  "fr": "Les builds qui ont déjà beaucoup de crit (Instinct, Berserker, Marksman, stats crit).",
+  "ou": "mutation Genius : pour"
+ },
+ {
+  "id": "t414",
+  "fr": "Météo Sakura : 10 % · Dreamscape : 3,3 %",
+  "ou": "mutation Genius : ou"
+ },
+ {
+  "id": "t415",
+  "fr": "−15 % recharge de la capacité",
+  "ou": "mutation Honored : txt"
+ },
+ {
+  "id": "t416",
+  "fr": "Les persos qui vivent de leur capacité active.",
+  "ou": "mutation Honored : pour"
+ },
+ {
+  "id": "t417",
+  "fr": "Météo Celestial : 10 % · Dreamscape : 3,3 %",
+  "ou": "mutation Honored : ou"
+ },
+ {
+  "id": "t418",
+  "fr": "+10 % vitesse d'attaque",
+  "ou": "mutation Angelic : txt"
+ },
+ {
+  "id": "t419",
+  "fr": "Version faible de Seraph.",
+  "ou": "mutation Angelic : pour"
+ },
+ {
+  "id": "t420",
+  "fr": "Météo Evangelion : 15 % · Dreamscape : 5 %",
+  "ou": "mutation Angelic : ou"
+ },
+ {
+  "id": "t421",
+  "fr": "+10 % chance crit · crits ×1,15",
+  "ou": "mutation Blossom : txt"
+ },
+ {
+  "id": "t422",
+  "fr": "Version faible de Genius.",
+  "ou": "mutation Blossom : pour"
+ },
+ {
+  "id": "t423",
+  "fr": "Météo Sakura : 15 % · Dreamscape : 5 %",
+  "ou": "mutation Blossom : ou"
+ },
+ {
+  "id": "t424",
+  "fr": "−10 % recharge de la capacité",
+  "ou": "mutation Astral : txt"
+ },
+ {
+  "id": "t425",
+  "fr": "Version faible de Honored.",
+  "ou": "mutation Astral : pour"
+ },
+ {
+  "id": "t426",
+  "fr": "Météo Celestial : 15 % · Dreamscape : 5 %",
+  "ou": "mutation Astral : ou"
+ },
+ {
+  "id": "t427",
+  "fr": "Rien d'autre que les dégâts",
+  "ou": "mutation Diamond : txt"
+ },
+ {
+  "id": "t428",
+  "fr": "En attendant une mutation de météo.",
+  "ou": "mutation Diamond : pour"
+ },
+ {
+  "id": "t429",
+  "fr": "À tout moment : 2,5 %",
+  "ou": "mutation Diamond : ou"
+ },
+ {
+  "id": "t430",
+  "fr": "À tout moment : 5 %",
+  "ou": "mutation Gold : ou"
+ },
+ {
+  "id": "t431",
+  "fr": "Il faut ce trait pour faire évoluer Mab en Mab (100%).",
+  "ou": "trait Psychic : effet en plus"
+ },
+ {
+  "id": "t432",
+  "fr": "Quand il tue, les dégâts en trop passent sur un ennemi proche (30 studs).",
+  "ou": "trait Berserker : effet en plus"
+ },
+ {
+  "id": "t433",
+  "fr": "Toutes les 10 attaques : −3 s sur la recharge de sa capacité.",
+  "ou": "trait Limitless : effet en plus"
+ },
+ {
+  "id": "t434",
+  "fr": "+50 % de dégâts sur ses dégâts dans le temps (brûlure, saignement…).",
+  "ou": "trait Hollow : effet en plus"
+ },
+ {
+  "id": "t435",
+  "fr": "+35 % de dégâts contre les boss.",
+  "ou": "trait Awakened : effet en plus"
+ },
+ {
+  "id": "t436",
+  "fr": "Un ennemi tué a 3 % de chance de donner 2 fois plus d'or et d'XP.",
+  "ou": "trait Midas : effet en plus"
+ },
+ {
+  "id": "t437",
+  "fr": "+20 % de dégâts contre les ennemis sous 50 % de PV.",
+  "ou": "trait Assassin : effet en plus"
+ },
+ {
+  "id": "t438",
+  "fr": "+ % de dégâts sur chaque coup",
+  "ou": "stat d'accessoire Damage Buff : ce que ça fait"
+ },
+ {
+  "id": "t439",
+  "fr": "Cooldown",
+  "ou": "stat d'accessoire (nom court)"
+ },
+ {
+  "id": "t440",
+  "fr": "Moins de temps entre 2 attaques",
+  "ou": "stat d'accessoire Cooldown Reduction : ce que ça fait"
+ },
+ {
+  "id": "t441",
+  "fr": "Les coups critiques font plus mal",
+  "ou": "stat d'accessoire Crit Damage : ce que ça fait"
+ },
+ {
+  "id": "t442",
+  "fr": "Chance crit",
+  "ou": "stat d'accessoire (nom court)"
+ },
+ {
+  "id": "t443",
+  "fr": "Plus de coups critiques",
+  "ou": "stat d'accessoire Crit Chance : ce que ça fait"
+ },
+ {
+  "id": "t444",
+  "fr": "Cooldown capacité",
+  "ou": "stat d'accessoire (nom court)"
+ },
+ {
+  "id": "t445",
+  "fr": "La capacité active revient plus vite",
+  "ou": "stat d'accessoire Ability CD Reduction : ce que ça fait"
+ },
+ {
+  "id": "t446",
+  "fr": "Dégâts DOT",
+  "ou": "stat d'accessoire (nom court)"
+ },
+ {
+  "id": "t447",
+  "fr": "Brûlures, saignements… font plus mal",
+  "ou": "stat d'accessoire DOT Damage Buff : ce que ça fait"
+ },
+ {
+  "id": "t448",
+  "fr": "+10 % de dégâts Physiques",
+  "ou": "set Union : bonus du set"
+ },
+ {
+  "id": "t449",
+  "fr": "Craft : Secret Essence + Grimoire",
+  "ou": "set Union : où l'avoir"
+ },
+ {
+  "id": "t450",
+  "fr": "Oui, si le perso est Physique",
+  "ou": "set Union : compté dans le DPS affiché ?"
+ },
+ {
+  "id": "t451",
+  "fr": "+10 % de dégâts Magiques",
+  "ou": "set Emperor : bonus du set"
+ },
+ {
+  "id": "t452",
+  "fr": "Craft : Secret Essence + Blaze",
+  "ou": "set Emperor : où l'avoir"
+ },
+ {
+  "id": "t453",
+  "fr": "Oui, si le perso est Magique",
+  "ou": "set Emperor : compté dans le DPS affiché ?"
+ },
+ {
+  "id": "t454",
+  "fr": "Dégâts ×1,5, mais plus aucun coup critique. Sur Slayer, les 2 pièces se bloquent et il évolue pour toujours en Slayer (Berserk).",
+  "ou": "set Berserker : bonus du set"
+ },
+ {
+  "id": "t455",
+  "fr": "Craft : Cosmic Essence + Cursed Iron",
+  "ou": "set Berserker : où l'avoir"
+ },
+ {
+  "id": "t456",
+  "fr": "Oui (×1,5, sans crit)",
+  "ou": "set Berserker : compté dans le DPS affiché ?"
+ },
+ {
+  "id": "t457",
+  "fr": "+10 % de dégâts contre les boss",
+  "ou": "set Pirate : bonus du set"
+ },
+ {
+  "id": "t458",
+  "fr": "Craft : Secret Essence + Sand Crystal",
+  "ou": "set Pirate : où l'avoir"
+ },
+ {
+  "id": "t459",
+  "fr": "Non, seulement contre un boss",
+  "ou": "set Pirate : compté dans le DPS affiché ?"
+ },
+ {
+  "id": "t460",
+  "fr": "Quand il fait saigner (Bleed ou Hemorrhage) : +10 % de dégâts pendant 10 s (ne se cumule pas)",
+  "ou": "set Ken : bonus du set"
+ },
+ {
+  "id": "t461",
+  "fr": "RC Cells Shop, ou raid 11th Ward en Hard+",
+  "ou": "set Ken : où l'avoir"
+ },
+ {
+  "id": "t462",
+  "fr": "Non, seulement en combat",
+  "ou": "set Ken : compté dans le DPS affiché ?"
+ },
+ {
+  "id": "t463",
+  "fr": "Persos « Ghoul » : +1 % de dégâts crit par kill (max +20 %, ne se perd jamais)",
+  "ou": "set Jason : bonus du set"
+ },
+ {
+  "id": "t464",
+  "fr": "Butin du raid 11th Ward (Medium)",
+  "ou": "set Jason : où l'avoir"
+ },
+ {
+  "id": "t465",
+  "fr": "Quand sa capacité active fait un contrôle : +20 % de dégâts pendant 10 s (recharge 20 s)",
+  "ou": "set Sorcerer : bonus du set"
+ },
+ {
+  "id": "t466",
+  "fr": "Craft : Divine Essence + Cursed Orb",
+  "ou": "set Sorcerer : où l'avoir"
+ },
+ {
+  "id": "t467",
+  "fr": "Quand il invoque : +10 % de dégâts pendant 10 s (max +30 %)",
+  "ou": "set Crimson : bonus du set"
+ },
+ {
+  "id": "t468",
+  "fr": "Shadow Energy Shop, ou raid Crimson Gate en rang A+",
+  "ou": "set Crimson : où l'avoir"
+ },
+ {
+  "id": "t469",
+  "fr": "Ses brûlures font +15 % de dégâts",
+  "ou": "set Fireman : bonus du set"
+ },
+ {
+  "id": "t470",
+  "fr": "Craft : Legendary Essence + Blaze",
+  "ou": "set Fireman : où l'avoir"
+ },
+ {
+  "id": "t471",
+  "fr": "Non (brûlures)",
+  "ou": "set Fireman : compté dans le DPS affiché ?"
+ },
+ {
+  "id": "t472",
+  "fr": "Ses invocations ont +25 % de PV (recharge 10 s)",
+  "ou": "set Rio : bonus du set"
+ },
+ {
+  "id": "t473",
+  "fr": "Blood Vial Shop, ou raid Egypt en Hard+",
+  "ou": "set Rio : où l'avoir"
+ },
+ {
+  "id": "t474",
+  "fr": "Non (invocations)",
+  "ou": "set Rio : compté dans le DPS affiché ?"
+ },
+ {
+  "id": "t475",
+  "fr": "Les buffs qu'il reçoit sont ×1,2",
+  "ou": "set Streetkid : bonus du set"
+ },
+ {
+  "id": "t476",
+  "fr": "12,5 % de chance au raid Night City World",
+  "ou": "set Streetkid : où l'avoir"
+ },
+ {
+  "id": "t477",
+  "fr": "Non (buffs d'alliés)",
+  "ou": "set Streetkid : compté dans le DPS affiché ?"
+ },
+ {
+  "id": "t478",
+  "fr": "Ses kills donnent ×1,1 XP et ×1,1 or",
+  "ou": "set Joseph : bonus du set"
+ },
+ {
+  "id": "t479",
+  "fr": "Butin du raid Egypt (Medium)",
+  "ou": "set Joseph : où l'avoir"
+ },
+ {
+  "id": "t480",
+  "fr": "Non (XP et or)",
+  "ou": "set Joseph : compté dans le DPS affiché ?"
+ },
+ {
+  "id": "t481",
+  "fr": "Améliore Shadow Servants (recharge 105 s) : invoque Ant et Crimson pendant 35 s, plus 5 soldats de l'ombre.",
+  "ou": "accessoire spécial Junwo's Daggers : effet"
+ },
+ {
+  "id": "t482",
+  "fr": "Craft : Cosmic Essence + Shadow Soul + The System",
+  "ou": "accessoire spécial Junwo's Daggers : où l'avoir"
+ },
+ {
+  "id": "t483",
+  "fr": "Flame Annihilation passe à 200 % (recharge 180 s). Ses attaques brûlent (3 × 10 %).",
+  "ou": "accessoire spécial Choi's Cape : effet"
+ },
+ {
+  "id": "t484",
+  "fr": "Craft : Divine Essence + Flaming Soul",
+  "ou": "accessoire spécial Choi's Cape : où l'avoir"
+ },
+ {
+  "id": "t485",
+  "fr": "Ses titans affaiblissent : les ennemis prennent +5 % de dégâts Magiques ou Physiques pendant 5 s.",
+  "ou": "accessoire spécial Basement Key : effet"
+ },
+ {
+  "id": "t486",
+  "fr": "Craft : Divine Essence + Research Note",
+  "ou": "accessoire spécial Basement Key : où l'avoir"
+ },
+ {
+  "id": "t487",
+  "fr": "Rien d'autre que les dégâts.",
+  "ou": "accessoire spécial Uwu's Wings : effet"
+ },
+ {
+  "id": "t488",
+  "fr": "Guild Shop : 1500 Guild Coins",
+  "ou": "accessoire spécial Uwu's Wings : où l'avoir"
+ },
+ {
+  "id": "t489",
+  "fr": "Segunda Etapa : il se transforme 45 s et ses attaques font 125 %.",
+  "ou": "accessoire spécial Cifer Mask : effet"
+ },
+ {
+  "id": "t490",
+  "fr": "Craft : Secret Essence + Portal",
+  "ou": "accessoire spécial Cifer Mask : où l'avoir"
+ },
+ {
+  "id": "t491",
+  "fr": "Prend la place de la pièce du haut. Gagne 1 sacrifice par ennemi tué avec sa marque. À 1000 sacrifices, il devient le Completed Egg.",
+  "ou": "accessoire spécial Egg : effet"
+ },
+ {
+  "id": "t492",
+  "fr": "Tour infinie, vagues 150+",
+  "ou": "accessoire spécial Egg : où l'avoir"
+ },
+ {
+  "id": "t493",
+  "fr": "Prend la place de la pièce du haut. Sert à faire évoluer Griffon en Griffon (Dark).",
+  "ou": "accessoire spécial Completed Egg : effet"
+ },
+ {
+  "id": "t494",
+  "fr": "Egg arrivé à 1000 sacrifices",
+  "ou": "accessoire spécial Completed Egg : où l'avoir"
+ },
+ {
+  "id": "t495",
+  "fr": "Limitée",
+  "ou": "épée : rareté"
+ },
+ {
+  "id": "t496",
+  "fr": "Événement Cyberpunk (Update 12), encore obtenable",
+  "ou": "épée Skull Blaster : où l'avoir"
+ },
+ {
+  "id": "t497",
+  "fr": "Événement Steel Ball Run (Update 9), plus obtenable",
+  "ou": "épée Stop Sign : où l'avoir"
+ },
+ {
+  "id": "t498",
+  "fr": "Événement Tokyo Ghoul (Update 7), plus obtenable",
+  "ou": "épée IXA : où l'avoir"
+ },
+ {
+  "id": "t499",
+  "fr": "40 % de plus que ta meilleure épée",
+  "ou": "épée Nail Sword : dégâts"
+ },
+ {
+  "id": "t500",
+  "fr": "Événement Chainsaw Man (Update 2), plus obtenable",
+  "ou": "épée Nail Sword : où l'avoir"
+ },
+ {
+  "id": "t501",
+  "fr": "Cosmic",
+  "ou": "épée : rareté"
+ },
+ {
+  "id": "t502",
+  "fr": "Shadow Energy Shop",
+  "ou": "épée Crimson's Sword : où l'avoir"
+ },
+ {
+  "id": "t503",
+  "fr": "¥100B",
+  "ou": "épée Shogun Blade : où l'avoir"
+ },
+ {
+  "id": "t504",
+  "fr": "¥38B",
+  "ou": "épée Starked Axe : où l'avoir"
+ },
+ {
+  "id": "t505",
+  "fr": "Divine",
+  "ou": "épée : rareté"
+ },
+ {
+  "id": "t506",
+  "fr": "¥15B",
+  "ou": "épée Executioner : où l'avoir"
+ },
+ {
+  "id": "t507",
+  "fr": "¥5.8B",
+  "ou": "épée Ghoul Killer : où l'avoir"
+ },
+ {
+  "id": "t508",
+  "fr": "Secret",
+  "ou": "épée : rareté"
+ },
+ {
+  "id": "t509",
+  "fr": "¥2.3B",
+  "ou": "épée Serrated Katana : où l'avoir"
+ },
+ {
+  "id": "t510",
+  "fr": "¥900M",
+  "ou": "épée Red Spear : où l'avoir"
+ },
+ {
+  "id": "t511",
+  "fr": "Mythic",
+  "ou": "épée : rareté"
+ },
+ {
+  "id": "t512",
+  "fr": "¥350M",
+  "ou": "épée Blue Greatsword : où l'avoir"
+ },
+ {
+  "id": "t513",
+  "fr": "¥140M",
+  "ou": "épée Dark Blue Sword : où l'avoir"
+ },
+ {
+  "id": "t514",
+  "fr": "Legendary",
+  "ou": "épée : rareté"
+ },
+ {
+  "id": "t515",
+  "fr": "¥55M",
+  "ou": "épée Pirate Sword : où l'avoir"
+ },
+ {
+  "id": "t516",
+  "fr": "¥22M",
+  "ou": "épée Fan : où l'avoir"
+ },
+ {
+  "id": "t517",
+  "fr": "Epic",
+  "ou": "épée : rareté"
+ },
+ {
+  "id": "t518",
+  "fr": "¥8.5M",
+  "ou": "épée Demon Scythe : où l'avoir"
+ },
+ {
+  "id": "t519",
+  "fr": "¥3.3M",
+  "ou": "épée Ghoul Scythe : où l'avoir"
+ },
+ {
+  "id": "t520",
+  "fr": "¥1.3M",
+  "ou": "épée Sun Axe : où l'avoir"
+ },
+ {
+  "id": "t521",
+  "fr": "Rare",
+  "ou": "épée : rareté"
+ },
+ {
+  "id": "t522",
+  "fr": "¥500K",
+  "ou": "épée Death Scythe : où l'avoir"
+ },
+ {
+  "id": "t523",
+  "fr": "¥200K",
+  "ou": "épée Excalibur : où l'avoir"
+ },
+ {
+  "id": "t524",
+  "fr": "¥75K",
+  "ou": "épée Soul Sword : où l'avoir"
+ },
+ {
+  "id": "t525",
+  "fr": "Uncommon",
+  "ou": "épée : rareté"
+ },
+ {
+  "id": "t526",
+  "fr": "¥30K",
+  "ou": "épée Scissor : où l'avoir"
+ },
+ {
+  "id": "t527",
+  "fr": "¥12.5K",
+  "ou": "épée Buster : où l'avoir"
+ },
+ {
+  "id": "t528",
+  "fr": "¥5K",
+  "ou": "épée Dragon Killer : où l'avoir"
+ },
+ {
+  "id": "t529",
+  "fr": "Common",
+  "ou": "épée : rareté"
+ },
+ {
+  "id": "t530",
+  "fr": "¥2K",
+  "ou": "épée Splitter : où l'avoir"
+ },
+ {
+  "id": "t531",
+  "fr": "Invocation",
+  "ou": "perso : comment on l'obtient"
+ },
+ {
+  "id": "t532",
+  "fr": "Craft",
+  "ou": "perso : comment on l'obtient"
+ },
+ {
+  "id": "t533",
+  "fr": "Robux",
+  "ou": "perso : comment on l'obtient"
+ },
+ {
+  "id": "t534",
+  "fr": "Caisse exclusive",
+  "ou": "perso : comment on l'obtient"
+ },
+ {
+  "id": "t535",
+  "fr": "Événement",
+  "ou": "perso : comment on l'obtient"
+ },
+ {
+  "id": "t536",
+  "fr": "Sa capacité fait reculer tous les ennemis 3 s.",
+  "ou": "perso Aiben : à quoi il sert"
+ },
+ {
+  "id": "t537",
+  "fr": "Tout passe par les crits : peur sur crit, et avec Junwo chaque crit lui donne des dégâts (jusqu'à +83 %).",
+  "ou": "perso Ant : à quoi il sert"
+ },
+ {
+  "id": "t538",
+  "fr": "Support : toute l'équipe attaque 5 % plus vite.",
+  "ou": "perso Apa : à quoi il sert"
+ },
+ {
+  "id": "t539",
+  "fr": "Sa capacité fait 400 % sur le plus gros PV et le soulève 2 s.",
+  "ou": "perso Ari : à quoi il sert"
+ },
+ {
+  "id": "t540",
+  "fr": "Sa capacité pose 20 mines d'argile.",
+  "ou": "perso Artist : à quoi il sert"
+ },
+ {
+  "id": "t541",
+  "fr": "Très rapide (3 s) : une Annihilation Strike toutes les 5 attaques sur sa cible.",
+  "ou": "perso Asura : à quoi il sert"
+ },
+ {
+  "id": "t542",
+  "fr": "Sa bombe nucléaire chargée est son gros coup.",
+  "ou": "perso Atomic : à quoi il sert"
+ },
+ {
+  "id": "t543",
+  "fr": "Mets 2 unités magiques à côté de lui : +15 % de dégâts magiques.",
+  "ou": "perso Atomic : conseil"
+ },
+ {
+  "id": "t544",
+  "fr": "Ses attaques touchent toute une zone et sa capacité brûle tout le terrain pendant 5 s.",
+  "ou": "perso Badi : à quoi il sert"
+ },
+ {
+  "id": "t545",
+  "fr": "Sa capacité frappe un boss plusieurs fois (200 % au total).",
+  "ou": "perso Bald : à quoi il sert"
+ },
+ {
+  "id": "t546",
+  "fr": "50 % de crit fixe qui ne peut PAS monter : Crit Chance ne sert à rien, Crit Damage est rentable.",
+  "ou": "perso Bald (Serious) : à quoi il sert"
+ },
+ {
+  "id": "t547",
+  "fr": "Sa capacité fait pleuvoir des bombes énormes ; une attaque sur 5 touche 3 ennemis en plus.",
+  "ou": "perso Bambie : à quoi il sert"
+ },
+ {
+  "id": "t548",
+  "fr": "Sa capacité lance un rocher sur le plus gros PV (+30 %, zone moyenne).",
+  "ou": "perso Beast : à quoi il sert"
+ },
+ {
+  "id": "t549",
+  "fr": "Elle tire 3 balles par seconde puis recharge ; sa capacité charge des balles explosives.",
+  "ou": "perso Bera : à quoi il sert"
+ },
+ {
+  "id": "t550",
+  "fr": "Pas de capacité active ni de passif spécial sur le Trello : tout passe par ses attaques de base.",
+  "ou": "perso Blood : à quoi il sert"
+ },
+ {
+  "id": "t551",
+  "fr": "Bankai de 60 s : ses attaques saignent, mais elle tape 20 % moins vite. Garde le Bankai actif le plus possible.",
+  "ou": "perso Blood Captain : à quoi il sert"
+ },
+ {
+  "id": "t552",
+  "fr": "Si son Bankai est presque toujours actif, le set Ken devient aussi bon qu'Union.",
+  "ou": "perso Blood Captain : conseil"
+ },
+ {
+  "id": "t553",
+  "fr": "Sa capacité lance 25 bombes ; ses attaques touchent 5 ennemis.",
+  "ou": "perso Bomb (Hybrid) : à quoi il sert"
+ },
+ {
+  "id": "t554",
+  "fr": "Sa capacité transforme son laser en attaque qui traverse toute la voie.",
+  "ou": "perso Brawler : à quoi il sert"
+ },
+ {
+  "id": "t555",
+  "fr": "Sa capacité : il grandit et écrase toute la map (×2).",
+  "ou": "perso Buffy (Joy) : à quoi il sert"
+ },
+ {
+  "id": "t556",
+  "fr": "Tueur de boss : sa capacité vise le plus gros PV et active Titan Killer.",
+  "ou": "perso Captain : à quoi il sert"
+ },
+ {
+  "id": "t557",
+  "fr": "Sa capacité fait tomber une lance de feu sur toute la map ; avec la cape, ses attaques brûlent.",
+  "ou": "perso Choi : à quoi il sert"
+ },
+ {
+  "id": "t558",
+  "fr": "Sa capacité étourdit tous les ennemis 3 s et leur fait prendre +20 % de dégâts.",
+  "ou": "perso Control : à quoi il sert"
+ },
+ {
+  "id": "t559",
+  "fr": "Sa capacité frappe tous les ennemis. Bonus avec Junwo (Monarch) contre les ennemis ralentis.",
+  "ou": "perso Crimson : à quoi il sert"
+ },
+ {
+  "id": "t560",
+  "fr": "+50 % de Crit Damage de base : jeu de crits. Ses roquettes brûlent fort (4 × 50 %) et à 3★ ses crits font saigner.",
+  "ou": "perso Crusher : à quoi il sert"
+ },
+ {
+  "id": "t561",
+  "fr": "Il ne reçoit aucun buff de ses alliés : son équipement compte double.",
+  "ou": "perso Crusher : conseil"
+ },
+ {
+  "id": "t562",
+  "fr": "Sa capacité tire sur tous les ennemis.",
+  "ou": "perso Cyborg (Tanktop) : à quoi il sert"
+ },
+ {
+  "id": "t563",
+  "fr": "Sa capacité piège dans son domaine les ennemis les plus proches de la base.",
+  "ou": "perso Demon : à quoi il sert"
+ },
+ {
+  "id": "t564",
+  "fr": "Toutes les 5 attaques sur la même cible : étourdissement et couteau qui fait saigner (5 × 20 %).",
+  "ou": "perso Dino : à quoi il sert"
+ },
+ {
+  "id": "t565",
+  "fr": "Énormément de brûlure : sa capacité fait 10 brûlures à 20 %, et à 3★ ses attaques brûlent aussi.",
+  "ou": "perso Dominator : à quoi il sert"
+ },
+ {
+  "id": "t566",
+  "fr": "Beaucoup de saignement (sa capacité : 10 × 10 %) et de peur ; +10 % sur les ennemis qui saignent à 3★.",
+  "ou": "perso Dracula : à quoi il sert"
+ },
+ {
+  "id": "t567",
+  "fr": "Pas de capacité active : tout passe par ses attaques, qui transpercent les ennemis.",
+  "ou": "perso Elf Mage : à quoi il sert"
+ },
+ {
+  "id": "t568",
+  "fr": "Pas de capacité active : il invoque des titans tout seul.",
+  "ou": "perso Ereh : à quoi il sert"
+ },
+ {
+  "id": "t569",
+  "fr": "Chaque attaque ralentit sa cible.",
+  "ou": "perso Euno : à quoi il sert"
+ },
+ {
+  "id": "t570",
+  "fr": "Tout est dans sa capacité (×5 sur toute la base). Elle donne aussi +10 % à tes unités magiques.",
+  "ou": "perso Explosion : à quoi il sert"
+ },
+ {
+  "id": "t571",
+  "fr": "Sa capacité : -50 % de temps entre deux attaques pendant 10 s.",
+  "ou": "perso Fan : à quoi il sert"
+ },
+ {
+  "id": "t572",
+  "fr": "Lame en feu pendant 60 s : ses attaques brûlent et il fait +50 % aux ennemis en feu. Garde sa capacité active.",
+  "ou": "perso Fire Captain : à quoi il sert"
+ },
+ {
+  "id": "t573",
+  "fr": "Chaque attaque pose 3 saignements : le set Ken est toujours actif. À 3★ sa capacité brûle aussi.",
+  "ou": "perso Gab : à quoi il sert"
+ },
+ {
+  "id": "t574",
+  "fr": "Pas de capacité : 10 portails qui tirent des lances.",
+  "ou": "perso Gigamash : à quoi il sert"
+ },
+ {
+  "id": "t575",
+  "fr": "Pas de capacité active ni de passif spécial sur le Trello : tout passe par ses attaques de base. Avec 3 Super Warriors, Limit Break régulier (+50 % de dégâts, +15 % de vitesse).",
+  "ou": "perso Gobu (Super) : à quoi il sert"
+ },
+ {
+  "id": "t576",
+  "fr": "Sa capacité donne ×1,5 dégâts ET vitesse pendant 20 s : plus souvent, c'est énorme.",
+  "ou": "perso Gometa : à quoi il sert"
+ },
+ {
+  "id": "t577",
+  "fr": "Chaque attaque étourdit sa cible : plus de vitesse = plus de contrôle.",
+  "ou": "perso Gowo : à quoi il sert"
+ },
+ {
+  "id": "t578",
+  "fr": "Sa capacité gèle toute la voie 5 s (contrôle pur).",
+  "ou": "perso Gowo (Awakened) : à quoi il sert"
+ },
+ {
+  "id": "t579",
+  "fr": "Fiche sans stats sur le Trello. Avec 3 persos Fairy Tail, une attaque sur 3 gèle l'ennemi 2 s.",
+  "ou": "perso Grey : à quoi il sert"
+ },
+ {
+  "id": "t580",
+  "fr": "Il sert surtout à évoluer. Ses dégâts de base sont presque nuls ; il marque des ennemis qui reviennent comme alliés.",
+  "ou": "perso Griffon : à quoi il sert"
+ },
+ {
+  "id": "t581",
+  "fr": "Équipe-lui l'Egg (Tour infinie, vagues 150+). À 1000 sacrifices, l'Egg devient le Completed Egg, qui le fait évoluer en Griffon (Dark).",
+  "ou": "perso Griffon : conseil"
+ },
+ {
+  "id": "t582",
+  "fr": "Les ennemis qu'il tue avec un crit reviennent comme alliés : Crit Chance utile.",
+  "ou": "perso Griffon (Dark) : à quoi il sert"
+ },
+ {
+  "id": "t583",
+  "fr": "Support : ses voisins gagnent +35 % de Crit Damage et +5 % de crit. Sa capacité aspire et bloque tous les ennemis 7,5 s.",
+  "ou": "perso Griffon (Light) : à quoi il sert"
+ },
+ {
+  "id": "t584",
+  "fr": "Il invoque 5 fusils qui tirent pendant 10 s.",
+  "ou": "perso Gummy : à quoi il sert"
+ },
+ {
+  "id": "t585",
+  "fr": "Si ses fusils comptent comme des invocations, le set Crimson (+10 % par invocation, jusqu'à +30 %) peut être meilleur : à tester.",
+  "ou": "perso Gummy : conseil"
+ },
+ {
+  "id": "t586",
+  "fr": "Sa capacité fait 250 % et 5 saignements ; à 3★ chaque kill baisse son cooldown.",
+  "ou": "perso Hero : à quoi il sert"
+ },
+ {
+  "id": "t587",
+  "fr": "Évolue en Hunter (Monster) : pose-le dans la Tour infinie, ses kills et assists des vagues 100 à 199 le font évoluer.",
+  "ou": "perso Hunter : conseil"
+ },
+ {
+  "id": "t588",
+  "fr": "Il copie la capacité de l'unité à sa droite avec SON cooldown : Ability CD ne sert à rien sur lui. Son coup bonus a +100 % de Crit Damage.",
+  "ou": "perso Hunter (Cosmic) : à quoi il sert"
+ },
+ {
+  "id": "t589",
+  "fr": "Mets plutôt l'Ability CD sur l'unité à sa droite. 2e main possible : Damage Buff.",
+  "ou": "perso Hunter (Cosmic) : conseil"
+ },
+ {
+  "id": "t590",
+  "fr": "Sa capacité fonce sur l'ennemi le plus faible : 6 coups à 25 %, et l'ennemi devient Broken s'il est sous 10 % de PV.",
+  "ou": "perso Hunter (Monster) : à quoi il sert"
+ },
+ {
+  "id": "t591",
+  "fr": "Évolue en Hunter (Cosmic) : pose-le dans la Tour infinie, ses kills et assists des vagues 200 à 300 le font évoluer.",
+  "ou": "perso Hunter (Monster) : conseil"
+ },
+ {
+  "id": "t592",
+  "fr": "Sa capacité frappe toute la map (4× sa cible, 2× les autres) : Ability CD très rentable.",
+  "ou": "perso Ibiko (Chains) : à quoi il sert"
+ },
+ {
+  "id": "t593",
+  "fr": "Sa capacité : un rayon de 213 studs qui fait 500 % à tout ce qu'il traverse. Plus souvent, c'est énorme.",
+  "ou": "perso Ibiko (Mugen) : à quoi il sert"
+ },
+ {
+  "id": "t594",
+  "fr": "Support crit : sa capacité donne +50 % de dégâts aux crits de TOUS les alliés pendant 30 s.",
+  "ou": "perso Ikabi (Ego) : à quoi il sert"
+ },
+ {
+  "id": "t595",
+  "fr": "Sa capacité fait reculer tous les ennemis 5 s ; son Amaterasu brûle sur la durée (doublé à 3★).",
+  "ou": "perso Ipachi : à quoi il sert"
+ },
+ {
+  "id": "t596",
+  "fr": "Pas de capacité : ses attaques rebondissent 5 fois.",
+  "ou": "perso Jaji : à quoi il sert"
+ },
+ {
+  "id": "t597",
+  "fr": "Jeu de crits : sa capacité est un crit garanti à +100 %, et à 3★ son Crit Damage monte jusqu'à +50 %.",
+  "ou": "perso Jaw : à quoi il sert"
+ },
+ {
+  "id": "t598",
+  "fr": "Il achève : coup de couteau bonus sur les ennemis sous 10 % de PV.",
+  "ou": "perso Jazz : à quoi il sert"
+ },
+ {
+  "id": "t599",
+  "fr": "Support : son thé donne +3 % de vitesse et +5 % de crit aux alliés juste à côté.",
+  "ou": "perso Joe (Act 1) : à quoi il sert"
+ },
+ {
+  "id": "t600",
+  "fr": "Support : son thé donne +5 % de vitesse et +10 % de crit aux alliés proches ; une attaque sur 3 tire un clou doré qui se divise.",
+  "ou": "perso Joe (Act 2) : à quoi il sert"
+ },
+ {
+  "id": "t601",
+  "fr": "Support : son thé donne +10 % de vitesse et +15 % de crit aux alliés proches.",
+  "ou": "perso Joe (Act 3) : à quoi il sert"
+ },
+ {
+  "id": "t602",
+  "fr": "Ses attaques posent Infinite Spin, un dégât sur la durée qui grandit : DOT rentable.",
+  "ou": "perso Joe (Act 4) : à quoi il sert"
+ },
+ {
+  "id": "t603",
+  "fr": "Soigneuse : très peu de dégâts. Sa capacité arrive après 100 assists, pas avec un cooldown.",
+  "ou": "perso Johi : à quoi il sert"
+ },
+ {
+  "id": "t604",
+  "fr": "Ses stats comptent peu : attaquer plus souvent lui donne juste plus d'assists.",
+  "ou": "perso Johi : conseil"
+ },
+ {
+  "id": "t605",
+  "fr": "Passif : les ennemis tués peuvent revenir comme soldats alliés.",
+  "ou": "perso Junwo : à quoi il sert"
+ },
+ {
+  "id": "t606",
+  "fr": "Sa capacité invoque Beru et Igris, qui chassent les ennemis.",
+  "ou": "perso Junwo (Monarch) : à quoi il sert"
+ },
+ {
+  "id": "t607",
+  "fr": "Avec Captain posé, chaque attaque lui donne +5 % de vitesse (jusqu'à +50 %).",
+  "ou": "perso Kami : à quoi il sert"
+ },
+ {
+  "id": "t608",
+  "fr": "Unité de farm : sa capacité a 50 % de chance de voler un Trait Shard. Plus de capacités = plus de Trait Shards. Il donne aussi +5 % de crit à l'équipe.",
+  "ou": "perso Kazuma : à quoi il sert"
+ },
+ {
+  "id": "t609",
+  "fr": "Ses coups de kagune ricochent sur un 2e ennemi une fois sur deux. Avec 3 Ghouls, les ricochets font saigner.",
+  "ou": "perso Ken : à quoi il sert"
+ },
+ {
+  "id": "t610",
+  "fr": "Tombe dans le raid Tree Hideout. Évolue en Ken (Centipede) ou Ken (Investigator).",
+  "ou": "perso Ken : conseil"
+ },
+ {
+  "id": "t611",
+  "fr": "À 3★ chaque attaque saigne : le set Ken est toujours actif. À 100+ de Faim il crit toujours, donc Crit Chance ne sert à rien.",
+  "ou": "perso Ken (Centipede) : à quoi il sert"
+ },
+ {
+  "id": "t612",
+  "fr": "En farm de vagues, 2e sub en Ability CD : sa capacité redonne +30 de Faim.",
+  "ou": "perso Ken (Centipede) : conseil"
+ },
+ {
+  "id": "t613",
+  "fr": "Pas de capacité active, pas de saignement à lui. Très rapide (3 s), avec des coups bonus sur les ennemis contrôlés.",
+  "ou": "perso Ken (Investigator) : à quoi il sert"
+ },
+ {
+  "id": "t614",
+  "fr": "2e main possible : Damage Buff.",
+  "ou": "perso Ken (Investigator) : conseil"
+ },
+ {
+  "id": "t615",
+  "fr": "Sa capacité soulève tous les ennemis : jusqu'à +50 % de dégâts sur eux.",
+  "ou": "perso Levitate : à quoi il sert"
+ },
+ {
+  "id": "t616",
+  "fr": "Son épée de lumière dure plus longtemps à chaque kill.",
+  "ou": "perso Light : à quoi il sert"
+ },
+ {
+  "id": "t617",
+  "fr": "Il monte en niveau avec les kills (+1 % de dégâts par niveau). Sa capacité invoque des morts-vivants.",
+  "ou": "perso Lord : à quoi il sert"
+ },
+ {
+  "id": "t618",
+  "fr": "Il perd 5 niveaux à chaque raid perdu.",
+  "ou": "perso Lord : conseil"
+ },
+ {
+  "id": "t619",
+  "fr": "Il sert surtout à évoluer en Mab (100%).",
+  "ou": "perso Mab : à quoi il sert"
+ },
+ {
+  "id": "t620",
+  "fr": "Pour évoluer : 100M de dégâts, 100 ennemis qui touchent la base, 10 raids gagnés, 100 kills, 10 boss à Seasoning City, et le trait Psychic.",
+  "ou": "perso Mab : conseil"
+ },
+ {
+  "id": "t621",
+  "fr": "Ses barres d'émotion se remplissent en attaquant : plus de vitesse, transformation plus tôt. Pas de DOT, et sa transformation ne dépend pas d'un cooldown.",
+  "ou": "perso Mab (100%) : à quoi il sert"
+ },
+ {
+  "id": "t622",
+  "fr": "Sa capacité de zone étourdit 2 s (3 s à 3★).",
+  "ou": "perso Maturo (Fox) : à quoi il sert"
+ },
+ {
+  "id": "t623",
+  "fr": "Sa capacité invoque 5 clones qui transforment leurs PV en dégâts.",
+  "ou": "perso Maturo (Sage) : à quoi il sert"
+ },
+ {
+  "id": "t624",
+  "fr": "Sa capacité frappe toute la map.",
+  "ou": "perso Medallion : à quoi il sert"
+ },
+ {
+  "id": "t625",
+  "fr": "Support : +10 % d'attaque à tous les alliés (+2 % par étoile). Un seul exemplaire posé.",
+  "ou": "perso Meeku : à quoi il sert"
+ },
+ {
+  "id": "t626",
+  "fr": "Ses propres dégâts sont faibles : son set compte peu.",
+  "ou": "perso Meeku : conseil"
+ },
+ {
+  "id": "t627",
+  "fr": "Pluie de 10 s : elle ralentit les ennemis et leur fait prendre +20 % de dégâts.",
+  "ou": "perso Mirumu : à quoi il sert"
+ },
+ {
+  "id": "t628",
+  "fr": "Débuffeuse : elle recopie les effets posés sur les ennemis et les applique à tous.",
+  "ou": "perso Moon : à quoi il sert"
+ },
+ {
+  "id": "t629",
+  "fr": "Scan de 40 s : ses attaques ricochent sur 3 ennemis.",
+  "ou": "perso Mozzarella : à quoi il sert"
+ },
+ {
+  "id": "t630",
+  "fr": "Support crit : chaque assist donne +3 % de crit à toute l'équipe pendant 15 s (max +15 %).",
+  "ou": "perso Niss : à quoi il sert"
+ },
+ {
+  "id": "t631",
+  "fr": "Une attaque sur 3 étourdit ; après 10 étourdissements il se transforme. Ça ne dépend pas d'un cooldown.",
+  "ou": "perso Nomad : à quoi il sert"
+ },
+ {
+  "id": "t632",
+  "fr": "Chaque attaque crée un clone en papier : le set Crimson (+10 % par invocation pendant 10 s) reste presque toujours à +20 % ou plus.",
+  "ou": "perso Paper : à quoi il sert"
+ },
+ {
+  "id": "t633",
+  "fr": "Jeu de crits : chaque crit lui donne +10 % de dégâts pendant 25 s (jusqu'à +100 %). Plus de crits = plus de dégâts.",
+  "ou": "perso Parizel : à quoi il sert"
+ },
+ {
+  "id": "t634",
+  "fr": "Elle absorbe les attaques pour charger sa Doble, une capacité de zone.",
+  "ou": "perso Pemiel : à quoi il sert"
+ },
+ {
+  "id": "t635",
+  "fr": "Sa capacité marque une zone, et ses attaques font exploser les ennemis marqués (100 %).",
+  "ou": "perso Petal : à quoi il sert"
+ },
+ {
+  "id": "t636",
+  "fr": "Très lent (20 s) : il invoque régulièrement Big Raga, qui fait les dégâts.",
+  "ou": "perso Potential : à quoi il sert"
+ },
+ {
+  "id": "t637",
+  "fr": "Mitrailleuse très rapide (2 s) qui accélère encore en tirant. Elle ne fait pas de dégâts sur la durée : DOT inutile.",
+  "ou": "perso Powder : à quoi il sert"
+ },
+ {
+  "id": "t638",
+  "fr": "Chaque attaque crée 3 clones : plus d'attaques, plus de clones.",
+  "ou": "perso President : à quoi il sert"
+ },
+ {
+  "id": "t639",
+  "fr": "Il n'attaque pas : il passe la balle à ses alliés. Chaque 50 % de Crit Chance donne +1 balle. Ses dégâts ne comptent pas.",
+  "ou": "perso Prodigy : à quoi il sert"
+ },
+ {
+  "id": "t640",
+  "fr": "Avec Joe (Act 3) à côté (+15 % de crit), il peut passer les 50 %.",
+  "ou": "perso Prodigy : conseil"
+ },
+ {
+  "id": "t641",
+  "fr": "Il se transforme et lance une attaque plus forte.",
+  "ou": "perso Qiora : à quoi il sert"
+ },
+ {
+  "id": "t642",
+  "fr": "Pas de capacité active ni de passif spécial sur le Trello : tout passe par ses attaques de base. Avec 3 Ghouls, elle tire deux fois plus d'éclats.",
+  "ou": "perso Rabbit : à quoi il sert"
+ },
+ {
+  "id": "t643",
+  "fr": "Sa météorite fait 2× et brûle (3 × 30 %). Les kills montent sa Bloodlust (+dégâts, +crit).",
+  "ou": "perso Radama : à quoi il sert"
+ },
+ {
+  "id": "t644",
+  "fr": "Sa capacité (aura violette) booste sa vitesse et ses dégâts.",
+  "ou": "perso Raijin : à quoi il sert"
+ },
+ {
+  "id": "t645",
+  "fr": "Forme Stand pendant les arrêts du temps ; à 3★ son Za Warudo allonge l'arrêt de 5 s.",
+  "ou": "perso Rio : à quoi il sert"
+ },
+ {
+  "id": "t646",
+  "fr": "Arrêt du temps de 3,6 s et effets Overwrite ; spécialiste des boss.",
+  "ou": "perso Rio (Heaven) : à quoi il sert"
+ },
+ {
+  "id": "t647",
+  "fr": "Predator Eye : +50 % de crit sur les ennemis ralentis ou étourdis. Jeu de crits, avec des Egoist à côté de lui.",
+  "ou": "perso Run : à quoi il sert"
+ },
+ {
+  "id": "t648",
+  "fr": "Sa capacité renforce toutes les invocations ; une attaque sur 3 rend les ennemis vulnérables.",
+  "ou": "perso Shaman : à quoi il sert"
+ },
+ {
+  "id": "t649",
+  "fr": "Contrôle : ses prisons d'eau bloquent les ennemis 5 s.",
+  "ou": "perso Shark : à quoi il sert"
+ },
+ {
+  "id": "t650",
+  "fr": "Une attaque sur deux brûle (3 × 33 %), l'autre fait saigner (3 × 10 %) : DOT très rentable.",
+  "ou": "perso Slayer : à quoi il sert"
+ },
+ {
+  "id": "t651",
+  "fr": "Équiper le set Berserker complet le fait évoluer pour toujours en Slayer (Berserk) : les 2 pièces restent bloquées sur lui.",
+  "ou": "perso Slayer : conseil"
+ },
+ {
+  "id": "t652",
+  "fr": "Le set Berserker est verrouillé sur lui. Il ne peut pas critiquer : jamais de Crit Chance ni de Crit Damage.",
+  "ou": "perso Slayer (Berserk) : à quoi il sert"
+ },
+ {
+  "id": "t653",
+  "fr": "Sa capacité frappe tous les ennemis de la map (100 % répartis).",
+  "ou": "perso Speed : à quoi il sert"
+ },
+ {
+  "id": "t654",
+  "fr": "Sa capacité : un laser sur toute la map.",
+  "ou": "perso Stack : à quoi il sert"
+ },
+ {
+  "id": "t655",
+  "fr": "Pas de capacité active ni de passif spécial sur le Trello : tout passe par ses attaques de base. Avec 3 Elf Journey, ses attaques étourdissent 1 s.",
+  "ou": "perso Star : à quoi il sert"
+ },
+ {
+  "id": "t656",
+  "fr": "Pas de capacité active ni de passif spécial sur le Trello : tout passe par ses attaques de base. Avec 3 Choom, une attaque sur 3 est doublée.",
+  "ou": "perso Streetkid : à quoi il sert"
+ },
+ {
+  "id": "t657",
+  "fr": "Sa capacité repousse sa cyberpsychose et, à 3★, lui donne +2 % de crit et +5 % de Crit Damage à chaque fois.",
+  "ou": "perso Streetkid (Ts) : à quoi il sert"
+ },
+ {
+  "id": "t658",
+  "fr": "Sa capacité (domaine qui tranche tous les ennemis) fait très mal : Ability CD pour la relancer plus souvent.",
+  "ou": "perso Subuna : à quoi il sert"
+ },
+ {
+  "id": "t659",
+  "fr": "Chaque kill lui donne du Hype : +5 % de dégâts tous les 5 Hype, pour toujours (max +35 %).",
+  "ou": "perso Superstar : à quoi il sert"
+ },
+ {
+  "id": "t660",
+  "fr": "Après sa capacité, Rinnegan 30 s (+crit, +Crit Damage, +dégâts). Plus de capacités, plus de Rinnegan.",
+  "ou": "perso Tasuke (Susan) : à quoi il sert"
+ },
+ {
+  "id": "t661",
+  "fr": "Ses attaques posent des flammes noires qui ne s'éteignent jamais (2 % de ses dégâts par seconde) : DOT rentable.",
+  "ou": "perso Tasuke (Ts) : à quoi il sert"
+ },
+ {
+  "id": "t662",
+  "fr": "Il invoque régulièrement un clone qui transforme ses PV en dégâts.",
+  "ou": "perso Tezu : à quoi il sert"
+ },
+ {
+  "id": "t663",
+  "fr": "Sa capacité le met en rage pour quelques attaques (5 à 3★) ; tous les 2 kills, Hémorragie.",
+  "ou": "perso Tiger (Beast) : à quoi il sert"
+ },
+ {
+  "id": "t664",
+  "fr": "Son arrêt du temps donne +25 % aux Time Stand User. Plus il frappe d'ennemis contrôlés, plus l'arrêt dure.",
+  "ou": "perso Totako (The World) : à quoi il sert"
+ },
+ {
+  "id": "t665",
+  "fr": "Support : +15 % d'attaque et +10 % de vitesse à tous les alliés. Un seul exemplaire posé.",
+  "ou": "perso Tote : à quoi il sert"
+ },
+ {
+  "id": "t666",
+  "fr": "Ses propres dégâts comptent peu : son set compte peu.",
+  "ou": "perso Tote : conseil"
+ },
+ {
+  "id": "t667",
+  "fr": "Pas de capacité active : ses flèches touchent et ralentissent toute une zone.",
+  "ou": "perso UwU : à quoi il sert"
+ },
+ {
+  "id": "t668",
+  "fr": "IXA (boss : 250 % et Hémorragie) et Narukami (les autres : étourdis 5 s). Il change d'arme toutes les 30 s.",
+  "ou": "perso White Reaper : à quoi il sert"
+ },
+ {
+  "id": "t669",
+  "fr": "Débloque le tirage automatique (le point de départ de l'arbre)",
+  "ou": "amélioration Auto Roll : ce que ça fait"
+ },
+ {
+  "id": "t670",
+  "fr": "Vitesse des tirages de persos",
+  "ou": "amélioration Roll Speed : ce que ça fait"
+ },
+ {
+  "id": "t671",
+  "fr": "Chance des tirages (multiplicateur)",
+  "ou": "amélioration Roll Luck : ce que ça fait"
+ },
+ {
+  "id": "t672",
+  "fr": "Chance des tirages (gros multiplicateur)",
+  "ou": "amélioration Super Luck : ce que ça fait"
+ },
+ {
+  "id": "t673",
+  "fr": "Bonus de chance quand un ami est sur ton serveur",
+  "ou": "amélioration Friend Luck : ce que ça fait"
+ },
+ {
+  "id": "t674",
+  "fr": "Bonus d'or quand un ami est sur ton serveur",
+  "ou": "amélioration Friend Gold : ce que ça fait"
+ },
+ {
+  "id": "t675",
+  "fr": "Nombre de persos tirés en même temps",
+  "ou": "amélioration Unit Rolls : ce que ça fait"
+ },
+ {
+  "id": "t676",
+  "fr": "Chance de mutation Gold",
+  "ou": "amélioration Gold : ce que ça fait"
+ },
+ {
+  "id": "t677",
+  "fr": "Chance de mutation Diamond",
+  "ou": "amélioration Diamond : ce que ça fait"
+ },
+ {
+  "id": "t678",
+  "fr": "Chance « Psychic » (le jeu écrit seulement « chance »)",
+  "ou": "amélioration Psychic : ce que ça fait"
+ },
+ {
+  "id": "t679",
+  "fr": "Nombre maximum d'ennemis sur la carte",
+  "ou": "amélioration Enemies : ce que ça fait"
+ },
+ {
+  "id": "t680",
+  "fr": "Temps entre 2 apparitions d'ennemis",
+  "ou": "amélioration Spawn Rate : ce que ça fait"
+ },
+ {
+  "id": "t681",
+  "fr": "Chance qu'un ennemi soit un boss",
+  "ou": "amélioration Boss Chance : ce que ça fait"
+ },
+ {
+  "id": "t682",
+  "fr": "Prix : ¥2,38K au niveau 1, puis ×15,8 à chaque niveau.",
+  "ou": "amélioration Boss Chance : détail"
+ },
+ {
+  "id": "t683",
+  "fr": "Chance qu'un ennemi soit une élite",
+  "ou": "amélioration Elite Chance : ce que ça fait"
+ },
+ {
+  "id": "t684",
+  "fr": "Dégâts de tous tes persos",
+  "ou": "amélioration Unit Damage : ce que ça fait"
+ },
+ {
+  "id": "t685",
+  "fr": "Chance de crit de tous tes persos (le menu affiche +3 % par niveau, le DPS affiché compte +1 % par niveau)",
+  "ou": "amélioration Unit Crit : ce que ça fait"
+ },
+ {
+  "id": "t686",
+  "fr": "Nombre de persos que tu peux poser (mode normal)",
+  "ou": "amélioration Unit Slot : ce que ça fait"
+ },
+ {
+  "id": "t687",
+  "fr": "Débloque le forgeron",
+  "ou": "amélioration Blacksmith : ce que ça fait"
+ },
+ {
+  "id": "t688",
+  "fr": "Vitesse des coups de ton épée (ton avatar)",
+  "ou": "amélioration Swing Speed : ce que ça fait"
+ },
+ {
+  "id": "t689",
+  "fr": "Dégâts de ton épée (ton avatar)",
+  "ou": "amélioration Swing Damage : ce que ça fait"
+ },
+ {
+  "id": "t690",
+  "fr": "Chance de crit de ton épée",
+  "ou": "amélioration Swing Crit : ce que ça fait"
+ },
+ {
+  "id": "t691",
+  "fr": "Dégâts crit de ton épée",
+  "ou": "amélioration Crit Dmg : ce que ça fait"
+ },
+ {
+  "id": "t692",
+  "fr": "Ouvre les améliorations Loot",
+  "ou": "amélioration Loot : ce que ça fait"
+ },
+ {
+  "id": "t693",
+  "fr": "Ouvre les améliorations Player",
+  "ou": "amélioration Player : ce que ça fait"
+ },
+ {
+  "id": "t694",
+  "fr": "Ouvre l'arbre de prestige",
+  "ou": "amélioration Timers : ce que ça fait"
+ },
+ {
+  "id": "t695",
+  "fr": "Bonus d'or gagné",
+  "ou": "amélioration Gold Bonus : ce que ça fait"
+ },
+ {
+  "id": "t696",
+  "fr": "Bonus d'XP gagné",
+  "ou": "amélioration XP Bonus : ce que ça fait"
+ },
+ {
+  "id": "t697",
+  "fr": "Durée maximum des gains hors ligne",
+  "ou": "amélioration Offline Loot : ce que ça fait"
+ },
+ {
+  "id": "t698",
+  "fr": "Bonus d'or hors ligne",
+  "ou": "amélioration Offline Gold : ce que ça fait"
+ },
+ {
+  "id": "t699",
+  "fr": "Bonus d'XP hors ligne",
+  "ou": "amélioration Offline XP : ce que ça fait"
+ },
+ {
+  "id": "t700",
+  "fr": "Vitesse de marche de ton avatar",
+  "ou": "amélioration Speed : ce que ça fait"
+ },
+ {
+  "id": "t701",
+  "fr": "Temps de recharge du dash",
+  "ou": "amélioration Dash CD : ce que ça fait"
+ },
+ {
+  "id": "t702",
+  "fr": "Distance du dash",
+  "ou": "amélioration Dash Dist : ce que ça fait"
+ },
+ {
+  "id": "t703",
+  "fr": "Temps de l'Atomizer plus court",
+  "ou": "amélioration Atomize Time : ce que ça fait"
+ },
+ {
+  "id": "t704",
+  "fr": "Bonus d'or",
+  "ou": "amélioration Gold Bonus : ce que ça fait"
+ },
+ {
+  "id": "t705",
+  "fr": "Temps des évolutions plus court",
+  "ou": "amélioration Evolve Time : ce que ça fait"
+ },
+ {
+  "id": "t706",
+  "fr": "Bonus d'XP",
+  "ou": "amélioration XP Bonus : ce que ça fait"
+ },
+ {
+  "id": "t707",
+  "fr": "Place en plus dans ton inventaire de persos",
+  "ou": "amélioration Unit Storage : ce que ça fait"
+ },
+ {
+  "id": "t708",
+  "fr": "Moins de kills pour débloquer les zones du monde 2",
+  "ou": "amélioration Zone Unlock : ce que ça fait"
+ },
+ {
+  "id": "t709",
+  "fr": "+1 % d'or par niveau, sans fin (après Gold Bonus niveau 10)",
+  "ou": "amélioration Gold Bonus ∞ : ce que ça fait"
+ },
+ {
+  "id": "t710",
+  "fr": "Chaque niveau : +1 %. Prix : 1 point au début, puis il monte à chaque niveau.",
+  "ou": "amélioration Gold Bonus ∞ : détail"
+ },
+ {
+  "id": "t711",
+  "fr": "Gold Bonus niveau 10",
+  "ou": "amélioration Gold Bonus ∞ : ce qu'il faut avant"
+ },
+ {
+  "id": "t712",
+  "fr": "+1 % d'XP par niveau, sans fin (après XP Bonus niveau 10)",
+  "ou": "amélioration XP Bonus ∞ : ce que ça fait"
+ },
+ {
+  "id": "t713",
+  "fr": "XP Bonus niveau 10",
+  "ou": "amélioration XP Bonus ∞ : ce qu'il faut avant"
+ }
+]

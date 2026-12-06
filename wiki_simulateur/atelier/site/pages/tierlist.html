@@ -1,0 +1,28 @@
+<section id="vue-index" data-vue-page="index">
+  <div class="vue-tete">
+    <h2>Index du jeu</h2>
+    <p>Tous les persos rangés par rareté, puis toutes les familles de synergies. Une synergie marche quand 3 persos de la même famille sont posés. Clique sur un perso pour voir sa fiche.</p>
+  </div>
+  <div class="filtres-index">
+    <label class="champ recherche" for="i-texte">Chercher<input id="i-texte" type="search" placeholder="Nom, vrai nom, famille…"></label>
+    <label class="case-ligne" for="i-mien"><input type="checkbox" id="i-mien"> Seulement mes persos <span class="aide" id="i-mien-aide"></span></label>
+  </div>
+  <div class="section">
+    <h3>Tier list meta (Update 13)</h3>
+    <p class="aide">La tier list de la communauté publiée sur le Trello officiel. Un perso peut être dans plusieurs lignes. Clique sur un perso pour voir sa fiche.</p>
+    <div class="tier" id="index-tier"></div>
+  </div>
+  <div id="index-rarete"></div>
+  <div class="section" id="evolutions">
+    <h3>Évolutions</h3>
+    <p>Pour faire évoluer un perso : des copies du perso, des objets et un temps d'attente. Certaines évolutions se font autrement (dans une tour, avec un accessoire) : c'est écrit dans la fiche du perso.</p>
+    <div class="tableau"><table>
+      <thead><tr><th>Perso</th><th>Devient</th><th>Il faut</th><th>Temps</th></tr></thead>
+      <tbody id="index-evolutions"></tbody>
+    </table></div>
+  </div>
+  <div class="section">
+    <h3>Les familles de synergies</h3>
+    <div id="index-familles" class="familles"></div>
+  </div>
+</section>

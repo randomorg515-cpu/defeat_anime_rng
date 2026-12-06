@@ -1,0 +1,471 @@
+[
+ {
+  "n": "4A",
+  "dot_un": 21,
+  "dot_vagues": 26,
+  "capa": {
+   "declencheur": "aucun",
+   "un": 0,
+   "vagues": 0
+  },
+  "notes": "Le Pod tire tout seul : on compte le mode Laser (150 % toutes les ~8 s, car chaque 3e attaque ou follow-up baisse sa recharge de 3 s) + à 3★ 50 % de chance d'une attaque à 40 % à chaque action du Pod, soit environ 21 % du coup par seconde. La capacité sert seulement à changer de mode (déjà compté dans dot). Mode Wave ≈ 15 %/s sur toute la carte ; mode Slow = ralentit 35 % (zone moyenne, 6 s) à la place des dégâts ; P Shield bloque un stun (défensif). Synergie Crossover : bouton Self Destruct (500 % sur toute la carte, recharge 400 s) ≈ +5 %/s en vagues seulement ; contre un boss il fait perdre plus qu'il ne rapporte (−35 % de dégâts 120 s, 10 s sans attaquer) et il étourdit ses 2 voisins 2 s."
+ },
+ {
+  "n": "Aiben",
+  "capa": {
+   "declencheur": "recharge",
+   "un": 0,
+   "vagues": 0
+  },
+  "ctl": [
+   {
+    "type": "recul",
+    "s": 3,
+    "zone": "carte",
+    "source": "capa",
+    "boss": false
+   }
+  ],
+  "notes": "Uniquement du contrôle : tous les ennemis de la base reculent 3 s toutes les 100 s. Le texte ne dit pas si ça marche sur les boss."
+ },
+ {
+  "n": "Ant",
+  "soi_un": {
+   "dmg": 10,
+   "vit": 1
+  },
+  "soi_vagues": {
+   "vit": 1
+  },
+  "capa": {
+   "declencheur": "recharge",
+   "un": 100,
+   "vagues": 100,
+   "crit": true
+  },
+  "soutien": [
+   {
+    "stat": "ampli",
+    "val": 20,
+    "portee": "tag:Dark",
+    "source": "capa",
+    "dur": 40,
+    "un": true,
+    "vagues": false
+   }
+  ],
+  "notes": "Capacité : 100 % sur l'ennemi le plus proche avec crit garanti (un peu plus qu'un coup moyen). 50 % de chance de poser Dark Radiance (+20 % de dégâts reçus des persos d'élément Dark, lui compris) : durée non donnée, on compte la moitié du temps contre un boss, presque rien en vagues. Fear (passif : 25 % par crit) : effet non chiffré dans le texte, pas compté. Synergie Shadow Army : +5 % de vitesse 10 s par Fear, mais Fear est rare (≈ +1 %). Lien My Liege (Junwo) : +0,015 % de dégâts par crit, quasi rien en 3 min."
+ },
+ {
+  "n": "Apa",
+  "soi_un": {
+   "vit": 11
+  },
+  "soi_vagues": {
+   "vit": 11
+  },
+  "soutien": [
+   {
+    "stat": "spa",
+    "val": 10,
+    "portee": "equipe",
+    "source": "toujours",
+    "un": true,
+    "vagues": true
+   }
+  ],
+  "notes": "Support : toute l'équipe −5 % de SPA, −10 % avec la synergie Adventurer's Party (comptée). On suppose qu'elle en profite aussi (−10 % SPA ≈ +11 % de vitesse)."
+ },
+ {
+  "n": "Ari",
+  "soi_un": {
+   "dmg": 25
+  },
+  "soi_vagues": {
+   "dmg": 5
+  },
+  "capa": {
+   "declencheur": "recharge",
+   "un": 400,
+   "vagues": 400,
+   "crit": true
+  },
+  "ctl": [
+   {
+    "type": "stun",
+    "s": 2,
+    "zone": "cible",
+    "source": "capa",
+    "boss": false
+   }
+  ],
+  "soutien": [
+   {
+    "stat": "ampli",
+    "val": 25,
+    "portee": "tag:Devil Hunter",
+    "source": "toujours",
+    "un": true,
+    "vagues": false
+   }
+  ],
+  "notes": "Capacité : 400 % sur l'ennemi qui a le plus de PV et le soulève 2 s (le texte ne dit pas si le soulèvement marche sur un boss). Synergie Devil Intel : un ennemi vivant depuis 15 s devient Exposed (+25 % de dégâts reçus des Devil Hunters) : toujours vrai contre un boss, rare en vagues. Même synergie chez Blood et Control : c'est le même Exposed, à ne pas additionner."
+ },
+ {
+  "n": "Artist",
+  "capa": {
+   "declencheur": "recharge",
+   "un": 250,
+   "vagues": 1200,
+   "crit": true
+  },
+  "soutien": [
+   {
+    "stat": "ampli",
+    "val": 5,
+    "portee": "magiques",
+    "source": "capa",
+    "dur": 15,
+    "un": true,
+    "vagues": true
+   }
+  ],
+  "notes": "Capacité : 20 mines au hasard sur la voie, 70 % en petite zone (+1 % par mine déjà explosée), elles disparaissent après 20 s. Contre un boss on suppose qu'il marche sur ~3-4 mines ; en vagues ~12 mines explosent sur ~1,5 ennemi chacune. Synergie Red Clouds (comptée) : ennemis touchés Exposed, +5 % de dégâts magiques reçus pendant 15 s."
+ },
+ {
+  "n": "Asura",
+  "capa": {
+   "declencheur": "recharge",
+   "un": 0,
+   "vagues": 2400,
+   "crit": true,
+   "soi": {
+    "dmg": 10,
+    "cc": 25,
+    "dur": 20
+   }
+  },
+  "notes": "Capacité : se fixe 20 s sur le plus gros PV avec +10 % de dégâts ; pendant la fixation, 1 attaque sur 3 est un crit garanti (≈ +25 % de chance de crit). La fixation s'arrête s'il est étourdi. Afterglow (3★) : 5 kills pendant la capacité = 200 % sur toute la carte ; en vagues on compte ~1,5 Afterglow par capacité (≈ 2400 sur 8 ennemis, le compteur se garde d'une capacité à l'autre) ; rien contre un boss (aucun kill)."
+ },
+ {
+  "n": "Atomic",
+  "soi_un": {
+   "dmg": 15
+  },
+  "soi_vagues": {
+   "dmg": 15
+  },
+  "capa": {
+   "declencheur": "recharge",
+   "un": 675,
+   "vagues": 5400,
+   "crit": true,
+   "sans_attaque": 10
+  },
+  "notes": "Capacité (recharge 550 s, donc une seule fois dans un combat de 3 min) : 10 s de charge sans attaquer, puis ×3 sur toute la carte + 15 brûlures à 25 % = 675 % par ennemi ; ensuite les ennemis sont Cauterized pour toujours (×1,5 dégâts de brûlure : aide les alliés qui brûlent). +15 % dégâts magiques si ses 2 voisins sont magiques (compté). Follow-up à 150 % seulement si son attaque est bloquée/esquivée (rare, pas compté). 3★ : bloque la 1re attaque/debuff de chaque ennemi unique (défensif)."
+ },
+ {
+  "n": "Badi",
+  "capa": {
+   "declencheur": "recharge",
+   "un": 100,
+   "vagues": 800,
+   "crit": true
+  },
+  "notes": "Capacité : brûle toute la carte pendant 5 s, mais aucun % dans le texte : valeur prudente de 100 % par ennemi. Passif Ground Fire : on lit que le coup est partagé entre les ennemis de la zone (total inchangé), donc rien en plus ; incertain."
+ },
+ {
+  "n": "Bald",
+  "soi_un": {
+   "dmg": 15
+  },
+  "soi_vagues": {
+   "dmg": 18
+  },
+  "capa": {
+   "declencheur": "recharge",
+   "un": 200,
+   "vagues": 200,
+   "crit": true
+  },
+  "notes": "Capacité : 200 % au total sur l'ennemi le plus fort. Synergie C-Class Hero (comptée) : +20 % de dégâts sur les ennemis au-dessus de 50 % de PV ; on suppose le boss au-dessus de 50 % les 3/4 du temps, et en vagues la plupart des coups tombent sur des ennemis encore pleins."
+ },
+ {
+  "n": "Bald (Serious)",
+  "att_un": 6,
+  "att_vagues": 10,
+  "att_crit": true,
+  "dot_un": 3,
+  "dot_vagues": 8,
+  "soi_un": {
+   "cc": 40
+  },
+  "soi_vagues": {
+   "cc": 40
+  },
+  "capa": {
+   "declencheur": "recharge",
+   "un": 600,
+   "vagues": 100,
+   "crit": true
+  },
+  "ctl": [
+   {
+    "type": "stun",
+    "s": 3,
+    "zone": "cible",
+    "source": "passif",
+    "uptime": 0.05,
+    "boss": false
+   }
+  ],
+  "notes": "Crit fixe à 50 % qui ne peut pas monter : les bonus de chance de crit du build ne servent à rien (seuls les dégâts crit comptent). Capacité : contre un boss seul = Omnidirectional Serious Punch 600 % ; en vagues (~8 ennemis) surtout Serious Side Hops (+25 % dégâts et vitesse 15 s ≈ +85 %), parfois Serious Sneeze (100 % en cône + recul 2 s) : compté ≈ 100. Tous les 10 crits (≈ 20 attaques) : un coup de la série au hasard à moitié force (≈ +6 %/attaque contre boss, +10 en vagues). 3★ Serious Chop (200 %, stun 3 s, recharge 20 s) quand lui ou un allié Hero Association est attaqué : fréquence inconnue, compté prudemment ≈ 3 %/s. Synergie Z-Class Hero : tous les 20 kills, un coup à moitié force ≈ +5 %/s en vagues."
+ },
+ {
+  "n": "Bambie",
+  "att_vagues": 75,
+  "att_crit": true,
+  "capa": {
+   "declencheur": "recharge",
+   "un": 100,
+   "vagues": 100,
+   "crit": true
+  },
+  "notes": "Bombardment : 1 attaque sur 5 touche aussi 3 autres ennemis à 100 % (+60 par attaque en vagues, rien contre un boss seul). Synergie Sternritter (comptée) : ces 3 ennemis prennent +25 % sur la prochaine attaque reçue (≈ +15). Capacité : 100 % au total partagé entre tous les ennemis."
+ },
+ {
+  "n": "Beast",
+  "capa": {
+   "declencheur": "recharge",
+   "un": 130,
+   "vagues": 390,
+   "crit": true
+  },
+  "soutien": [
+   {
+    "stat": "ampli",
+    "val": 25,
+    "portee": "tag:Titan Shifter",
+    "source": "toujours",
+    "un": true,
+    "vagues": false
+   }
+  ],
+  "notes": "Capacité : rocher sur le plus gros PV, lu comme 130 % (« +30 % damage ») en zone moyenne (~3 ennemis en vagues). Lien Yeagers (Ereh posé) : les ennemis qu'il touche prennent +25 % de dégâts des invocations d'Ereh pour toujours ; ça ne concerne QUE les invocations d'Ereh (seul autre Titan Shifter) ; en vagues seulement les ennemis qu'il a touchés."
+ },
+ {
+  "n": "Bera",
+  "att_un": 1480,
+  "att_vagues": 1830,
+  "att_crit": true,
+  "capa": {
+   "declencheur": "recharge",
+   "un": 0,
+   "vagues": 8500,
+   "crit": true
+  },
+  "ctl": [
+   {
+    "type": "slow",
+    "force": 15,
+    "s": 5,
+    "zone": "cible",
+    "source": "passif",
+    "uptime": 0.5,
+    "boss": false
+   }
+  ],
+  "notes": "Elle tire 3 balles/s (chargeur de 60) puis recharge (temps de recharge supposé = sa SPA) : environ 15,5 balles par « attaque » du programme, chaque balle = un coup (d'où ses dégâts de base très bas). 3★ Rounds Expert compté par balle (brûlure/saignement 8 × 10 %, balle perçante 3 ennemis…). Attention : les bonus de vitesse n'accélèrent que la recharge, donc le programme les surestime pour elle. Capacité : un chargeur de balles explosives (85 % en zone moyenne) + synergie Edgerunner (dernière balle 150 % en très grande zone, Cauterized) ≈ +8500 en vagues ; contre un boss elle fait perdre ~15 % par balle sur un chargeur, donc ne pas l'utiliser (0)."
+ },
+ {
+  "n": "Blaze",
+  "att_un": 15,
+  "att_vagues": 12,
+  "att_crit": true,
+  "capa": {
+   "declencheur": "une_fois",
+   "un": 1450,
+   "vagues": 0,
+   "crit": true,
+   "sans_attaque": 5
+  },
+  "notes": "Ninth Form l'étourdit 999 s : à garder pour la fin d'un combat de boss (une fois) ; ≈ 1250 % (2000 % loin de la base, 500 % près) + 100 ticks Blaze à 2 % ; en vagues ne pas l'utiliser. Synergie The Pillars (+10 % dégâts à toute l'équipe 60 s) : perdue si on l'utilise à la fin, pas comptée. Passif : on suppose 3 Ablaze (gagnés quand lui ou un voisin est attaqué/étourdi, ou un ennemi atteint la base) : 33 % de Third Form (15 % + Blaze 3 × 10 %, peut critiquer) ; un peu moins en vagues. 3★ +25 % sur les ennemis qui brûlent : seulement si un allié brûle la cible (ses propres brûlures finissent avant son coup suivant), pas compté."
+ },
+ {
+  "n": "Blood",
+  "soi_un": {
+   "dmg": 25
+  },
+  "soi_vagues": {
+   "dmg": 35
+  },
+  "soutien": [
+   {
+    "stat": "ampli",
+    "val": 25,
+    "portee": "tag:Devil Hunter",
+    "source": "toujours",
+    "un": true,
+    "vagues": false
+   }
+  ],
+  "notes": "Synergie Blood Frenzy (comptée) : +5 % de dégâts 10 s par kill, max 35 % : vers +30 % en vagues, rien contre un boss. Synergie Devil Intel (comptée) : ennemis vivants depuis 15 s Exposed (+25 % des Devil Hunters) : boss toujours, rare en vagues ; même effet que chez Ari et Control, à ne pas additionner."
+ },
+ {
+  "n": "Blood Captain",
+  "capa": {
+   "declencheur": "recharge",
+   "un": 330,
+   "vagues": 330,
+   "crit": false,
+   "soi": {
+    "vit": -20,
+    "dur": 60
+   }
+  },
+  "notes": "Capacité Minazuki (60 s sur 300 s) : ses attaques font saigner 25 % du coup sur 3 s (≈ 12 attaques = 300 %) mais elle attaque 20 % moins vite. 3★ Bleed Specialist : dégâts en plus sur un ennemi qui saigne, aucun % donné : valeur prudente +10 % sur les saignements (+30). Soins des invocations (capacité + synergie True Bankai) : pas comptés."
+ },
+ {
+  "n": "Boar",
+  "att_un": 15,
+  "att_vagues": 15,
+  "att_crit": false,
+  "notes": "Synergie Rookie Slayers (3 Kamaboko, comptée) : chaque attaque fait saigner 3 ticks de 5 %."
+ },
+ {
+  "n": "Bomb",
+  "soi_vagues": {
+   "dmg": 30
+  },
+  "notes": "Synergie Blood Frenzy (comptée) : +5 % de dégâts 10 s par kill, max 35 % : vers +30 % en vagues, rien contre un boss."
+ },
+ {
+  "n": "Bomb (Hybrid)",
+  "soi_vagues": {
+   "dmg": 30
+  },
+  "capa": {
+   "declencheur": "recharge",
+   "un": 500,
+   "vagues": 500,
+   "crit": true
+  },
+  "notes": "Capacité : 25 bombes réparties sur les ennemis, aucun % dans le texte : valeur prudente 20 % par bombe (comme ses cartes). Passif : chaque attaque = 5 cartes à 1/5 du coup sur 5 ennemis différents : total inchangé ; on suppose que contre un boss seul les 5 cartes le touchent (sinon il perdrait 80 %). Synergie Blood Frenzy (comptée) : ≈ +30 % en vagues."
+ },
+ {
+  "n": "Brawler",
+  "soi_un": {
+   "dmg": 7,
+   "vit": 2
+  },
+  "soi_vagues": {
+   "dmg": 7,
+   "vit": 2
+  },
+  "capa": {
+   "declencheur": "recharge",
+   "un": 100,
+   "vagues": 400,
+   "crit": true
+  },
+  "notes": "Capacité : un rayon perçant à 100 % sur tous les ennemis de la ligne (~4 en vagues) ; on la lit comme un tir en plus. Synergie Limit Break (comptée) : environ 1 fois sur 3 pour lui (3 Super Warriors), +50 % dégâts et +15 % vitesse 10 s toutes les 75 s."
+ },
+ {
+  "n": "Buffy",
+  "notes": "Aucun effet dans son texte (seulement « Evolve into ») : rien en plus de ses attaques de base."
+ },
+ {
+  "n": "Buffy (Joy)",
+  "capa": {
+   "declencheur": "recharge",
+   "un": 200,
+   "vagues": 1600,
+   "crit": true
+  },
+  "notes": "Capacité : écrase tous les ennemis de la carte à ×2 (200 % par ennemi)."
+ },
+ {
+  "n": "Busan",
+  "notes": "Aucun effet dans son texte : rien en plus de ses attaques de base."
+ },
+ {
+  "n": "Captain",
+  "soi_un": {
+   "boss": 54
+  },
+  "soi_vagues": {
+   "boss": 50
+  },
+  "capa": {
+   "declencheur": "recharge",
+   "un": 300,
+   "vagues": 300,
+   "crit": true
+  },
+  "notes": "Lien Ackermans (Kami posé, compté) : +50 % de dégâts aux boss. Capacité : 10 coups à 30 % sur le plus gros PV, lance Titan Killer (30 s) et arrête sa régénération 10 s. Titan Killer : +30 % aux boss sous 50 % PV (+70 % de plus sous 10 % à 3★) ; contre un boss qui ne meurt pas, compté ~1/3 du temps × la moitié du temps sous 50 % ≈ +4. Prolongé par des kills de boss : rare en vagues."
+ },
+ {
+  "n": "Choco",
+  "att_un": 15,
+  "att_vagues": 15,
+  "att_crit": true,
+  "notes": "Synergie Black Flash (3 Jujutsu Sorcerers, comptée) : 30 % de chance d'un follow-up à 50 %."
+ },
+ {
+  "n": "Choi",
+  "capa": {
+   "declencheur": "recharge",
+   "un": 280,
+   "vagues": 2600,
+   "crit": true
+  },
+  "notes": "Capacité : 100 % sur toute la carte. Synergie Dungeon Experts (comptée) : la zone brûle 10 s, chaque ennemi prend 3 brûlures à 60 % (une fois par ennemi) : 280 % sur le boss ; en vagues 8 ennemis + ceux qui arrivent pendant les 10 s."
+ },
+ {
+  "n": "Clown",
+  "notes": "Aucun effet dans son texte : rien en plus de ses attaques de base."
+ },
+ {
+  "n": "Control",
+  "soi_un": {
+   "dmg": 25
+  },
+  "soi_vagues": {
+   "dmg": 37
+  },
+  "capa": {
+   "declencheur": "recharge",
+   "un": 0,
+   "vagues": 0
+  },
+  "ctl": [
+   {
+    "type": "stun",
+    "s": 3,
+    "zone": "carte",
+    "source": "capa",
+    "boss": false
+   }
+  ],
+  "soutien": [
+   {
+    "stat": "ampli",
+    "val": 20,
+    "portee": "equipe",
+    "source": "capa",
+    "dur": 3,
+    "un": false,
+    "vagues": true
+   },
+   {
+    "stat": "ampli",
+    "val": 25,
+    "portee": "tag:Devil Hunter",
+    "source": "toujours",
+    "un": true,
+    "vagues": false
+   }
+  ],
+  "notes": "Capacité (toutes les 35 s) : étourdit tous les ennemis 3 s et ils prennent +20 % de dégâts pendant l'étourdissement (le texte ne parle pas des boss : pas compté contre un boss). Synergie Blood Frenzy (comptée) : ≈ +30 % en vagues. Synergie Devil Intel (comptée) : +25 % des Devil Hunters sur un ennemi vivant depuis 15 s (boss toujours, rare en vagues) ; même effet que chez Ari et Blood, à ne pas additionner."
+ }
+]

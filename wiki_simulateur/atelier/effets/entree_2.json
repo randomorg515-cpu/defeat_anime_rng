@@ -1,0 +1,480 @@
+[
+ {
+  "n": "Crimson",
+  "vrai": "Igris",
+  "rarete": "Cosmic",
+  "type": "Physique",
+  "element": "Fire",
+  "tags": [
+   "Monarch Servant (3 persos dans la famille)"
+  ],
+  "degats": 1820000,
+  "spa": 7,
+  "crit": 10,
+  "critDmg": 25,
+  "texte_du_jeu": "[CAPACITÉ] Crimson Slash (recharge 120 s)\nCrimson leaps into the middle of the map and brings down a huge slash, dealing 100% DMG to all enemies.\n\n- Applies +20% Broken to all enemies for 10s\n\n[PASSIF] Knight Commander\nWhenever Crimson attacks an enemy that is Slowed, the duration of that Slow increases by 1s (cap of +10s per instance / enemy).\n\nSynergy | Shadow Army (Requires 3 Monarch Servant units placed)\nWhen Crimson damages an enemy inflicted by any type of DOT, apply 20% Slow for 5s.\n\nBond | My Liege (Requires Junwo (Monarch) placed)\nPhysical allies deal +10% DMG to enemies that are Slowed or Broken, +20% if both",
+  "conseil_site": "Sa capacité frappe tous les ennemis. Bonus avec Junwo (Monarch) contre les ennemis ralentis.",
+  "note_site": ""
+ },
+ {
+  "n": "Crusher",
+  "vrai": "Adam Smasher",
+  "rarete": "Cosmic",
+  "type": "Physique",
+  "element": "Earth",
+  "tags": [
+   "Choom (6 persos dans la famille)"
+  ],
+  "degats": 1885000,
+  "spa": 6.5,
+  "crit": 10,
+  "critDmg": 25,
+  "texte_du_jeu": "[CAPACITÉ] Artillery Cannon (recharge 110 s)\nCrusher sends out a wave of rockets, hitting the entire map, dealing 150% DMG and leaves enemies Burning for 4 ticks that deal 25% DMG each.\n\n[PASSIF] Full Borg\nCrusher has an innate +50% DMG and +50% Crit DMG, but is unable to be affected by any ally buffs and or debuffs.\n\n(Crusher is still affected by trait buffs, star buffs, and any self inflicted buffs.)\n\n[PASSIF 3★] Relentless Merc\nCrusher has a 33% Chance to Follow-Up with another basic attack after hitting a Critical Strike. This Follow-Up also applies Bleed for 4 ticks that deal 50% DMG each.\n\nBond | Sandevistan (Requires Streetkid (Ts) placed)\nAfter Crusher or Streetkid (Ts) confirm a Boss-Class Enemy Takedown, both units activate their Sandevistans for 8s. This timer refreshes if a Boss-Class Enemy is defeated while their Sandevistans are active.\n\nCrusher's Sandevistan\n- +35% DOT DMG\n- +50% Crit Chance\n- +50% Dodge Chance\n- Relentless Merc Follow-Up Chance increased to 66%",
+  "conseil_site": "+50 % de Crit Damage de base : jeu de crits. Ses roquettes brûlent fort (4 × 50 %) et à 3★ ses crits font saigner.",
+  "note_site": "Il ne reçoit aucun buff de ses alliés : son équipement compte double."
+ },
+ {
+  "n": "Cyborg",
+  "vrai": "Genos",
+  "rarete": "Legendary",
+  "type": "Magique",
+  "element": "Fire",
+  "tags": [
+   "Hero Association (5 persos dans la famille)"
+  ],
+  "degats": 13500,
+  "spa": 5,
+  "crit": 10,
+  "critDmg": 25,
+  "texte_du_jeu": "CATEGORY: MAGICAL / Hero Association\n\nEvolves into:",
+  "conseil_site": "Pas de capacité active ni de passif spécial sur le Trello : tout passe par ses attaques de base.",
+  "note_site": ""
+ },
+ {
+  "n": "Cyborg (Tanktop)",
+  "vrai": "Genos",
+  "rarete": "Divine",
+  "type": "Magique",
+  "element": "Fire",
+  "tags": [
+   "Hero Association (5 persos dans la famille)"
+  ],
+  "degats": 600000,
+  "spa": 5,
+  "crit": 10,
+  "critDmg": 25,
+  "texte_du_jeu": "[CAPACITÉ] Rocket Barrage (recharge 90 s)\nCyborg (Tanktop) charges electricity in his arms and fires bolts and small rockets at every enemy on the field.\n\n- 100% DMG to every enemy\n- 0.5s Stun\n\nSynergy | S-Class Hero (Requires 3 Hero Association units placed)\nCyborg (Tanktop) deals +30% DMG to enemies that are Stunned, Slowed, Suspended, Walking Backwards, or afflicted by any other type of CC.",
+  "conseil_site": "Sa capacité tire sur tous les ennemis.",
+  "note_site": ""
+ },
+ {
+  "n": "Daniel",
+  "vrai": "Dante",
+  "rarete": "Champion",
+  "type": "Physique",
+  "element": "Fire",
+  "tags": [
+   "Crossover (6 persos dans la famille)"
+  ],
+  "degats": 1914000,
+  "spa": 6,
+  "crit": 10,
+  "critDmg": 25,
+  "texte_du_jeu": "[CAPACITÉ] Style Switch (recharge 5 s)\nSwitches Daniel's current style, looping in order: Swordmaster > Gunslinger > Trickster > Royalguard (he starts in Swordmaster).\n\nSwordmaster:\n- Single Target, Physical DMG\n- Rebellion: hits 3 times for 100% DMG\n- Every third attack, Follow-Up with Million Stabs: hits 6 times for 30% DMG Total and leaves enemies 10% Exposed for 7.5s\n- +5% DMG\n\nGunslinger:\n- Single Target, Magical DMG\n- Bonnie & Ivory: hits 6 times for 100% DMG and applies 2 ticks of Bleed, each dealing 5% DMG\n- Every third attack, Follow-Up with Rain Storm: Medium AOE for 30% DMG, leaves enemies 10% Broken for 7.5s\n- +15% ATK Speed\n\nTrickster:\n- Single Target, Physical DMG\n- Rebellion: hits 3 times for 100% DMG\n- Halves any non-boss Stun applied to him\n- Halving a Stun grants 5 Style Points\n\nRoyalguard:\n- Single Target, Magical DMG\n- Bonnie & Ivory: hits 6 times for 100% DMG and applies 2 ticks of Bleed, each dealing 5% DMG\n- Counters any non-boss attack performed on him for 250% DMG (25s CD)\n- Countering grants 5 Style Points\n\n[PASSIF] Style Rank\nDaniel has a Style Rank above his head, set by his Style Points (from D to SSS). His rank buffs him:\n\nD (0-14 Style Points): +0% DMG\nC (15-29): +5% DMG\nB (30-44): +10% DMG\nA (45-59): +15% DMG\nS (60-74): +20% DMG\nSS (75-89): +25% DMG\nSSS (90-100): +35% DMG\n\n- Takedowns / Assists with a basic attack grant 2 Style Points\n- Takedowns / Assists with a unique basic attack grant 3 Style Points\n- Takedowns / Assists repeating the same basic attack grant 50% fewer Style Points\n- Style Points decay after 5s without a Takedown / Assist, at a rate of 1 per second\n- DOT inflicted Takedowns / Assists do not grant Style Points\n\nSynergy | Jackpot! (Requires 3 Crossover units placed)\nWhenever Daniel switches styles, all allied units gain +1% DMG for 10s (cap 10%).",
+  "conseil_site": "Sa capacité (recharge 5 s) change de style, dans l'ordre : Swordmaster (+5 % de dégâts, Exposé tous les 3 coups), Gunslinger (+15 % de vitesse d'attaque, saignements, Brisé en zone tous les 3 coups), Trickster (les stuns qu'il subit durent 2 fois moins) et Royalguard (contre-attaque à 250 %). Ses kills et assists lui donnent des Style Points : de D à SSS, jusqu'à +35 % de dégâts.",
+  "note_site": "Récompense de la saison 3 de la Tour infinie (top 1 à 25 du classement, avec une mutation pour le top 10). La boutique des trophées vend aussi d'anciens persos de saison (1000 trophées) : regarde s'il y est. Il est Physique, mais Gunslinger et Royalguard font des dégâts Magiques. Avec 3 persos Crossover, chaque changement de style donne +1 % de dégâts à toute la team pendant 10 s (max +10 %)."
+ },
+ {
+  "n": "Danji",
+  "vrai": "Denji",
+  "rarete": "Common",
+  "type": "Physique",
+  "element": "Earth",
+  "tags": [
+   "Devil (5 persos dans la famille)",
+   "Devil Hunter (5 persos dans la famille)"
+  ],
+  "degats": 608,
+  "spa": 4,
+  "crit": 10,
+  "critDmg": 25,
+  "texte_du_jeu": "Synergy | Blood Frenzy (Requires 3 Devils placed)\nKilling an enemy boosts DMG by 5% for 10 seconds, up to 35%.\n\nSynergy | Devil Intel (Requires 3 Devil Hunters placed)\nEnemies that survive for 15 seconds become Exposed, taking 25% increased DMG from devil hunters.",
+  "conseil_site": "Pas de capacité active ni de passif spécial sur le Trello : tout passe par ses attaques de base.",
+  "note_site": ""
+ },
+ {
+  "n": "Demon",
+  "vrai": "Diablo",
+  "rarete": "Exclusive",
+  "type": "Magique",
+  "element": "Fire",
+  "tags": [
+   "Slime Reincarnation (2 persos dans la famille)"
+  ],
+  "degats": 360000,
+  "spa": 4,
+  "crit": 10,
+  "critDmg": 25,
+  "texte_du_jeu": "[CAPACITÉ] Despair Time (recharge 90 s)\nDemon creates Temptation World, trapping the 5 enemies closest to the base in his domain.\n\nTemptation World:\n- Traps 5 enemies\n- Stuns enemies for 2.5s\n- Silences normal and elite enemies for 2.5s\n- Once they fall out of the stun, trapped enemies take 50% DMG\n\nBond | Absolute Loyalty (Requires Mirumu placed)\nIf Demon uses Despair Time while Mirumu's Torrential Domination is active, Temptation World becomes empowered.\n\nEmpowered Temptation World:\n- Traps 10 enemies\n- Stuns enemies for 2.5s\n- Silences normal and elite enemies for 2.5s\n- Affected enemies take 5% more Magical Damage permanently\n- Once enemies fall out of stun, instantly deals 125% damage to them",
+  "conseil_site": "Sa capacité piège dans son domaine les ennemis les plus proches de la base.",
+  "note_site": ""
+ },
+ {
+  "n": "Dino",
+  "vrai": "Diego",
+  "rarete": "Divine",
+  "type": "Physique",
+  "element": "Wind",
+  "tags": [
+   "Brando (4 persos dans la famille)",
+   "Ball Race (7 persos dans la famille)",
+   "Time Stand User (5 persos dans la famille)"
+  ],
+  "degats": 332500,
+  "spa": 3.5,
+  "crit": 10,
+  "critDmg": 25,
+  "texte_du_jeu": "[CAPACITÉ] The World (recharge 200 s)\nDino's stand stops time for 3 seconds.\n\nThe World throws 3 separate barrages of knives at the 3 closest enemies, each hitting 5 times for 100% DMG total per barrage, and applying Dino's Pursuit to each of them.\n\n[PASSIF] Dino's Pursuit\nEach consecutive attack against the same enemy grants +3% DMG, stacking up to 5 times. Switching targets resets all stacks.\n\nAt 5 stacks, on the next hit The World stuns the target for 2.5s and throws a knife at them, dealing 60% DMG on impact and leaving the target Bleeding for 5 ticks, each dealing 20% DMG.\n\n[PASSIF 3★] Knife Bleedout\nIf an enemy dies from Dino's Bleed, The World's cooldown is brought down by 5 seconds.\n\nSynergy | Horse Race Participant (Requires 3 Ball Race units placed)\nDino does +50% DMG to any bleeding enemy.",
+  "conseil_site": "Toutes les 5 attaques sur la même cible : étourdissement et couteau qui fait saigner (5 × 20 %).",
+  "note_site": ""
+ },
+ {
+  "n": "Dominator",
+  "vrai": "Boros",
+  "rarete": "Limited",
+  "type": "Physique",
+  "element": "Fire",
+  "tags": [
+   "Villain Association (5 persos dans la famille)"
+  ],
+  "degats": 2160000,
+  "spa": 9,
+  "crit": 10,
+  "critDmg": 25,
+  "texte_du_jeu": "[CAPACITÉ] Meteoric Burst (recharge 1 s)\nDominator charges up his energy before rushing down an enemy, dealing 100% DMG to the target and applying 10 ticks of Burn for 20% DMG each. The attack also pierces enemies behind the target for 10 ticks of Burn, each dealing 10% DMG.\n\nAfter activating this ability, Dominator transforms into Dominator (White).\n\n(Usable with 60 True Power)\n\n[PASSIF] Alien Biology\nWhenever Dominator secures a takedown, 1 Charge gets added to True Power (cap 60). At 60 True Power, Dominator can activate Meteoric Burst.\n\n[PASSIF 3★] Alien Physiology\nDominator's basic attacks apply 3 ticks of Burn for 10% DMG each. Each time Dominator's Burn confirms a takedown, his basic attack's Burn ticks get 1% stronger (cap 50% DMG per tick). Resets if Dominator transforms, is re-placed, or you leave the game / switch servers.\n\nSynergy | God Level Threat (Requires 3 Villain Association units placed)\nWhenever Dominator secures a takedown on an enemy with his own Burn applied, that Burn spreads to the closest enemy, which takes the exact amount of Burn left over.",
+  "conseil_site": "Énormément de brûlure : sa capacité fait 10 brûlures à 20 %, et à 3★ ses attaques brûlent aussi.",
+  "note_site": ""
+ },
+ {
+  "n": "Dracula",
+  "vrai": "Alucard",
+  "rarete": "Limited",
+  "type": "Magique",
+  "element": "Dark",
+  "tags": [],
+  "degats": 1300000,
+  "spa": 5,
+  "crit": 10,
+  "critDmg": 25,
+  "texte_du_jeu": "[CAPACITÉ] Restriction Release (recharge 135 s)\nDracula releases his restraints: a blood explosion hits every enemy on the field for 100% of his DMG, inflicts Fear on all of them for 10s and makes them Bleed for 10 ticks of 10% of his DMG each.\n\nFear:\n- 5% Slow\n- +15% DMG taken from all sources when within 50 studs of the base\n- Does not stack\n\n[PASSIF] Ancient Vampire\nTakedowns / Assists against Bleeding enemies grant Dracula 1 Soul. When Dracula has 5 Souls, his next basic attack applies Fear onto the enemy (see his ability for what Fear does).\n\n[PASSIF] Modern Vampire Hunter\nTakedowns / Assists against Feared enemies grant Dracula 1 Blood Drop. When Dracula has 5 Blood Drops, his next basic attack applies Bleed for 6 ticks, each dealing 6% DMG.\n\n[PASSIF 3★] Count Dracula\nDracula deals +10% DMG to Feared enemies, and +10% DMG to Bleeding enemies.",
+  "conseil_site": "Beaucoup de saignement (sa capacité : 10 × 10 %) et de peur ; +10 % sur les ennemis qui saignent à 3★.",
+  "note_site": ""
+ },
+ {
+  "n": "Elf Mage",
+  "vrai": "Frieren",
+  "rarete": "Cosmic",
+  "type": "Magique",
+  "element": "Light",
+  "tags": [
+   "Elf Journey (4 persos dans la famille)"
+  ],
+  "degats": 440000,
+  "spa": 4,
+  "crit": 10,
+  "critDmg": 25,
+  "texte_du_jeu": "[PASSIF] Zoltraak\nElf Mage's attacks always pierce through enemies.\n\nSynergy | 10 Year Journey (Requires 3 Elf Journey units placed)\nElf Mage also casts two bolts of Judradjim alongside her basic attack, each dealing 33% of her damage and ignoring shields.\n\nBond | The Hero Party (Requires Hero placed)\nWhenever Hero casts Hero's Strike, instantly cast Zoltraak for 400% damage at the closest enemy (doesn't pierce).",
+  "conseil_site": "Pas de capacité active : tout passe par ses attaques, qui transpercent les ennemis.",
+  "note_site": ""
+ },
+ {
+  "n": "Ereh",
+  "vrai": "Eren",
+  "rarete": "Divine",
+  "type": "Physique",
+  "element": "Dark",
+  "tags": [
+   "Titan Shifter (2 persos dans la famille)"
+  ],
+  "degats": 546000,
+  "spa": 10,
+  "crit": 10,
+  "critDmg": 25,
+  "texte_du_jeu": "[PASSIF] Titan Summon\nPeriodically summons a Titan that converts its own HP into damage against enemies.\n\nBond | Yeagers (Requires Beast placed)\nIf Ereh confirms a takedown on an enemy who was struck by Beast within the last 5s, follow up with a basic attack instantly (summon).",
+  "conseil_site": "Pas de capacité active : il invoque des titans tout seul.",
+  "note_site": ""
+ },
+ {
+  "n": "Euno",
+  "vrai": "Yuno",
+  "rarete": "Legendary",
+  "type": "Magique",
+  "element": "Wind",
+  "tags": [],
+  "degats": 16425,
+  "spa": 7.3,
+  "crit": 10,
+  "critDmg": 25,
+  "texte_du_jeu": "[PASSIF] Tornado Slow\nEvery attack slows the target's movement speed.",
+  "conseil_site": "Chaque attaque ralentit sa cible.",
+  "note_site": ""
+ },
+ {
+  "n": "Explosion",
+  "vrai": "Megumin",
+  "rarete": "Cosmic",
+  "type": "Magique",
+  "element": "Fire",
+  "tags": [
+   "Adventurer's Party (3 persos dans la famille)"
+  ],
+  "degats": 1080000,
+  "spa": 8,
+  "crit": 10,
+  "critDmg": 25,
+  "texte_du_jeu": "[CAPACITÉ] Explosion (recharge 120 s)\nChannels, then detonates a massive explosion hitting every enemy in the base for 5x normal damage.\n\n[PASSIF] Explosive Boost\nYour magical units get 10% DMG boost.\n\nSynergy | Adventurer's Party (Requires 3 Adventurer's Party members placed)\nBoost Explosive Boost to 20%.",
+  "conseil_site": "Tout est dans sa capacité (×5 sur toute la base). Elle donne aussi +10 % à tes unités magiques.",
+  "note_site": ""
+ },
+ {
+  "n": "Fan",
+  "vrai": "Fern",
+  "rarete": "Divine",
+  "type": "Magique",
+  "element": "Light",
+  "tags": [
+   "Elf Journey (4 persos dans la famille)"
+  ],
+  "degats": 500000,
+  "spa": 5,
+  "crit": 10,
+  "critDmg": 25,
+  "texte_du_jeu": "[CAPACITÉ] Spellcasting Speed (recharge 70 s)\nDecrease SPA by 50% for 10 seconds.\n\nSynergy | 10 Year Journey (Requires 3 Elf Journey units placed)\nEach basic attack performs 2 additional bonus attacks. Bonus attack damage is lowered by 33%.",
+  "conseil_site": "Sa capacité : -50 % de temps entre deux attaques pendant 10 s.",
+  "note_site": ""
+ },
+ {
+  "n": "Fire",
+  "vrai": "Ace",
+  "rarete": "Epic",
+  "type": "Magique",
+  "element": "Fire",
+  "tags": [],
+  "degats": 4412,
+  "spa": 4,
+  "crit": 10,
+  "critDmg": 25,
+  "texte_du_jeu": "CATEGORY: MAGICAL",
+  "conseil_site": "Pas de capacité active ni de passif spécial sur le Trello : tout passe par ses attaques de base.",
+  "note_site": ""
+ },
+ {
+  "n": "Fire Captain",
+  "vrai": "Yamamoto",
+  "rarete": "Cosmic",
+  "type": "Physique",
+  "element": "Fire",
+  "tags": [
+   "Soul Reaper (7 persos dans la famille)"
+  ],
+  "degats": 800000,
+  "spa": 4,
+  "crit": 10,
+  "critDmg": 25,
+  "texte_du_jeu": "[CAPACITÉ] Fire Bankai (recharge 300 s)\nEngulfs your sword in flames for 60 seconds - attacks apply Burn, dealing 10% damage per tick, but your own attack speed is reduced by 20%.\n\nSynergy | True Bankai (Requires 3 Soul Reapers placed)\nAssisting in killing enemies whilst Fire Bankai is active revives enemies at 50% HP.\n\n[PASSIF] Fire Mastery\nDeal +50% DMG to burning enemies.\n\n[PASSIF 3★] Engulf\nRevived enemies apply 3 stacks of burn.",
+  "conseil_site": "Lame en feu pendant 60 s : ses attaques brûlent et il fait +50 % aux ennemis en feu. Garde sa capacité active.",
+  "note_site": ""
+ },
+ {
+  "n": "Gab",
+  "vrai": "Gabimaru",
+  "rarete": "Cosmic",
+  "type": "Physique",
+  "element": "Fire",
+  "tags": [],
+  "degats": 1375000,
+  "spa": 5,
+  "crit": 10,
+  "critDmg": 25,
+  "texte_du_jeu": "[CAPACITÉ] Wildfire (recharge 180 s)\nEngulfs the battlefield in flame, dealing 100% of his Damage stat to every enemy on the map.\n\n[PASSIF] Trained Assassin\nAttacks apply 3 stacks of Bleed, each tick dealing 10% of his DMG.\n\n[PASSIF 3★] Pyromaniac\nAbility applies 5 stacks of Burn, each tick dealing 15% of his DMG.",
+  "conseil_site": "Chaque attaque pose 3 saignements : le set Ken est toujours actif. À 3★ sa capacité brûle aussi.",
+  "note_site": ""
+ },
+ {
+  "n": "Gigamash",
+  "vrai": "Gilgamesh",
+  "rarete": "Exclusive",
+  "type": "Physique",
+  "element": "Earth",
+  "tags": [],
+  "degats": 180600,
+  "spa": 4,
+  "crit": 10,
+  "critDmg": 25,
+  "texte_du_jeu": "[CAPACITÉ] Gate of Babylon (recharge 45 s)\nOpens 10 gates in sequence, each firing a spear at the same target.",
+  "conseil_site": "Pas de capacité : 10 portails qui tirent des lances.",
+  "note_site": ""
+ },
+ {
+  "n": "Gobu",
+  "vrai": "Goku",
+  "rarete": "Common",
+  "type": "Magique",
+  "element": "Fire",
+  "tags": [
+   "Super Warrior (6 persos dans la famille)"
+  ],
+  "degats": 994,
+  "spa": 7,
+  "crit": 10,
+  "critDmg": 25,
+  "texte_du_jeu": "Synergy | Limit Break (Requires 3 Super Warriors placed)\nIf at least 3 Super Warriors are active, every 25 seconds a random Super Warrior enters Limit Break for 10 seconds, gaining 50% DMG and 15% Attack Speed.",
+  "conseil_site": "Pas de capacité active ni de passif spécial sur le Trello : tout passe par ses attaques de base.",
+  "note_site": ""
+ },
+ {
+  "n": "Gobu (Super)",
+  "vrai": "Goku (Super)",
+  "rarete": "Legendary",
+  "type": "Magique",
+  "element": "Light",
+  "tags": [
+   "Super Warrior (6 persos dans la famille)"
+  ],
+  "degats": 24000,
+  "spa": 6,
+  "crit": 10,
+  "critDmg": 25,
+  "texte_du_jeu": "Synergy | Limit Break (Requires 3 Super Warriors placed)\nIf at least 3 Super Warriors are active, every 25 seconds a random Super Warrior enters Limit Break for 10 seconds, gaining 50% DMG and 15% Attack Speed.",
+  "conseil_site": "Pas de capacité active ni de passif spécial sur le Trello : tout passe par ses attaques de base. Avec 3 Super Warriors, Limit Break régulier (+50 % de dégâts, +15 % de vitesse).",
+  "note_site": ""
+ },
+ {
+  "n": "Gometa",
+  "vrai": "Gogeta",
+  "rarete": "Exclusive",
+  "type": "Magique",
+  "element": "Ice",
+  "tags": [
+   "Super Warrior (6 persos dans la famille)"
+  ],
+  "degats": 2185000,
+  "spa": 9.5,
+  "crit": 10,
+  "critDmg": 25,
+  "texte_du_jeu": "[CAPACITÉ] Kaioken Burst (recharge 100 s)\nBoosts his damage and attack speed by 1.5x for 20 seconds.\n\nSynergy | Limit Break (Requires 3 Super Warriors placed)\nIf at least 3 Super Warriors are active, every 25 seconds a random Super Warrior enters Limit Break for 10 seconds, gaining 50% DMG and 15% Attack Speed.",
+  "conseil_site": "Sa capacité donne ×1,5 dégâts ET vitesse pendant 20 s : plus souvent, c'est énorme.",
+  "note_site": ""
+ },
+ {
+  "n": "Gone",
+  "vrai": "Gon",
+  "rarete": "Uncommon",
+  "type": "Physique",
+  "element": "Earth",
+  "tags": [],
+  "degats": 903,
+  "spa": 4.3,
+  "crit": 10,
+  "critDmg": 25,
+  "texte_du_jeu": "CATEGORY: PHYSICAL",
+  "conseil_site": "Pas de capacité active ni de passif spécial sur le Trello : tout passe par ses attaques de base.",
+  "note_site": ""
+ },
+ {
+  "n": "Gowo",
+  "vrai": "Gojo",
+  "rarete": "Legendary",
+  "type": "Magique",
+  "element": "Light",
+  "tags": [
+   "Jujutsu Sorcerer (7 persos dans la famille)"
+  ],
+  "degats": 18375,
+  "spa": 7,
+  "crit": 10,
+  "critDmg": 25,
+  "texte_du_jeu": "[PASSIF] Cursed Technique Lapse: Blue\nEvery attack stuns the target, stopping them in place.\n\nSynergy | Black Flash (Requires 3 Jujutsu Sorcerers placed)\nHave a 30% chance to follow your attack up with a Black Flash, dealing 50% of your damage.",
+  "conseil_site": "Chaque attaque étourdit sa cible : plus de vitesse = plus de contrôle.",
+  "note_site": ""
+ },
+ {
+  "n": "Gowo (Awakened)",
+  "vrai": "Gojo (Awakened)",
+  "rarete": "Divine",
+  "type": "Magique",
+  "element": "Light",
+  "tags": [
+   "Jujutsu Sorcerer (7 persos dans la famille)"
+  ],
+  "degats": 573300,
+  "spa": 7,
+  "crit": 10,
+  "critDmg": 25,
+  "texte_du_jeu": "[CAPACITÉ] Domain Expansion: Unlimited Void (recharge 120 s)\nFreezes every enemy in the lane for 5 seconds - pure crowd control, no bonus damage.\n\nSynergy | Black Flash (Requires 3 Jujutsu Sorcerers placed)\nHave a 30% chance to follow your attack up with a Black Flash, dealing 50% of your damage.",
+  "conseil_site": "Sa capacité gèle toute la voie 5 s (contrôle pur).",
+  "note_site": ""
+ },
+ {
+  "n": "Grey",
+  "vrai": "Gray",
+  "rarete": "Common",
+  "type": "Magique",
+  "element": "Ice",
+  "tags": [
+   "Fairy Tail (3 persos dans la famille)"
+  ],
+  "degats": 685,
+  "spa": 5,
+  "crit": 10,
+  "critDmg": 25,
+  "texte_du_jeu": "Synergy | Tail Guild (Requires 3 Fairy Tail units placed)\nEvery third attack Grey lands on an enemy Freezes it for 2s.",
+  "conseil_site": "Fiche sans stats sur le Trello. Avec 3 persos Fairy Tail, une attaque sur 3 gèle l'ennemi 2 s.",
+  "note_site": ""
+ },
+ {
+  "n": "Griffon",
+  "vrai": "Griffith",
+  "rarete": "Secret",
+  "type": "Magique",
+  "element": "Dark",
+  "tags": [],
+  "degats": 4,
+  "spa": 4,
+  "crit": 10,
+  "critDmg": 25,
+  "texte_du_jeu": "[CAPACITÉ] Brand of Sacrifice (recharge 30 s)\nGriffon marks 3 random enemies with Brand of Sacrifice. The enemies take 15% more damage.\n\n[PASSIF] Feeble State\nGriffon is unable to attack in his current state. An evolution is required to unlock his full potential.",
+  "conseil_site": "Il sert surtout à évoluer. Ses dégâts de base sont presque nuls ; il marque des ennemis qui reviennent comme alliés.",
+  "note_site": "Équipe-lui l'Egg (Tour infinie, vagues 150+). À 1000 sacrifices, l'Egg devient le Completed Egg, qui le fait évoluer en Griffon (Dark)."
+ },
+ {
+  "n": "Griffon (Dark)",
+  "vrai": "Griffith (Femto)",
+  "rarete": "Cosmic",
+  "type": "Magique",
+  "element": "Dark",
+  "tags": [],
+  "degats": 1250000,
+  "spa": 5,
+  "crit": 10,
+  "critDmg": 25,
+  "texte_du_jeu": "[CAPACITÉ] God's Hand (recharge 85 s)\nRemoves every numbered buff (Damage, SPA, Crit Chance, Crit Damage) from all allies and places them on himself for 25 seconds (up to +150% each). During this time allies have 50% longer attack cooldowns and their active abilities are silenced. Once it ends, Griffon (Dark) has a 2x longer attack cooldown for 25 seconds.\n\n[PASSIF] Nosferatu Zodd\nWhenever an enemy is within 35 studs of the base, summons Zodd with HP equal to 2x Griffon (Dark)'s current Damage. When Zodd dies attacking an enemy, that enemy is Vulnerable (takes 10% more damage) for 25s. Only 1 Zodd can exist at a time. (25s CD)\n\n[PASSIF] God's Brand of Sacrifice\nAny enemy Griffon (Dark) attacks is marked with God's Brand of Sacrifice. If he kills a marked enemy with a Critical Strike, it is resurrected as an ally at 25% HP. Works on Boss enemies.\n\n[PASSIF 3★] Evil Incarnate's Aura\nWhen God's Hand is used, enemies within 50 studs of the base are Slowed by 75% for 2.5s.",
+  "conseil_site": "Les ennemis qu'il tue avec un crit reviennent comme alliés : Crit Chance utile.",
+  "note_site": ""
+ },
+ {
+  "n": "Griffon (Light)",
+  "vrai": "Griffith (Light)",
+  "rarete": "Cosmic",
+  "type": "Physique",
+  "element": "Light",
+  "tags": [],
+  "degats": 1100000,
+  "spa": 5,
+  "crit": 10,
+  "critDmg": 25,
+  "texte_du_jeu": "[CAPACITÉ] Blessed King (recharge 150 s)\nReaches his hand out and closes it, pulling every enemy on the map to the center and holding them there for 7.5 seconds. Each enemy can only be pulled once - Boss-class enemies and enemies that were already pulled are slowed by 30% for 7.5 seconds instead. Affected enemies take 20% of his Damage per second. Once it ends, enemies start walking forward again.\n\n[PASSIF] Astral Charisma\nAllies placed adjacent to Griffon (Light) receive a 35% Critical Damage buff and a 5% Critical Chance buff.\n\n[PASSIF 3★] King of Falconia\nWhen an enemy is about to reach the base, negate all HP lost and debuffs applied from the hit, and push it back to the middle of the map. Works once per enemy, across all players. (500s Global CD)",
+  "conseil_site": "Support : ses voisins gagnent +35 % de Crit Damage et +5 % de crit. Sa capacité aspire et bloque tous les ennemis 7,5 s.",
+  "note_site": ""
+ }
+]

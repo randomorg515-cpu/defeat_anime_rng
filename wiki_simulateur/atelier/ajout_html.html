@@ -1,0 +1,88 @@
+<!-- ======================= TEAM ======================= -->
+<section id="vue-team" data-vue-page="team" hidden>
+  <div class="vue-tete">
+    <h2>Créateur de team</h2>
+    <p>Pose tes persos dans la base, comme dans le jeu. Chaque perso a ses étoiles, sa mutation, son trait et ses accessoires. Le DPS compte tes améliorations de l'arbre et les boosts que les persos se donnent entre eux (voisins, synergies, supports).</p>
+  </div>
+  <div class="modes" role="group" aria-label="Mode de jeu" id="modes-team"></div>
+  <div class="team-haut">
+    <div class="panneau team-resume">
+      <div class="resultat-grand">
+        <span class="etiq" id="team-titre">DPS de la team</span>
+        <span class="valeur" id="team-dps">0</span>
+        <span class="sous" id="team-sous"></span>
+      </div>
+      <div class="ligne-btn">
+        <button class="btn prim" type="button" id="team-remplir">Mettre les meilleurs persos</button>
+        <button class="btn" type="button" id="team-max">Tout en build max</button>
+        <button class="btn" type="button" id="team-vider">Vider la team</button>
+      </div>
+      <p class="aide" id="team-arbre"></p>
+    </div>
+    <div class="panneau">
+      <h3>Synergies et boosts</h3>
+      <div id="team-synergies" class="colonne"></div>
+    </div>
+  </div>
+  <div class="slots" id="team-slots"></div>
+  <p class="aide">L'ordre compte : les persos côte à côte sont « voisins » (Griffon (Light), Atomic, Run…). Utilise les flèches pour les déplacer. Les effets qui marchent seulement pendant une capacité ou sous condition (kills, boss, saignement…) sont listés dans les synergies, mais pas comptés dans le DPS.</p>
+</section>
+
+<!-- ======================= INDEX ======================= -->
+<section id="vue-index" data-vue-page="index" hidden>
+  <div class="vue-tete">
+    <h2>Index du jeu</h2>
+    <p>Tous les persos rangés par rareté, puis toutes les familles de synergies. Une synergie marche quand 3 persos de la même famille sont posés. Clique sur un perso pour voir sa fiche.</p>
+  </div>
+  <div class="filtres-index">
+    <label class="champ recherche" for="i-texte">Chercher<input id="i-texte" type="search" placeholder="Nom, vrai nom, famille…"></label>
+  </div>
+  <div id="index-rarete"></div>
+  <div class="section">
+    <h3>Les familles de synergies</h3>
+    <div id="index-familles" class="familles"></div>
+  </div>
+</section>
+
+<!-- ======================= ARBRE ======================= -->
+<section id="vue-arbre" data-vue-page="arbre" hidden>
+  <div class="vue-tete">
+    <h2>Arbre de compétences et prestige</h2>
+    <p>Toutes les améliorations de l'arbre du jeu, niveau par niveau, avec leur prix. L'arbre de prestige s'ouvre avec « Timers » et se paye en points de prestige.</p>
+  </div>
+  <div class="panneau section">
+    <h3>Tes niveaux (utilisés par le Simulateur et le Créateur de team)</h3>
+    <div class="grille3">
+      <label class="champ" for="arbre-dmg">Unit Damage (0 à 10)<input id="arbre-dmg" type="number" min="0" max="10" step="1"></label>
+      <label class="champ" for="arbre-cc">Unit Crit (0 à 5)<input id="arbre-cc" type="number" min="0" max="5" step="1"></label>
+      <label class="champ" for="arbre-slot">Unit Slot (2 à 10)<input id="arbre-slot" type="number" min="2" max="10" step="1"></label>
+    </div>
+    <p class="aide">Unit Damage : +0,5 % de dégâts par niveau. Unit Crit : +1 % de chance de crit par niveau dans le DPS affiché. Unit Slot : nombre de persos posés en mode normal.</p>
+  </div>
+  <div id="arbre-groupes"></div>
+</section>
+
+<!-- ======================= PRESTIGES ======================= -->
+<section id="vue-prestiges" data-vue-page="prestiges" hidden>
+  <div class="vue-tete">
+    <h2>Tous les prestiges</h2>
+    <p>Chaque prestige remet ton or à 0 et te renvoie à la zone 1, mais te donne plus d'or, plus de chance et des points de prestige pour l'arbre de prestige.</p>
+  </div>
+  <div class="section">
+    <h3>Comment ça marche</h3>
+    <ul class="etapes">
+      <li>Chaque prestige donne +10 % d'or et +10 % de chance, pour toujours (ils s'additionnent).</li>
+      <li>Niveau demandé : 10 pour le 1er prestige, puis +5 niveaux par prestige jusqu'au 6e (niveau 35), puis +3 niveaux par prestige.</li>
+      <li>Points de prestige : 1 par prestige pour les prestiges 1 à 4, 2 pour les prestiges 5 à 8, et ainsi de suite, jusqu'à 8 points par prestige au maximum.</li>
+      <li>Rangs : 7 rangs (Bronze, Silver, Gold, Platinum, Diamond, Master, Grandmaster) de 4 niveaux chacun. Après Grandmaster 4 (prestige 28), tu es Challenger.</li>
+    </ul>
+  </div>
+  <div class="section">
+    <div class="tableau"><table>
+      <thead><tr><th>Prestige</th><th>Rang</th><th>Niveau demandé</th><th>Or en plus</th><th>Chance en plus</th><th>Points gagnés</th><th>Points au total</th></tr></thead>
+      <tbody id="table-prestiges"></tbody>
+    </table></div>
+    <p class="aide">« Niveau demandé » : le niveau qu'il faut avoir pour faire ce prestige. Après le prestige 32, ça continue de la même façon (Challenger, +3 niveaux et 8 points à chaque fois).</p>
+  </div>
+</section>
+

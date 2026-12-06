@@ -1,0 +1,17 @@
+<section id="vue-persos" data-vue-page="persos">
+  <div class="vue-tete">
+    <h2>Tous les persos</h2>
+    <p>Les 172 persos, avec les stats lues dans la base de données du jeu. « DPS max » = le DPS affiché du perso avec son meilleur build (10★ avec le Limit Break, la meilleure mutation des tirages, le meilleur trait, sets et stats, et son accessoire spécial s'il en a un). « DPS nu » = le perso à 0★ sans rien, comme dans l'Index du jeu. Clique sur un perso pour voir sa fiche.</p>
+    <p class="aide">Pitié des invocations : le jeu te garantit un Legendary au bout de 50 tirages sans en avoir, un Mythic au bout de 120, un Secret au bout de 300.</p>
+  </div>
+  <div class="filtres six">
+    <label class="champ recherche" for="f-texte">Chercher<input id="f-texte" type="search" placeholder="Nom, vrai nom, tag (Ghoul, Hollow…)"></label>
+    <label class="champ" for="f-type">Type<select id="f-type"><option value="">Tous</option><option value="P">Physique</option><option value="M">Magique</option></select></label>
+    <label class="champ" for="f-rar">Rareté<select id="f-rar"></select></label>
+    <label class="champ" for="f-dispo">Obtention<select id="f-dispo"><option value="">Tous</option><option value="oui">Encore obtenable</option><option value="plus">Plus obtenable</option></select></label>
+    <label class="champ" for="f-mien">Mes persos<select id="f-mien"><option value="">Tous</option><option value="oui">Ceux que j'ai</option><option value="non">Ceux que je n'ai pas</option></select></label>
+    <label class="champ" for="f-tri">Trier par<select id="f-tri"><option value="max">DPS max</option><option value="base">DPS de base</option><option value="nom">Nom</option><option value="dmg">Dégâts par coup</option></select></label>
+  </div>
+  <p class="compte" id="compte-persos"></p>
+  <div class="cartes" id="cartes-persos"></div>
+</section>

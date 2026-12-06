@@ -1,0 +1,54 @@
+<section id="vue-mutations" data-vue-page="mutations">
+  <div class="vue-tete">
+    <h2>Mutations</h2>
+    <p>La mutation multiplie les dégâts du perso, et certaines ajoutent un bonus. Les météos donnent les 6 meilleures : une forte (×3) et une faible (×2,5) par météo. Chiffres lus dans la base de données du jeu.</p>
+  </div>
+  <div class="section">
+    <h3>Trait ou mutation : la différence</h3>
+    <div class="tableau"><table>
+      <thead><tr><th></th><th>Trait</th><th>Mutation</th></tr></thead>
+      <tbody>
+        <tr><td><b>Comment l'avoir</b></td><td>Tu le tires toi-même avec des Trait Shards, autant de fois que tu veux.</td><td>Elle vient avec le perso au moment où tu l'invoques. La météo du moment change les chances.</td></tr>
+        <tr><td><b>Combien</b></td><td>13 : Instinct, Psychic, Berserker, Limitless, Hollow, Awakened, Midas, Blitz, Marksman, Assassin, Precise, Superior, Swift</td><td>8 : Seraph, Genius, Honored, Angelic, Blossom, Astral, Diamond, Gold</td></tr>
+        <tr><td><b>Ce que ça donne</b></td><td>+ % de dégâts, vitesse, crit, recharge de la capacité</td><td>Multiplie les dégâts (×1,5 à ×3), parfois avec un petit bonus</td></tr>
+      </tbody>
+    </table></div>
+    <p class="aide">Instinct, Psychic, Berserker… sont des traits, pas des mutations.</p>
+  </div>
+  <div class="section">
+    <div class="tableau"><table>
+      <thead><tr><th>Mutation</th><th>Dégâts</th><th>Bonus en plus</th><th>Où l'avoir</th><th>Bonne pour</th><th>Gain de DPS</th></tr></thead>
+      <tbody id="table-mutations"></tbody>
+    </table></div>
+    <p class="aide">« Gain de DPS » : sur un perso normal sans accessoire (10 % de crit). Sur un build qui a déjà beaucoup de crit, Genius peut passer devant Seraph : teste-le dans le Simulateur.</p>
+  </div>
+  <div class="section">
+    <h3>Comment on a une mutation</h3>
+    <ul class="etapes">
+      <li>Diamond (×2) : 2,5 % de chance, et Gold (×1,5) : 5 %, à tout moment.</li>
+      <li>Pendant une météo, ses 2 mutations peuvent tomber. Evangelion : Seraph / Angelic. Sakura : Genius / Blossom. Celestial : Honored / Astral. Dans le jeu : 10 % pour la forte, 15 % pour la faible.</li>
+      <li>Dreamscape (météo rare) : n'importe quelle mutation de météo peut tomber (10 % une forte au hasard, 15 % une faible au hasard).</li>
+      <li>On en trouve aussi dans les boutiques de raid, les butins de raid et les boutiques d'événement.</li>
+      <li>Le gamepass « x2 Mutations » double les chances de mutation de tous les persos. Dans la Tour infinie, la chance de mutation des persos gagnés passe de 40 % à 60 %.</li>
+    </ul>
+  </div>
+  <div class="section">
+    <h3>Ce que donne chaque météo</h3>
+    <div class="tableau"><table>
+      <thead><tr><th>Météo</th><th>Mutations</th><th>Bonus en plus</th></tr></thead>
+      <tbody>
+        <tr><td><b>Evangelion</b></td><td>Seraph 10 % · Angelic 15 %</td><td>Or ×2</td></tr>
+        <tr><td><b>Sakura</b></td><td>Genius 10 % · Blossom 15 %</td><td>Chance (luck) ×2</td></tr>
+        <tr><td><b>Celestial</b></td><td>Honored 10 % · Astral 15 %</td><td>Tirages ×1,25 plus rapides</td></tr>
+        <tr><td><b>Dreamscape</b><br><span class="aide">météo rare</span></td><td>Une forte au hasard 10 % · une faible au hasard 15 %</td><td>Or ×2 · chance ×2 · tirages ×1,25 plus rapides</td></tr>
+      </tbody>
+    </table></div>
+    <p class="aide">Chiffres du jeu. Celestial : le jeu annonce « x1.25 Roll Speed » (une ancienne annonce disait ×1,5).</p>
+  </div>
+  <div class="section">
+    <h3>Quelle mutation pour quel perso</h3>
+    <p>Calculé pour chaque perso avec le moteur du site : ses coups, ses crits, sa capacité, ses contrôles et ses boosts d'équipe. Le meilleur choix change selon le mode de jeu. Chaque perso est dans la ligne de sa mutation recommandée ; sa fiche montre aussi les alternatives. Clique sur un nom pour le tester.</p>
+    <div class="mut-mode-page" id="mut-mode"></div>
+    <div class="tier" id="tier-mutations"></div>
+  </div>
+</section>

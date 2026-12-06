@@ -1,0 +1,656 @@
+[
+ {
+  "id": "k1032",
+  "en": "Switch what attack setting your Pod will automatically perform (Laser > Wave > Slow > P Shield).",
+  "ou": "unit 4A",
+  "partie": 3
+ },
+ {
+  "id": "k1033",
+  "en": "Laser:",
+  "ou": "unit 4A",
+  "partie": 3
+ },
+ {
+  "id": "k1034",
+  "en": "- Single Target",
+  "ou": "unit 4A",
+  "partie": 3
+ },
+ {
+  "id": "k1035",
+  "en": "- 10s CD",
+  "ou": "unit 4A",
+  "partie": 3
+ },
+ {
+  "id": "k1036",
+  "en": "Wave:",
+  "ou": "unit 4A",
+  "partie": 3
+ },
+ {
+  "id": "k1037",
+  "en": "- Full Map AOE",
+  "ou": "unit 4A",
+  "partie": 3
+ },
+ {
+  "id": "k1038",
+  "en": "- 20% DMG each hit",
+  "ou": "unit 4A",
+  "partie": 3
+ },
+ {
+  "id": "k1039",
+  "en": "- 14s CD",
+  "ou": "unit 4A",
+  "partie": 3
+ },
+ {
+  "id": "k1040",
+  "en": "Slow:",
+  "ou": "unit 4A",
+  "partie": 3
+ },
+ {
+  "id": "k1041",
+  "en": "- Lasts for 6s",
+  "ou": "unit 4A",
+  "partie": 3
+ },
+ {
+  "id": "k1042",
+  "en": "- Slows by 35%",
+  "ou": "unit 4A",
+  "partie": 3
+ },
+ {
+  "id": "k1043",
+  "en": "- 17s CD",
+  "ou": "unit 4A",
+  "partie": 3
+ },
+ {
+  "id": "k1044",
+  "en": "P Shield:",
+  "ou": "unit 4A",
+  "partie": 3
+ },
+ {
+  "id": "k1045",
+  "en": "- Activates a one use Shield that blocks Stun",
+  "ou": "unit 4A",
+  "partie": 3
+ },
+ {
+  "id": "k1046",
+  "en": "- Lasts for 5s, then fades",
+  "ou": "unit 4A",
+  "partie": 3
+ },
+ {
+  "id": "k1047",
+  "en": "- 11s CD",
+  "ou": "unit 4A",
+  "partie": 3
+ },
+ {
+  "id": "k1048",
+  "en": "CD Reduction does not affect each Pod's CD (it still affects this ability's CD).",
+  "ou": "unit 4A",
+  "partie": 3
+ },
+ {
+  "id": "k1049",
+  "en": "Every third Attack or Follow-Up 4A performs will lower the cooldown of her current Pod Program setting by 3s.",
+  "ou": "unit 4A",
+  "partie": 3
+ },
+ {
+  "id": "k1050",
+  "en": "Whenever Pod Program performs an action, 4A has a 50% Chance to Follow-Up with a basic attack that deals 40% DMG.",
+  "ou": "unit 4A",
+  "partie": 3
+ },
+ {
+  "id": "k1051",
+  "en": "Synergy | Flowers For Machines (Requires 3 Crossover units placed)",
+  "ou": "unit 4A",
+  "partie": 3
+ },
+ {
+  "id": "k1052",
+  "en": "Unlock a new active button titled Self Destruct.",
+  "ou": "unit 4A",
+  "partie": 3
+ },
+ {
+  "id": "k1053",
+  "en": "Self Destruct:",
+  "ou": "unit 4A",
+  "partie": 3
+ },
+ {
+  "id": "k1054",
+  "en": "- Channels for 5s",
+  "ou": "unit 4A",
+  "partie": 3
+ },
+ {
+  "id": "k1055",
+  "en": "- Releases a massive Full Map AOE explosion dealing 500% DMG",
+  "ou": "unit 4A",
+  "partie": 3
+ },
+ {
+  "id": "k1056",
+  "en": "- Self-stuns for 5s, and Stuns the two allies adjacent to you for 2s",
+  "ou": "unit 4A",
+  "partie": 3
+ },
+ {
+  "id": "k1057",
+  "en": "- -35% DMG for 120s",
+  "ou": "unit 4A",
+  "partie": 3
+ },
+ {
+  "id": "k1058",
+  "en": "400s CD.",
+  "ou": "unit 4A",
+  "partie": 3
+ },
+ {
+  "id": "k1059",
+  "en": "Love rises into the air and rains down a cloud of Bats from her umbrella on the battlefield.",
+  "ou": "unit Love",
+  "partie": 3
+ },
+ {
+  "id": "k1060",
+  "en": "Whenever Love Bites procs, permanently add +2 Bats to Nox Nostra.",
+  "ou": "unit Love",
+  "partie": 3
+ },
+ {
+  "id": "k1061",
+  "en": "Nox Nostra:",
+  "ou": "unit Love",
+  "partie": 3
+ },
+ {
+  "id": "k1062",
+  "en": "- Starts with 70 Bats",
+  "ou": "unit Love",
+  "partie": 3
+ },
+ {
+  "id": "k1063",
+  "en": "- Medium AOE (if multiple enemies are in the AOE, divides the Bat spread)",
+  "ou": "unit Love",
+  "partie": 3
+ },
+ {
+  "id": "k1064",
+  "en": "- Each Bat that hits an enemy does 25% of Love's Damage",
+  "ou": "unit Love",
+  "partie": 3
+ },
+ {
+  "id": "k1065",
+  "en": "- Each Bat builds 4% of Love Bites",
+  "ou": "unit Love",
+  "partie": 3
+ },
+ {
+  "id": "k1066",
+  "en": "Any damage Love does to an enemy builds up Love Bites on them. Once Love Bites is fully built up to 100%, it bursts for +2500% DMG.",
+  "ou": "unit Love",
+  "partie": 3
+ },
+ {
+  "id": "k1067",
+  "en": "Love Bites:",
+  "ou": "unit Love",
+  "partie": 3
+ },
+ {
+  "id": "k1068",
+  "en": "- Basic Attacks build 18.4% per shot",
+  "ou": "unit Love",
+  "partie": 3
+ },
+ {
+  "id": "k1069",
+  "en": "- Critical Hits build 27.6% per shot (not additional on top of the basic attack)",
+  "ou": "unit Love",
+  "partie": 3
+ },
+ {
+  "id": "k1070",
+  "en": "- Nox Nostra builds 4% per Bat regardless of distance",
+  "ou": "unit Love",
+  "partie": 3
+ },
+ {
+  "id": "k1071",
+  "en": "- Rake builds 30% per use regardless of distance",
+  "ou": "unit Love",
+  "partie": 3
+ },
+ {
+  "id": "k1072",
+  "en": "6s CD to have Love Bites start building again after being bursted.",
+  "ou": "unit Love",
+  "partie": 3
+ },
+ {
+  "id": "k1073",
+  "en": "Love will temporarily enter an Invulnerable state for 0.8s. If an attack is to hit her during this timeframe, dodge it, halve the cooldown of the ability, and gain +25% ATK Speed for 8s.",
+  "ou": "unit Love",
+  "partie": 3
+ },
+ {
+  "id": "k1074",
+  "en": "55s CD. Second ability - its own button under her card.",
+  "ou": "unit Love",
+  "partie": 3
+ },
+ {
+  "id": "k1075",
+  "en": "Synergy | Viscount of New York (Requires 3 Crossover units placed)",
+  "ou": "unit Love",
+  "partie": 3
+ },
+ {
+  "id": "k1076",
+  "en": "When enemies are within 50 Studs of the base, every 10s Love will use Rake, slashing forward with her umbrella in a large cone AOE, dealing 500% DMG and building 30% Love Bites.",
+  "ou": "unit Love",
+  "partie": 3
+ },
+ {
+  "id": "k1077",
+  "en": "Forces all team members to Fixate on the enemy with the most HP. All allies gain +5% DMG until the target is defeated.",
+  "ou": "unit Phantom",
+  "partie": 3
+ },
+ {
+  "id": "k1078",
+  "en": "If the target is defeated, all allies gain +5% Crit DMG (up to 15% per run).",
+  "ou": "unit Phantom",
+  "partie": 3
+ },
+ {
+  "id": "k1079",
+  "en": "Phantom permanently summons Nightveil next to him. Nightveil is its own entity with its own kit, and is Stunned whenever Phantom is.",
+  "ou": "unit Phantom",
+  "partie": 3
+ },
+ {
+  "id": "k1080",
+  "en": "Nightveil:",
+  "ou": "unit Phantom",
+  "partie": 3
+ },
+ {
+  "id": "k1081",
+  "en": "- Fixed stats: copies 50% of Phantom's current Cooldown and current DMG",
+  "ou": "unit Phantom",
+  "partie": 3
+ },
+ {
+  "id": "k1082",
+  "en": "- Cannot Crit",
+  "ou": "unit Phantom",
+  "partie": 3
+ },
+ {
+  "id": "k1083",
+  "en": "- Untargetable",
+  "ou": "unit Phantom",
+  "partie": 3
+ },
+ {
+  "id": "k1084",
+  "en": "Each of Nightveil's basic attacks is one of:",
+  "ou": "unit Phantom",
+  "partie": 3
+ },
+ {
+  "id": "k1085",
+  "en": "Eiha:",
+  "ou": "unit Phantom",
+  "partie": 3
+ },
+ {
+  "id": "k1086",
+  "en": "- 50% of Phantom's DMG (Magical)",
+  "ou": "unit Phantom",
+  "partie": 3
+ },
+ {
+  "id": "k1087",
+  "en": "- 10% Chance to apply 5% Exposed for 5s",
+  "ou": "unit Phantom",
+  "partie": 3
+ },
+ {
+  "id": "k1088",
+  "en": "Dream Needle:",
+  "ou": "unit Phantom",
+  "partie": 3
+ },
+ {
+  "id": "k1089",
+  "en": "- 50% of Phantom's DMG (Physical)",
+  "ou": "unit Phantom",
+  "partie": 3
+ },
+ {
+  "id": "k1090",
+  "en": "- 10% Chance to apply 5% Broken for 5s",
+  "ou": "unit Phantom",
+  "partie": 3
+ },
+ {
+  "id": "k1091",
+  "en": "Sukunda:",
+  "ou": "unit Phantom",
+  "partie": 3
+ },
+ {
+  "id": "k1092",
+  "en": "- 85% Chance to Slow by 25% for 10s",
+  "ou": "unit Phantom",
+  "partie": 3
+ },
+ {
+  "id": "k1093",
+  "en": "- 15% Chance to Freeze for 2s",
+  "ou": "unit Phantom",
+  "partie": 3
+ },
+ {
+  "id": "k1094",
+  "en": "Every 30s, Phantom pulls one of 12 Arcana (never the same one twice in a row). Only the current Arcana is active.",
+  "ou": "unit Phantom",
+  "partie": 3
+ },
+ {
+  "id": "k1095",
+  "en": "0 - The Fool: basic attacks build 0.1% Hope. For each 1% Hope, gain +0.5% DMG permanently, up to 100% Hope (+50% DMG). Hope persists across servers.",
+  "ou": "unit Phantom",
+  "partie": 3
+ },
+ {
+  "id": "k1096",
+  "en": "I - The Magician: basic attacks have a 20% Chance to trigger a Follow-Up basic attack for 25% DMG.",
+  "ou": "unit Phantom",
+  "partie": 3
+ },
+ {
+  "id": "k1097",
+  "en": "II - The Priestess: basic attacks leave enemies 12% Vulnerable for 15s.",
+  "ou": "unit Phantom",
+  "partie": 3
+ },
+ {
+  "id": "k1098",
+  "en": "III - The Empress: basic attacks have a 12% Chance to trigger a Small AOE of 100% DMG.",
+  "ou": "unit Phantom",
+  "partie": 3
+ },
+ {
+  "id": "k1099",
+  "en": "IV - The Emperor: +15% DMG.",
+  "ou": "unit Phantom",
+  "partie": 3
+ },
+ {
+  "id": "k1100",
+  "en": "VI - The Lovers: two random Normal-class enemies are Soul-Linked (damage and effects are mirrored between them).",
+  "ou": "unit Phantom",
+  "partie": 3
+ },
+ {
+  "id": "k1101",
+  "en": "VII - The Chariot: basic attacks pierce through one enemy (20% reduced DMG on the pierce).",
+  "ou": "unit Phantom",
+  "partie": 3
+ },
+ {
+  "id": "k1102",
+  "en": "VIII - Strength: every third basic attack deals 200% DMG and Stuns for 2s.",
+  "ou": "unit Phantom",
+  "partie": 3
+ },
+ {
+  "id": "k1103",
+  "en": "IX - The Hermit: every second basic attack Slows by 25% for 15s.",
+  "ou": "unit Phantom",
+  "partie": 3
+ },
+ {
+  "id": "k1104",
+  "en": "XI - Justice: +25% DMG against enemies above 50% HP. Against enemies below 50% HP, +50% Crit DMG instead.",
+  "ou": "unit Phantom",
+  "partie": 3
+ },
+ {
+  "id": "k1105",
+  "en": "XX - Judgement: basic attacks apply Burning (3 ticks x 10% DMG) and Bleeding (3 ticks x 10% DMG).",
+  "ou": "unit Phantom",
+  "partie": 3
+ },
+ {
+  "id": "k1106",
+  "en": "XXI - The World: +50% DMG, +25% ATK Speed, +25% Crit Chance, +25% Crit DMG. Stops Time for 3s once when pulled. Basic attacks Slow by 10% for 15s, Burn (2 ticks x 15% DMG) and Bleed (2 ticks x 15% DMG).",
+  "ou": "unit Phantom",
+  "partie": 3
+ },
+ {
+  "id": "k1107",
+  "en": "Synergy | With The Stars And Us (Requires 3 Crossover units placed)",
+  "ou": "unit Phantom",
+  "partie": 3
+ },
+ {
+  "id": "k1108",
+  "en": "The two allies adjacent to Phantom gain +5% ATK Speed and +5% Crit Chance.",
+  "ou": "unit Phantom",
+  "partie": 3
+ },
+ {
+  "id": "k1109",
+  "en": "Uhato commands a Blazing Spirit to attack.",
+  "ou": "unit Uhato",
+  "partie": 3
+ },
+ {
+  "id": "k1110",
+  "en": "Blazing Spirit:",
+  "ou": "unit Uhato",
+  "partie": 3
+ },
+ {
+  "id": "k1111",
+  "en": "- 125% DMG",
+  "ou": "unit Uhato",
+  "partie": 3
+ },
+ {
+  "id": "k1112",
+  "en": "- Applies 1 Pyro Stack",
+  "ou": "unit Uhato",
+  "partie": 3
+ },
+ {
+  "id": "k1113",
+  "en": "Pyro: each stack increases Uhato's Burn DMG on that enemy by 1%. At max stacks (5), on the next attack that applies Burn, all Pyro stacks explode and grant Uhato +50% Burn DMG for 10s.",
+  "ou": "unit Uhato",
+  "partie": 3
+ },
+ {
+  "id": "k1114",
+  "en": "When an enemy is within 50% distance from the base, Uhato activates Paramita Papilio.",
+  "ou": "unit Uhato",
+  "partie": 3
+ },
+ {
+  "id": "k1115",
+  "en": "Paramita Papilio:",
+  "ou": "unit Uhato",
+  "partie": 3
+ },
+ {
+  "id": "k1116",
+  "en": "- Uhato's basic attacks apply 5 ticks of Burn, each dealing 10% DMG",
+  "ou": "unit Uhato",
+  "partie": 3
+ },
+ {
+  "id": "k1117",
+  "en": "- Uhato's basic attacks apply 1 Pyro Stack (cap 5)",
+  "ou": "unit Uhato",
+  "partie": 3
+ },
+ {
+  "id": "k1118",
+  "en": "Pyro:",
+  "ou": "unit Uhato",
+  "partie": 3
+ },
+ {
+  "id": "k1119",
+  "en": "- Each stack increases Uhato's Burn DMG by 1%",
+  "ou": "unit Uhato",
+  "partie": 3
+ },
+ {
+  "id": "k1120",
+  "en": "- At max stacks (5), on the next attack that applies Burn, all Pyro stacks explode and grant Uhato +50% Burn DMG for 10s",
+  "ou": "unit Uhato",
+  "partie": 3
+ },
+ {
+  "id": "k1121",
+  "en": "Whenever Guide to Afterlife isn't active, gain +10% Crit Chance and +15% Crit DMG.",
+  "ou": "unit Uhato",
+  "partie": 3
+ },
+ {
+  "id": "k1122",
+  "en": "Synergy | Funeral Parlor (Requires 3 Crossover units placed)",
+  "ou": "unit Uhato",
+  "partie": 3
+ },
+ {
+  "id": "k1123",
+  "en": "If Uhato confirms a takedown on an enemy with any Pyro stacks, transfer those stacks to the nearest enemy with no Pyro stacks.",
+  "ou": "unit Uhato",
+  "partie": 3
+ },
+ {
+  "id": "k1124",
+  "en": "Vincent's basic attacks have a 50% Chance to trigger a Follow-Up with Judgement Cut. Each Judgement Cut can trigger an additional Judgement Cut, with the additional Follow-Up chance decreasing by 1% for each successive trigger.",
+  "ou": "unit Vincent",
+  "partie": 3
+ },
+ {
+  "id": "k1125",
+  "en": "Judgement Cut:",
+  "ou": "unit Vincent",
+  "partie": 3
+ },
+ {
+  "id": "k1126",
+  "en": "- Can Re-Trigger",
+  "ou": "unit Vincent",
+  "partie": 3
+ },
+ {
+  "id": "k1127",
+  "en": "For each Judgement Cut that triggers past the initial Follow-Up, gain 1 Concentration. At 5 Concentration, Vincent's next additional Judgement Cut consumes all stacks and procs Judgement Cut End instead.",
+  "ou": "unit Vincent",
+  "partie": 3
+ },
+ {
+  "id": "k1128",
+  "en": "Judgement Cut End:",
+  "ou": "unit Vincent",
+  "partie": 3
+ },
+ {
+  "id": "k1129",
+  "en": "- Freezes all enemies for 3s (bypasses CC lockout)",
+  "ou": "unit Vincent",
+  "partie": 3
+ },
+ {
+  "id": "k1130",
+  "en": "- Hits all enemies for 350% DMG",
+  "ou": "unit Vincent",
+  "partie": 3
+ },
+ {
+  "id": "k1131",
+  "en": "- Damage applies to all enemies at the end of the freeze",
+  "ou": "unit Vincent",
+  "partie": 3
+ },
+ {
+  "id": "k1132",
+  "en": "Synergy | Bury The Light (Requires 3 Crossover units placed)",
+  "ou": "unit Vincent",
+  "partie": 3
+ },
+ {
+  "id": "k1133",
+  "en": "Whenever Vincent triggers Judgement Cut, Freeze the enemy for 2s. Any additional Judgement Cut triggers refreshes this Freeze duration.",
+  "ou": "unit Vincent",
+  "partie": 3
+ },
+ {
+  "id": "k1134",
+  "en": "Gate key - use it to open a portal to an A-Rank Crimson Gate (lasts 5 minutes).",
+  "ou": "item Crimson Key (A-Rank)",
+  "partie": 3
+ },
+ {
+  "id": "k1135",
+  "en": "Gate key - use it to open a portal to a B-Rank Crimson Gate (lasts 5 minutes).",
+  "ou": "item Crimson Key (B-Rank)",
+  "partie": 3
+ },
+ {
+  "id": "k1136",
+  "en": "Gate key - use it to open a portal to a C-Rank Crimson Gate (lasts 5 minutes).",
+  "ou": "item Crimson Key (C-Rank)",
+  "partie": 3
+ },
+ {
+  "id": "k1137",
+  "en": "Gate key - use it to open a portal to an S-Rank Crimson Gate (lasts 5 minutes).",
+  "ou": "item Crimson Key (S-Rank)",
+  "partie": 3
+ },
+ {
+  "id": "k1138",
+  "en": "From the Crossover Express. Use to open. Odds per capsule: 82% x5 Trait Shard, 15% x1 Star Shard, 2.5% x3 Limited Essence, 0.5% a random event unit. Untradeable.",
+  "ou": "item Crossover Capsule",
+  "partie": 3
+ },
+ {
+  "id": "k1139",
+  "en": "Use to unlock the Premium track of the current Express Pass. Tradeable - give it to a friend!",
+  "ou": "item Express Pass Premium",
+  "partie": 3
+ },
+ {
+  "id": "k1140",
+  "en": "Earned from Infinite Tower season rewards (your final bracket rank). Spend them in the Trophy Shop at the Infinite Tower.",
+  "ou": "item Trophy",
+  "partie": 3
+ }
+]

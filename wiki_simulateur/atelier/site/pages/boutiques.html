@@ -1,0 +1,112 @@
+<section id="vue-boutiques">
+  <div class="vue-tete">
+    <h2>Boutiques et passes</h2>
+    <p>Ce que vend chaque boutique du jeu et à quel prix, ce que donnent l'Atomizer et le Blacksmith, les game passes et les passes de saison.</p>
+    <nav class="sommaire" aria-label="Sur cette page">
+      <a href="#marchand">Marchand</a><a href="#guilde">Guilde</a><a href="#trophees">Trophées</a><a href="#evenement">Événement</a><a href="#atomizer">Atomizer</a><a href="#blacksmith">Blacksmith</a><a href="#game-passes">Game passes</a><a href="#passe-combat">Passe de combat</a><a href="#passe-express">Passe Express</a>
+    </nav>
+  </div>
+
+  <div class="section" id="marchand">
+    <h3>Marchand ambulant</h3>
+    <p>Il arrive toutes les 30 minutes et reste 5 minutes. À chaque passage, il vend une partie de ces objets, en petite quantité. Le prix d'un objet dépend de sa rareté et se paye en or.</p>
+    <div class="tableau"><table>
+      <thead><tr><th>Rareté</th><th>Prix d'un objet</th><th>Objets qu'il peut vendre</th></tr></thead>
+      <tbody id="b-marchand"></tbody>
+    </table></div>
+  </div>
+
+  <div class="section" id="guilde">
+    <h3>Guilde</h3>
+    <ul class="etapes" id="b-guilde-regles"></ul>
+    <h4>Raid de guilde : Guild Coins de chaque passage</h4>
+    <p>Tu joues seul, pendant 3 minutes, contre un boss. Plus tu fais de dégâts, plus tu gagnes de Guild Coins. Le mode « Practice » ne compte pas dans tes essais du jour.</p>
+    <div class="tableau"><table>
+      <thead><tr><th>Dégâts du passage</th><th>Guild Coins</th></tr></thead>
+      <tbody id="b-guilde-raid"></tbody>
+    </table></div>
+    <h4>Classement des guildes, chaque semaine</h4>
+    <p>Les dégâts de tous les membres s'additionnent. Selon la place de ta guilde dans le classement mondial, chaque membre gagne :</p>
+    <div class="tableau"><table>
+      <thead><tr><th>Place de ta guilde</th><th>Guild Coins</th></tr></thead>
+      <tbody id="b-guilde-classement"></tbody>
+    </table></div>
+    <h4>Boutique de guilde</h4>
+    <div class="tableau"><table>
+      <thead><tr><th>Objet</th><th>Prix</th><th>Limite</th></tr></thead>
+      <tbody id="b-guilde-boutique"></tbody>
+    </table></div>
+    <h4>Rangs de guilde</h4>
+    <p>Chaque membre gagne 1 point de guilde par minute de jeu, au plus 100 par jour. Les points de la guilde font monter son rang.</p>
+    <div class="tableau"><table>
+      <thead><tr><th>Rang</th><th>Points</th></tr></thead>
+      <tbody id="b-guilde-rangs"></tbody>
+    </table></div>
+  </div>
+
+  <div class="section" id="trophees">
+    <h3>Boutique des trophées</h3>
+    <p>Les trophées se gagnent avec ton classement dans la Tour infinie, à la fin de chaque saison. La boutique change toutes les 2 semaines.</p>
+    <div class="tableau"><table>
+      <thead><tr><th>Objet</th><th>Prix (trophées)</th><th>Stock</th></tr></thead>
+      <tbody id="b-trophees"></tbody>
+    </table></div>
+    <div id="b-trophees-persos"></div>
+  </div>
+
+  <div class="section" id="evenement">
+    <h3>Boutique de l'événement</h3>
+    <div id="b-evenement-intro"></div>
+    <div class="tableau"><table>
+      <thead><tr><th>Article</th><th>Prix</th></tr></thead>
+      <tbody id="b-evenement"></tbody>
+    </table></div>
+  </div>
+
+  <div class="section" id="atomizer">
+    <h3>Atomizer</h3>
+    <p>Tu donnes un perso à l'Atomizer : il disparaît, et après un temps d'attente tu reçois des essences de sa rareté. À partir de Mythic, tu reçois aussi des Star Shards.</p>
+    <div class="tableau"><table>
+      <thead><tr><th>Rareté du perso</th><th>Tu reçois</th><th>Star Shards</th><th>Temps</th></tr></thead>
+      <tbody id="b-atomizer"></tbody>
+    </table></div>
+  </div>
+
+  <div class="section" id="blacksmith">
+    <h3>Blacksmith</h3>
+    <p>Le Blacksmith vend les épées de ton avatar. Leurs prix sont dans la page Objets.</p>
+    <p><a href="gear.html#epees">Voir les épées et leurs prix</a></p>
+    <h4>Convertir des essences</h4>
+    <p>Chez lui, tu peux aussi changer 10 essences d'une rareté en 1 essence de la rareté au-dessus :</p>
+    <div class="chips" id="b-forge"></div>
+  </div>
+
+  <div class="section" id="game-passes">
+    <h3>Game passes</h3>
+    <p>Achetés une fois avec des Robux, ils durent pour toujours. Tu peux aussi les offrir à un ami. Prix relevés le 2 décembre 2026.</p>
+    <div class="tableau"><table>
+      <thead><tr><th>Game pass</th><th>Ce qu'il fait</th><th>Prix</th></tr></thead>
+      <tbody id="b-passes"></tbody>
+    </table></div>
+  </div>
+
+  <div class="section" id="passe-combat">
+    <h3>Passe de combat</h3>
+    <ul class="etapes" id="b-combat-regles"></ul>
+    <div class="tableau"><table>
+      <thead><tr><th>Palier</th><th>Gratuit</th><th>Premium</th></tr></thead>
+      <tbody id="b-combat"></tbody>
+    </table></div>
+  </div>
+
+  <div class="section" id="passe-express">
+    <h3>Passe Express de l'événement Crossover</h3>
+    <ul class="etapes" id="b-express-regles"></ul>
+    <h4>Ce qu'il y a dans une Crossover Capsule</h4>
+    <ul class="etapes" id="b-capsule"></ul>
+    <div class="tableau"><table>
+      <thead><tr><th>Palier</th><th>Gratuit</th><th>Premium</th></tr></thead>
+      <tbody id="b-express"></tbody>
+    </table></div>
+  </div>
+</section>

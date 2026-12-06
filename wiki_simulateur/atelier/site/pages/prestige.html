@@ -1,0 +1,22 @@
+<section id="vue-prestiges" data-vue-page="prestiges">
+  <div class="vue-tete">
+    <h2>Tous les prestiges</h2>
+    <p>Chaque prestige remet ton or à 0 et te renvoie à la zone 1, mais te donne plus d'or, plus de chance et des points de prestige pour l'arbre de prestige.</p>
+  </div>
+  <div class="section">
+    <h3>Comment ça marche</h3>
+    <ul class="etapes">
+      <li>Chaque prestige donne +10 % d'or et +10 % de chance, pour toujours (ils s'additionnent).</li>
+      <li>Niveau demandé : 10 pour le 1er prestige, puis +5 niveaux par prestige jusqu'au 6e (niveau 35), puis +3 niveaux par prestige.</li>
+      <li>Points de prestige : 1 par prestige pour les prestiges 1 à 4, 2 pour les prestiges 5 à 8, et ainsi de suite, jusqu'à 8 points par prestige au maximum.</li>
+      <li>Rangs : 7 rangs (Bronze, Silver, Gold, Platinum, Diamond, Master, Grandmaster) de 4 niveaux chacun. Après Grandmaster 4 (prestige 28), tu es Challenger.</li>
+    </ul>
+  </div>
+  <div class="section">
+    <div class="tableau"><table>
+      <thead><tr><th>Prestige</th><th>Rang</th><th>Niveau demandé</th><th>Or en plus</th><th>Chance en plus</th><th>Points gagnés</th><th>Points au total</th></tr></thead>
+      <tbody id="table-prestiges"></tbody>
+    </table></div>
+    <p class="aide">« Niveau demandé » : le niveau qu'il faut avoir pour faire ce prestige. Après le prestige 32, ça continue de la même façon (Challenger, +3 niveaux et 8 points à chaque fois).</p>
+  </div>
+</section>

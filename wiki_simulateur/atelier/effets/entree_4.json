@@ -1,0 +1,480 @@
+[
+ {
+  "n": "Kazuma",
+  "vrai": "Kazuma",
+  "rarete": "Secret",
+  "type": "Physique",
+  "element": "Light",
+  "tags": [
+   "Adventurer's Party (3 persos dans la famille)"
+  ],
+  "degats": 120960,
+  "spa": 4,
+  "crit": 10,
+  "critDmg": 25,
+  "texte_du_jeu": "[CAPACITÉ] Steal (recharge 300 s)\n50% chance to steal a Trait Shard from an enemy.\n\n[PASSIF] Lucky Boost\nYour team gains 5% critical strike chance.\n\nSynergy | Adventurer's Party (Requires 3 Adventurer's Party members placed)\nBoost Lucky Boost to 10%.",
+  "conseil_site": "Unité de farm : sa capacité a 50 % de chance de voler un Trait Shard. Plus de capacités = plus de Trait Shards. Il donne aussi +5 % de crit à l'équipe.",
+  "note_site": ""
+ },
+ {
+  "n": "Ken",
+  "vrai": "Kaneki",
+  "rarete": "Secret",
+  "type": "Physique",
+  "element": "Earth",
+  "tags": [
+   "Ghoul (4 persos dans la famille)"
+  ],
+  "degats": 315000,
+  "spa": 4.5,
+  "crit": 10,
+  "critDmg": 25,
+  "texte_du_jeu": "[PASSIF] Adaptive Ghoul\nKen's Kagune has a 50% chance on impact to ricochet to the closest enemy, dealing 50% less damage.\n\nSynergy | Tokyo's Hunger (Requires 3 Ghoul units placed)\nRedirected attacks apply Bleed for 3 ticks for 15% Damage each.",
+  "conseil_site": "Ses coups de kagune ricochent sur un 2e ennemi une fois sur deux. Avec 3 Ghouls, les ricochets font saigner.",
+  "note_site": "Tombe dans le raid Tree Hideout. Évolue en Ken (Centipede) ou Ken (Investigator)."
+ },
+ {
+  "n": "Ken (Centipede)",
+  "vrai": "Kaneki (Kakuja)",
+  "rarete": "Cosmic",
+  "type": "Physique",
+  "element": "Dark",
+  "tags": [
+   "Ghoul (4 persos dans la famille)"
+  ],
+  "degats": 2000000,
+  "spa": 8,
+  "crit": 10,
+  "critDmg": 25,
+  "texte_du_jeu": "[CAPACITÉ] Bloodlusted Frenzy (recharge 175 s)\nInstantly gains 30 Hunger. Deals no damage.\n\n[PASSIF] Kagune Slam\nHis attacks slam the ground: enemies within 10 studs of the target take 40% of the hit's damage.\n\n[PASSIF] SS Rated Ghoul\nEvery 1s that passes builds 1 Hunger (max 120); each enemy he damaged that dies removes 10 Hunger.\n\n30+ Hunger: +15% Damage, +10% Crit Chance.\n\n60+ Hunger: +50% Damage, +25% Crit Chance, +25% Crit Damage.\n\n100+ Hunger: +100% Damage, +100% Crit Chance, +50% Crit Damage.\n\nTiers do not stack.\n\n[PASSIF 3★] One-Eyed King\nWhen Hunger is 10 or above, his attacks apply Bleed for 2 ticks. Each tick deals Hunger% of the hit's damage (20 Hunger = 20%).\n\nSynergy | Tokyo's Hunger (Requires 3 Ghoul units placed)\nBloodlusted Frenzy instantly gains 50 Hunger instead of 30, plus +10% Damage for 10s.",
+  "conseil_site": "À 3★ chaque attaque saigne : le set Ken est toujours actif. À 100+ de Faim il crit toujours, donc Crit Chance ne sert à rien.",
+  "note_site": "En farm de vagues, 2e sub en Ability CD : sa capacité redonne +30 de Faim."
+ },
+ {
+  "n": "Ken (Investigator)",
+  "vrai": "Kaneki (CCG)",
+  "rarete": "Cosmic",
+  "type": "Physique",
+  "element": "Ice",
+  "tags": [
+   "Ghoul Investigator (3 persos dans la famille)",
+   "Ghoul (4 persos dans la famille)"
+  ],
+  "degats": 630000,
+  "spa": 3,
+  "crit": 10,
+  "critDmg": 25,
+  "texte_du_jeu": "[PASSIF] One-Eyed Investigator\nWhenever attacking an enemy who is Slowed, Stunned or Walking Backwards, follows up with his Kagune: hits 2 times on the targeted enemy for 100% Damage (total).\n\n[PASSIF 3★] Ruthless Ghoul Investigator\nIf One-Eyed Investigator confirms a takedown, follows up with a basic attack on the closest enemy. One-Eyed Investigator can proc on this follow-up attack if its conditions are met (chains up to 3 follow-up attacks, so One-Eyed Investigator can proc up to 4 times from a single attack).\n\nSynergy | The Doves (Requires 3 Ghoul Investigator units placed)\nOne-Eyed Investigator is empowered: the Kagune hits 3 times for 125% Damage (total), and all of his hits execute enemies that are Hemorrhaged or Bleeding and under 5% HP (bosses included).",
+  "conseil_site": "Pas de capacité active, pas de saignement à lui. Très rapide (3 s), avec des coups bonus sur les ennemis contrôlés.",
+  "note_site": "2e main possible : Damage Buff."
+ },
+ {
+  "n": "Kyran",
+  "vrai": "Jiren",
+  "rarete": "Legendary",
+  "type": "Magique",
+  "element": "Earth",
+  "tags": [
+   "Super Warrior (6 persos dans la famille)"
+  ],
+  "degats": 7728,
+  "spa": 3.2,
+  "crit": 10,
+  "critDmg": 25,
+  "texte_du_jeu": "Synergy | Limit Break (Requires 3 Super Warriors placed)\nIf at least 3 Super Warriors are active, every 25 seconds a random Super Warrior enters Limit Break for 10 seconds, gaining 50% DMG and 15% Attack Speed.",
+  "conseil_site": "Pas de capacité active ni de passif spécial sur le Trello : tout passe par ses attaques de base.",
+  "note_site": ""
+ },
+ {
+  "n": "Levitate",
+  "vrai": "Tatsumaki",
+  "rarete": "Divine",
+  "type": "Magique",
+  "element": "Wind",
+  "tags": [
+   "Hero Association (5 persos dans la famille)"
+  ],
+  "degats": 630000,
+  "spa": 6,
+  "crit": 10,
+  "critDmg": 25,
+  "texte_du_jeu": "[CAPACITÉ] Psychic Suspension (recharge 75 s)\nLevitate lifts all enemies into the air with her psychic powers and leaves them Suspended for 2s. Once finished, Levitate slams them into the ground for 125% DMG.\n\nSuspended:\n- Enemies are lifted into the air (Stunned)\n- When dropped they are Silenced for as long as they were Suspended\n\n[PASSIF] Psychic Binding\nEvery enemy Suspended via Psychic Suspension takes +5% DMG per enemy affected by Psychic Suspension (cap 50% DMG). This effect fades when enemies are dropped from Suspension.\n\n[PASSIF 3★] Psychic Barrier\nWhile Psychic Suspension is active, Levitate creates a Psychic Barrier around herself. If she is attacked while this barrier is up, the attack gets deflected to an enemy in the form of a 2s Stun.\n\nSynergy | S-Class Hero (Requires 3 Hero Association units placed)\nPsychic Suspension's Slam now does 150% DMG.",
+  "conseil_site": "Sa capacité soulève tous les ennemis : jusqu'à +50 % de dégâts sur eux.",
+  "note_site": ""
+ },
+ {
+  "n": "Light",
+  "vrai": "Cha Hae-In",
+  "rarete": "Champion",
+  "type": "Magique",
+  "element": "Light",
+  "tags": [
+   "Leveling (8 persos dans la famille)"
+  ],
+  "degats": 1800750,
+  "spa": 7,
+  "crit": 10,
+  "critDmg": 25,
+  "texte_du_jeu": "[CAPACITÉ] Sword of Light (recharge 170 s)\nLight transforms her blade into a Sword of Light for 15s.\n\nSword of Light:\n- +50% Crit DMG against Boss-Class enemies\n- +30% ATK Speed\n\n[PASSIF] S-Rank Hunter\nEach takedown Light confirms while Sword of Light is active increases its duration by 3s (cap 30s at once).\n\n[PASSIF 3★] Dancing Blade\nIf Light confirms a takedown while Sword of Light is active, she instantly follows up on the nearest Boss-Class enemy with a basic attack.\n\nSynergy | Dungeon Experts (Requires 3 Leveling units placed)\nWhen using Sword of Light:\n- +15% DMG\n- Basic attack multi-hits increase from 8 -> 15",
+  "conseil_site": "Son épée de lumière dure plus longtemps à chaque kill.",
+  "note_site": ""
+ },
+ {
+  "n": "Lord",
+  "vrai": "Ainz",
+  "rarete": "Exclusive",
+  "type": "Magique",
+  "element": "Dark",
+  "tags": [],
+  "degats": 825000,
+  "spa": 5.5,
+  "crit": 10,
+  "critDmg": 25,
+  "texte_du_jeu": "[CAPACITÉ] Undead Army (recharge 90 s)\n(Level 5) Lord raises Undead summons from the ground, their stats and numbers depending on his level.\n\nLevel 5-40: 1 Death Knight - small AOE, attacks the closest enemy, HP = 50% of Lord's Damage\n\nLevel 41-90: 5 Death Knights - small AOE, attack the closest enemy, HP = 50% of Lord's Damage each\n\nLevel 91-100: 1 Doom Lord - single target, attacks the last enemy Lord attacked (and follows his new target), afflicts attacked enemies with Fear. Stays for 45s and attacks every 5s for 500% of Lord's DMG\n\n[PASSIF] Player EXP\nEach Lord has his own permanent EXP bar and gains 1 EXP per takedown he gets. The first level up takes 10 EXP, then each level needs 3.5% more. The bar saves across gamemodes and rejoins. At certain levels Lord unlocks new spells or upgrades them.\n\n[PASSIF] EXP Deterioration\nEach time you lose a Raid with Lord in the party, Lord loses 5 levels.\n\n[PASSIF] EXP Stat Boost\nLord gains +1% DMG per level (cap +100% DMG).\n\n[PASSIF] (Level 10) Despair Aura\nActivating this spell rolls one effect (120s cooldown). A rolled tier Lord hasn't unlocked yet fails and nothing happens.\n\nDespair Aura I (55%): Fear on a random enemy\n\nDespair Aura II (25%, Lv40): Fear on every Normal enemy\n\nDespair Aura III (15%, Lv60): Fear on every Normal and Elite enemy\n\nDespair Aura IV (4%, Lv80): Fear on every enemy, Bosses included\n\nDespair Aura V (1%, Lv100): Despair on every enemy\n\nFear: permanent 5% Slow, and the enemy takes 15% more damage from all sources while within 50 studs of the base (does not stack)\n\nDespair: Fear that works at any range\n\nFear and Despair are Unique Amplifiers - an enemy can only have one unique amplifier at a time\n\n[PASSIF] (Level 50) The Overlord's Versatility\nLord switches his typing to the other one (Magical / Physical). Typing-specific buffs he had stop applying when he switches (50s cooldown).\n\n[PASSIF] (Level 100) The Goal of All Life is Death\nLord channels for 10s, then deals 300% DMG to every enemy and executes every Normal and Elite enemy left under 20% HP and every Boss enemy under 3% HP (1 hour cooldown, kept across servers and gamemodes).",
+  "conseil_site": "Il monte en niveau avec les kills (+1 % de dégâts par niveau). Sa capacité invoque des morts-vivants.",
+  "note_site": "Il perd 5 niveaux à chaque raid perdu."
+ },
+ {
+  "n": "Love",
+  "vrai": "Mina",
+  "rarete": "Cosmic",
+  "type": "Magique",
+  "element": "Wind",
+  "tags": [
+   "Crossover (6 persos dans la famille)"
+  ],
+  "degats": 1000000,
+  "spa": 5,
+  "crit": 10,
+  "critDmg": 25,
+  "texte_du_jeu": "[CAPACITÉ] Nox Nostra (recharge 170 s)\nLove rises into the air and rains down a cloud of Bats from her umbrella on the battlefield.\n\nWhenever Love Bites procs, permanently add +2 Bats to Nox Nostra.\n\nNox Nostra:\n- Starts with 70 Bats\n- Medium AOE (if multiple enemies are in the AOE, divides the Bat spread)\n- Each Bat that hits an enemy does 25% of Love's Damage\n- Each Bat builds 4% of Love Bites\n\n[PASSIF] Love Bites\nAny damage Love does to an enemy builds up Love Bites on them. Once Love Bites is fully built up to 100%, it bursts for +2500% DMG.\n\nLove Bites:\n- Basic Attacks build 18.4% per shot\n- Critical Hits build 27.6% per shot (not additional on top of the basic attack)\n- Nox Nostra builds 4% per Bat regardless of distance\n- Rake builds 30% per use regardless of distance\n\n6s CD to have Love Bites start building again after being bursted.\n\n[PASSIF] Sanguine Retreat\nLove will temporarily enter an Invulnerable state for 0.8s. If an attack is to hit her during this timeframe, dodge it, halve the cooldown of the ability, and gain +25% ATK Speed for 8s.\n\n55s CD. Second ability - its own button under her card.\n\nSynergy | Viscount of New York (Requires 3 Crossover units placed)\nWhen enemies are within 50 Studs of the base, every 10s Love will use Rake, slashing forward with her umbrella in a large cone AOE, dealing 500% DMG and building 30% Love Bites.",
+  "conseil_site": "Chaque coup remplit Love Bites sur l'ennemi (18,4 % par attaque, 27,6 % sur un crit) : à 100 %, il explose pour +2500 % de dégâts. Sa capacité fait pleuvoir 70 chauves-souris (25 % chacune, +2 à chaque explosion) qui remplissent aussi Love Bites. Son 2e bouton, Sanguine Retreat, esquive une attaque, divise la recharge de sa capacité par 2 et donne +25 % de vitesse d'attaque pendant 8 s.",
+  "note_site": "Événement Crossover Express (jusqu'au 20 décembre 2026) : palier 14 du passe Express premium (avec Seraph, Honored ou Genius), ou 0,5 % de chance dans une Crossover Capsule. Love Bites n'est pas compté dans le DPS du site : chaque explosion vaut 25 attaques. Avec 3 persos Crossover, elle fait Rake toutes les 10 s quand des ennemis sont près de la base (500 % en cône, +30 % de Love Bites)."
+ },
+ {
+  "n": "Mab",
+  "vrai": "Mob",
+  "rarete": "Uncommon",
+  "type": "Physique",
+  "element": "Dark",
+  "tags": [],
+  "degats": 1365,
+  "spa": 5,
+  "crit": 10,
+  "critDmg": 25,
+  "texte_du_jeu": "[PASSIF] Anger\n\"Rage builds with each blow.\"\n\n[PASSIF] Rejection\n\"Not every fight needs to be won.\"\n\n[PASSIF] Animosity\n\"Some grudges don't go away easily.\"\n\n[PASSIF] Ecstasy\n\"Freedom is felt with each ending.\"\n\n[PASSIF] Courage\n\"The city holds only the most threatening foes.\"\n\n[PASSIF] ???%\nMab must be in tune with his esper powers to reach 100%.",
+  "conseil_site": "Il sert surtout à évoluer en Mab (100%).",
+  "note_site": "Pour évoluer : 100M de dégâts, 100 ennemis qui touchent la base, 10 raids gagnés, 100 kills, 10 boss à Seasoning City, et le trait Psychic."
+ },
+ {
+  "n": "Mab (100%)",
+  "vrai": "Mob (100%)",
+  "rarete": "Cosmic",
+  "type": "Magique",
+  "element": "Wind",
+  "tags": [],
+  "degats": 1400000,
+  "spa": 5,
+  "crit": 10,
+  "critDmg": 25,
+  "texte_du_jeu": "[PASSIF] ???\nWhen Mab fills up all 5 of his Emotion Bars to 100%, Mab (100%)'s Emotion Bars drain to 0% and he automatically transforms into Mab (???%) for a limited amount of time.\n\n[PASSIF] Mab's Anger\nEach Basic Attack Mab (100%) performs grants him 2% Anger (cap 100%).\n\n[PASSIF] Mab's Rejection\nEach Assist Mab (100%) performs grants him 5% Rejection (cap 100%).\n\n[PASSIF] Mab's Animosity\nEach Basic Attack Mab (100%) performs on the same enemy grants him 10% Animosity (cap 100%).\n\n[PASSIF] Mab's Ecstasy\nEach Takedown Mab (100%) performs grants him 10% Ecstasy (cap 100%).\n\n[PASSIF] Mab's Courage\nEach Basic Attack Mab (100%) performs against a Boss class enemy grants him 10% Courage (cap 100%).\n\n[PASSIF 3★] 100% Emotions\nMab (100%) gains buffs when reaching 100% of an Emotion Bar.\n\nAt 100% Anger:\n- Each time he strikes an enemy, gain +1% DMG (cap 25%)\n\nAt 100% Rejection:\n- Each time he strikes an enemy, they become +1% Vulnerable (cap 25%)\n\nAt 100% Animosity:\n- Each time he strikes an enemy, gain +1% Crit DMG (cap 25%)\n\nAt 100% Ecstasy:\n- Each time he strikes an enemy, gain +1% ATK Speed (cap 25%)\n\nAt 100% Courage:\n- Each time he strikes an enemy, gain +1% Boss DMG (cap 25%)",
+  "conseil_site": "Ses barres d'émotion se remplissent en attaquant : plus de vitesse, transformation plus tôt. Pas de DOT, et sa transformation ne dépend pas d'un cooldown.",
+  "note_site": "2e main possible : Damage Buff."
+ },
+ {
+  "n": "Maturo",
+  "vrai": "Naruto",
+  "rarete": "Epic",
+  "type": "Physique",
+  "element": "Wind",
+  "tags": [
+   "Team 7 (7 persos dans la famille)"
+  ],
+  "degats": 8400,
+  "spa": 6,
+  "crit": 10,
+  "critDmg": 25,
+  "texte_du_jeu": "Synergy | Destined Team (Requires 3 Team 7 units placed)\n+5% Attack Speed. Summons 2 shadow clones instead of 1.",
+  "conseil_site": "Pas de capacité active ni de passif spécial sur le Trello : tout passe par ses attaques de base.",
+  "note_site": ""
+ },
+ {
+  "n": "Maturo (Fox)",
+  "vrai": "Naruto (Six Path)",
+  "rarete": "Cosmic",
+  "type": "Physique",
+  "element": "Wind",
+  "tags": [
+   "Team 7 (7 persos dans la famille)"
+  ],
+  "degats": 1500000,
+  "spa": 6,
+  "crit": 10,
+  "critDmg": 25,
+  "texte_du_jeu": "[CAPACITÉ] Fox Shuriken (recharge 120 s)\nMassive AOE - deals 150% of his Damage stat to the target and 100% to everyone within 40 studs of it, stunning all of them for 2 seconds.\n\n[PASSIF] Truth Breaker\nEnemies hit by his truthseeker orbs are Exposed. Exposed enemies take 10% more magic damage.\n\n[PASSIF 3★] Six Path\nFox Shuriken transforms into Destructive Shuriken, dealing 25% more damage and stunning enemies for 3 seconds instead of 2.\n\nSynergy | Team 7 (Requires 3 Team 7 units placed)\nTruthseeker orbs also apply Slow for 2 seconds.\n\nBond | Indra & Asura (Requires Tasuke (Susan) placed)\nIf Tasuke (Susan) is also placed, gain 10% Damage.",
+  "conseil_site": "Sa capacité de zone étourdit 2 s (3 s à 3★).",
+  "note_site": ""
+ },
+ {
+  "n": "Maturo (Sage)",
+  "vrai": "Naruto (Sage)",
+  "rarete": "Secret",
+  "type": "Physique",
+  "element": "Wind",
+  "tags": [
+   "Team 7 (7 persos dans la famille)"
+  ],
+  "degats": 330000,
+  "spa": 6,
+  "crit": 10,
+  "critDmg": 25,
+  "texte_du_jeu": "[CAPACITÉ] Clone Jutsu (recharge 75 s)\nSummons 5 clones, each converting 50% of his damage into HP against enemies.\n\nSynergy | Team 7 (Requires 3 Team 7 units placed)\nMaturo (Sage) starts building up Chakra after deployment. After 500 seconds have passed, enters Sage Mode for 120 seconds (-10% Attack Speed, +10% Crit Chance), then Chakra drops back to 0.",
+  "conseil_site": "Sa capacité invoque 5 clones qui transforment leurs PV en dégâts.",
+  "note_site": ""
+ },
+ {
+  "n": "Medallion",
+  "vrai": "Meliodas",
+  "rarete": "Divine",
+  "type": "Magique",
+  "element": "Dark",
+  "tags": [],
+  "degats": 511000,
+  "spa": 7,
+  "crit": 10,
+  "critDmg": 25,
+  "texte_du_jeu": "[CAPACITÉ] Shadow Requiem (recharge 180 s)\nSummons a wave of shadow, dealing 100% of his Damage stat to every enemy on the map.",
+  "conseil_site": "Sa capacité frappe toute la map.",
+  "note_site": ""
+ },
+ {
+  "n": "Meeku",
+  "vrai": "Hatsune Miku",
+  "rarete": "Secret",
+  "type": "Magique",
+  "element": "Ice",
+  "tags": [
+   "Virtual Idol (2 persos dans la famille)"
+  ],
+  "degats": 14700,
+  "spa": 2,
+  "crit": 10,
+  "critDmg": 25,
+  "texte_du_jeu": "[PASSIF] Encore\nOnly 1 Placement. Increase the attack of allies by 10%. Extra stars increase the buff by 2%.",
+  "conseil_site": "Support : +10 % d'attaque à tous les alliés (+2 % par étoile). Un seul exemplaire posé.",
+  "note_site": "Ses propres dégâts sont faibles : son set compte peu."
+ },
+ {
+  "n": "Michael",
+  "vrai": "Mikey",
+  "rarete": "Rare",
+  "type": "Physique",
+  "element": "Wind",
+  "tags": [],
+  "degats": 4777.5,
+  "spa": 6.5,
+  "crit": 10,
+  "critDmg": 25,
+  "texte_du_jeu": "CATEGORY: PHYSICAL",
+  "conseil_site": "Pas de capacité active ni de passif spécial sur le Trello : tout passe par ses attaques de base.",
+  "note_site": ""
+ },
+ {
+  "n": "Mirumu",
+  "vrai": "Rimiru",
+  "rarete": "Cosmic",
+  "type": "Magique",
+  "element": "Ice",
+  "tags": [
+   "Slime Reincarnation (2 persos dans la famille)"
+  ],
+  "degats": 780000,
+  "spa": 6,
+  "crit": 10,
+  "critDmg": 25,
+  "texte_du_jeu": "[CAPACITÉ] Torrential Domination (recharge 120 s)\nSummon rain for 10 seconds, slowing enemies and leaving them vulnerable, taking 20% more damage.\n\nBond | Absolute Loyalty (Requires Demon placed)\nIf Mirumu uses Torrential Domination while Demon's Despair Time is active, Torrential Domination becomes empowered.\n\nEmpowered Torrential Domination:\n- Summon Rain for 20s\n- Leaves enemies Vulnerable, taking 35% more damage\n- Crit Chance is increased by 20% for Slime Reincarnation units while this ability is active",
+  "conseil_site": "Pluie de 10 s : elle ralentit les ennemis et leur fait prendre +20 % de dégâts.",
+  "note_site": ""
+ },
+ {
+  "n": "Misona",
+  "vrai": "Hisoka",
+  "rarete": "Rare",
+  "type": "Magique",
+  "element": "Wind",
+  "tags": [],
+  "degats": 2253.9,
+  "spa": 3.3,
+  "crit": 10,
+  "critDmg": 25,
+  "texte_du_jeu": "CATEGORY: MAGICAL",
+  "conseil_site": "Pas de capacité active ni de passif spécial sur le Trello : tout passe par ses attaques de base.",
+  "note_site": ""
+ },
+ {
+  "n": "Moon",
+  "vrai": "Lucy",
+  "rarete": "Divine",
+  "type": "Magique",
+  "element": "Ice",
+  "tags": [
+   "Choom (6 persos dans la famille)"
+  ],
+  "degats": 595000,
+  "spa": 7,
+  "crit": 10,
+  "critDmg": 25,
+  "texte_du_jeu": "[CAPACITÉ] Quickhack (recharge 95 s)\nMoon stops attacking and starts a Quickhack on all enemies she currently is tethered to. The Quickhack takes 1s per enemy tethered (cap 20s). Once it is finished, Moon applies her last stored status effect from Download onto all of them.\n\n[PASSIF] Download\nMoon Downloads the last status effect applied to an enemy and stores it in her database.\n\n[PASSIF] Monowire\nMoon's basic attack lashes her target with her Monowire, Tethering it. Tethers never fade on their own - they last until her Quickhack (or until the enemy dies).\n\nWhen target priority is set to First, Moon will always target untethered enemies.\n\nSynergy | Netrunner (Requires 3 Choom units placed)\nMoon now has a button to lock in the current status effect for Download.\n\nBond | The Moon (Requires Streetkid (Ts) placed)\nWhile Streetkid (Ts) is in Cyberpsycho, if he attacks an ally, Moon intervenes and brings him back to his senses.\n\nThe Moon\n- Removes Streetkid (Ts)'s Cyberpsycho\n- Restores his Cyberpsychosis timer to 5 Minutes\n- Can only be activated Once per match",
+  "conseil_site": "Débuffeuse : elle recopie les effets posés sur les ennemis et les applique à tous.",
+  "note_site": ""
+ },
+ {
+  "n": "Mozzarella",
+  "vrai": "Gyro",
+  "rarete": "Divine",
+  "type": "Physique",
+  "element": "Ice",
+  "tags": [
+   "Ball Race (7 persos dans la famille)"
+  ],
+  "degats": 536000,
+  "spa": 6.7,
+  "crit": 10,
+  "critDmg": 25,
+  "texte_du_jeu": "[CAPACITÉ] Scan (recharge 150 s)\nMozzarella activates his corpse eye and detects the enemies' weaknesses for 40 seconds. During Scan, his attacks ricochet between 3 enemies.\n\nEach takedown / assist during Scan builds 1 Rotation (cap 7). Each Rotation adds 1 extra ricochet (max 10). Rotation resets when Scan ends.\n\nEach ricochet deals 20% less damage than the hit before it, and the same enemy can't be hit twice by the same ricochet line.\n\n[PASSIF 3★] Golden Spin\nAt 7 Rotation stacks, Mozzarella's normal attacks become empowered with Golden Spin.\n\nGolden Spin:\n- Ignores enemies' resistances / shields\n- Attacks apply 1s of Walking Backwards (5s cooldown)\n- Hit enemies take 10% more Physical damage from Mozzarella until Scan ends\n\nSynergy | Horse Race Participant (Requires 3 Ball Race units placed)\nEach Rotation stack grants +3% Attack Speed and +2% Crit Chance during Scan.",
+  "conseil_site": "Scan de 40 s : ses attaques ricochent sur 3 ennemis.",
+  "note_site": ""
+ },
+ {
+  "n": "Myukei",
+  "vrai": "Shidou Ryusei",
+  "rarete": "Rare",
+  "type": "Physique",
+  "element": "Wind",
+  "tags": [
+   "Egoist (7 persos dans la famille)"
+  ],
+  "degats": 2100,
+  "spa": 5,
+  "crit": 10,
+  "critDmg": 25,
+  "texte_du_jeu": "Synergy | Egoist (Requires 3 Egoists placed)\nAttacks against the same enemy increase all Egoist character's DMG by 10% for 10 seconds, up to 50%.\n\nBond | Japan's Hope (Requires Prodigy placed)\n+30% Crit Chance. When landing a Crit, enemies become Broken, taking +30% Physical DMG for 10s.",
+  "conseil_site": "Pas de capacité active ni de passif spécial sur le Trello : tout passe par ses attaques de base.",
+  "note_site": ""
+ },
+ {
+  "n": "Niss",
+  "vrai": "Ness",
+  "rarete": "Mythic",
+  "type": "Physique",
+  "element": "Light",
+  "tags": [
+   "Egoist (7 persos dans la famille)"
+  ],
+  "degats": 25200,
+  "spa": 4,
+  "crit": 10,
+  "critDmg": 25,
+  "texte_du_jeu": "[PASSIF] Perfect Assist\nAssisting in a kill grants your team 3% critical strike chance for 20 seconds, up to a max of 15%.\n\nSynergy | Egoist (Requires 3 Egoists placed)\nAttacks against the same enemy increase all Egoist character's DMG by 10% for 10 seconds, up to 50%.",
+  "conseil_site": "Support crit : chaque assist donne +3 % de crit à toute l'équipe pendant 15 s (max +15 %).",
+  "note_site": ""
+ },
+ {
+  "n": "Nomad",
+  "vrai": "D",
+  "rarete": "Limited",
+  "type": "Magique",
+  "element": "Ice",
+  "tags": [
+   "Choom (6 persos dans la famille)"
+  ],
+  "degats": 1100000,
+  "spa": 5,
+  "crit": 10,
+  "critDmg": 25,
+  "texte_du_jeu": "[PASSIF] Capricorn\nAfter Nomad procs Neural Overload 10 times, Nomad lends Capri his body and transforms into Nomad (Capri) for a limited amount of time.\n\n[PASSIF] Neural Overload\nEvery third attack Nomad performs on the same enemy stuns them for 0.25s (a third attack that defeats the enemy still counts as a proc). Every time Nomad procs this Stun, increase the duration by 0.25s (cap 1.5s).\n\n[PASSIF 3★] Netrunning Expert\nWhenever Nomad applies Stun via Neural Overload, he also leaves that enemy 15% Exposed for the duration of the Stun.\n\nSynergy | Snake Nation Survivor (Requires 3 Choom units placed)\nEach time Nomad applies Stun via Neural Overload, he has a 2% Chance to apply Confusion to that enemy.",
+  "conseil_site": "Une attaque sur 3 étourdit ; après 10 étourdissements il se transforme. Ça ne dépend pas d'un cooldown.",
+  "note_site": ""
+ },
+ {
+  "n": "Paper",
+  "vrai": "Konan",
+  "rarete": "Mythic",
+  "type": "Magique",
+  "element": "Earth",
+  "tags": [
+   "Akatsuki (6 persos dans la famille)"
+  ],
+  "degats": 56000,
+  "spa": 8,
+  "crit": 10,
+  "critDmg": 25,
+  "texte_du_jeu": "[PASSIF] Paper Clone\nEvery attack summons a paper clone of Paper that converts its own HP into damage against enemies.\n\nSynergy | Red Clouds (Requires 3 Akatsuki units placed)\nEnemies that Paper's clones hit explode on impact in a medium AOE.",
+  "conseil_site": "Chaque attaque crée un clone en papier : le set Crimson (+10 % par invocation pendant 10 s) reste presque toujours à +20 % ou plus.",
+  "note_site": ""
+ },
+ {
+  "n": "Parizel",
+  "vrai": "Kaiser",
+  "rarete": "Secret",
+  "type": "Physique",
+  "element": "Ice",
+  "tags": [
+   "Egoist (7 persos dans la famille)"
+  ],
+  "degats": 84000,
+  "spa": 4,
+  "crit": 10,
+  "critDmg": 25,
+  "texte_du_jeu": "[PASSIF] Emperor's Ego\nCritical strikes boost Parizel's damage by 10% for 25 seconds, up to a max of 100%.\n\nSynergy | Egoist (Requires 3 Egoists placed)\nAttacks against the same enemy increase all Egoist character's DMG by 10% for 10 seconds, up to 50%.",
+  "conseil_site": "Jeu de crits : chaque crit lui donne +10 % de dégâts pendant 25 s (jusqu'à +100 %). Plus de crits = plus de dégâts.",
+  "note_site": ""
+ },
+ {
+  "n": "Pasta",
+  "vrai": "Asta",
+  "rarete": "Epic",
+  "type": "Physique",
+  "element": "Dark",
+  "tags": [],
+  "degats": 6300,
+  "spa": 6,
+  "crit": 10,
+  "critDmg": 25,
+  "texte_du_jeu": "CATEGORY: PHYSICAL\n\nEvolves into -",
+  "conseil_site": "Pas de capacité active ni de passif spécial sur le Trello : tout passe par ses attaques de base.",
+  "note_site": ""
+ },
+ {
+  "n": "Pasta (Demon)",
+  "vrai": "Asta (Demon)",
+  "rarete": "Secret",
+  "type": "Physique",
+  "element": "Dark",
+  "tags": [],
+  "degats": 120000,
+  "spa": 6,
+  "crit": 10,
+  "critDmg": 25,
+  "texte_du_jeu": "CATEGORY: PHYSICAL",
+  "conseil_site": "Pas de capacité active ni de passif spécial sur le Trello : tout passe par ses attaques de base.",
+  "note_site": ""
+ },
+ {
+  "n": "Pemiel",
+  "vrai": "Nelliel",
+  "rarete": "Divine",
+  "type": "Magique",
+  "element": "Earth",
+  "tags": [
+   "Hollow (5 persos dans la famille)"
+  ],
+  "degats": 654500,
+  "spa": 7,
+  "crit": 10,
+  "critDmg": 25,
+  "texte_du_jeu": "[CAPACITÉ] Cero Doble (recharge 50 s)\nPemiel charges up and releases a massive Doble that explodes in an AOE on impact. Its effects depend on how many Doble Charge stacks Pemiel has.\n\n0 Doble Charge:\n- x0.75 DMG\n- Small AOE\n\n1-3 Doble Charge:\n- x1.25 DMG\n- Small AOE\n\n4-6 Doble Charge:\n- x1.5 DMG\n- Medium AOE\n\n7+ Doble Charge:\n- x2 DMG\n- Applies Reverb onto hit enemies\n- Large AOE\n\n[PASSIF] Energy Absorption\nPemiel absorbs and stores debuffs / attacks before they hit allies and turns them into 1 Doble Charge (3 cap) (3s cd).\n\n[PASSIF 3★] Refined Doble\nThe max amount of Doble Charge Pemiel can have stored at once is increased from 3 to 10.\n\nSynergy | Hollow's Instinct (Requires 3 Hollow units placed)\nUsing Cero Doble with 7+ Doble Charge refunds 2 Doble Charge instantly.",
+  "conseil_site": "Elle absorbe les attaques pour charger sa Doble, une capacité de zone.",
+  "note_site": ""
+ }
+]

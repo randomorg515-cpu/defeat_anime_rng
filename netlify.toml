@@ -1,0 +1,5 @@
+# Netlify publie le dossier site_simulateur tel quel : il est fabriqué par wiki_simulateur/atelier/construire.py
+# et enregistré dans Git. Aucune commande de construction côté Netlify.
+# La branche publiée (en-ligne) se règle dans Netlify : voir README.md.
+[build]
+  publish = "site_simulateur"

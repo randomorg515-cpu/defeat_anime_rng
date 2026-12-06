@@ -1,0 +1,474 @@
+[
+ {
+  "n": "Streetkid (Ts)",
+  "vrai": "David (Ts)",
+  "rarete": "Cosmic",
+  "type": "Physique",
+  "element": "Wind",
+  "tags": [
+   "Choom (6 persos dans la famille)"
+  ],
+  "degats": 1840000,
+  "spa": 8,
+  "crit": 10,
+  "critDmg": 25,
+  "texte_du_jeu": "[CAPACITÉ] Immunoblockers (recharge 60 s)\nStreetkid (Ts) administers an Immunoblocker to suppress his Cyberpsychosis.\n\nImmunoblocker:\n- Extends Streetkid (Ts)'s remaining Cyberpsychosis timer by 12s\n- +10% DMG, +20% Crit DMG, and +25% ATK Speed for 8s\n- Cooldown on this ability is Unaffected by Ability Cooldown Reduction\n\n[PASSIF] Cyberpsychosis\nStreetkid (Ts) has a Cyberpsychosis timer that will tick down as soon as he is deployed or a new match is started, starting from 12 Minutes. Once the timer reaches 0, Streetkid (Ts) will permanently enter Cyberpsycho Edgerunner.\n\n[PASSIF] Cyberpsycho Edgerunner\nOnce Streetkid (Ts)'s timer via Cyberpsychosis reaches 0, Streetkid (Ts) Permanently activates Cyberpsycho.\n\nCyberpsycho\n- +20% DMG\n- +30% ATK Speed\n- +40% Crit DMG\n- Streetkid (Ts) can no longer use Immunoblockers\n- Streetkid (Ts)'s targeting settings aren't able to be switched / changed in this form\n- Streetkid (Ts) has a 40% Chance to target allied units with his attacks, Stunning them for 5s each attack\n\n[PASSIF 3★] Chromed Out\nEach time Streetkid (Ts) uses an Immunoblocker, permanently gain +2% Crit Chance and +5% Crit DMG, stacking up to 10 times (+20% Crit Chance, +50% Crit DMG). This fades when Streetkid (Ts) turns Cyberpsycho.\n\n[PASSIF 3★] The Edge\nWhen Streetkid (Ts)'s Cyberpsychosis timer is under 1m, gain +50% Crit DMG. This fades when Streetkid (Ts) turns Cyberpsycho.\n\nSynergy | Edgerunner (Requires 3 Choom units placed)\nEach consecutive Critical Strike that Streetkid (Ts) lands grants +1% Crit DMG (cap 100%). This resets if Streetkid (Ts) fails to land a Critical Strike.\n\nBond | Sandevistan (Requires Crusher placed)\nAfter Crusher or Streetkid (Ts) confirm a Boss-Class Enemy Takedown, both units activate their Sandevistans for 8s. This timer refreshes if a Boss-Class Enemy is defeated while their Sandevistans are active.\n\nStreetkid's Sandevistan\n- +10% Crit Chance\n- +20% ATK Speed\n- +30% Crit DMG\n- +50% Dodge Chance\n\nBond | The Moon (Requires Moon placed)\nWhile Streetkid (Ts) is in Cyberpsycho, if he attacks an ally, Moon intervenes and brings him back to his senses.\n\nThe Moon\n- Removes Streetkid (Ts)'s Cyberpsycho\n- Restores his Cyberpsychosis timer to 5 Minutes\n- Can only be activated Once per match",
+  "conseil_site": "Sa capacité repousse sa cyberpsychose et, à 3★, lui donne +2 % de crit et +5 % de Crit Damage à chaque fois.",
+  "note_site": ""
+ },
+ {
+  "n": "Subuna",
+  "vrai": "Sukuna (Heian)",
+  "rarete": "Exclusive",
+  "type": "Magique",
+  "element": "Dark",
+  "tags": [
+   "Jujutsu Sorcerer (7 persos dans la famille)"
+  ],
+  "degats": 1120000,
+  "spa": 4,
+  "crit": 10,
+  "critDmg": 25,
+  "texte_du_jeu": "[CAPACITÉ] Domain Expansion: Malevolent Shrine (recharge 120 s)\nTraps every enemy in his domain for 15 seconds, dealing 1000% of his Damage stat total, spread across 30 ticks.\n\nSynergy | Black Flash (Requires 3 Jujutsu Sorcerers placed)\nHave a 30% chance to follow your attack up with a Black Flash, dealing 50% of your damage.",
+  "conseil_site": "Sa capacité (domaine qui tranche tous les ennemis) fait très mal : Ability CD pour la relancer plus souvent.",
+  "note_site": ""
+ },
+ {
+  "n": "Superstar",
+  "vrai": "Mask de Masculine",
+  "rarete": "Secret",
+  "type": "Physique",
+  "element": "Light",
+  "tags": [
+   "Quincy Blood (3 persos dans la famille)"
+  ],
+  "degats": 363000,
+  "spa": 5.5,
+  "crit": 10,
+  "critDmg": 25,
+  "texte_du_jeu": "[PASSIF] James\nAfter every takedown, James gives \"Mask\" 1 Hype. For every 5 Hype stacks, gain 5% Damage that never resets (cap 35%).\n\nSynergy | Sternritter (Requires 3 Quincy Blood units placed)\nEvery 5 Hype stacks also gain 5% Crit Damage (cap 35%).",
+  "conseil_site": "Chaque kill lui donne du Hype : +5 % de dégâts tous les 5 Hype, pour toujours (max +35 %).",
+  "note_site": ""
+ },
+ {
+  "n": "Tasuke",
+  "vrai": "Sasuke",
+  "rarete": "Epic",
+  "type": "Physique",
+  "element": "Fire",
+  "tags": [
+   "Team 7 (7 persos dans la famille)",
+   "Cursed Clan (5 persos dans la famille)"
+  ],
+  "degats": 6020,
+  "spa": 4.3,
+  "crit": 10,
+  "critDmg": 25,
+  "texte_du_jeu": "Synergy | Destined Team (Requires 3 Team 7 units placed)\n+5% Damage. Basic attacks apply 2 ticks of Burn, each dealing 20% of his total Damage stat.",
+  "conseil_site": "Pas de capacité active ni de passif spécial sur le Trello : tout passe par ses attaques de base.",
+  "note_site": ""
+ },
+ {
+  "n": "Tasuke (Susan)",
+  "vrai": "Sasuke (Susanoo)",
+  "rarete": "Cosmic",
+  "type": "Magique",
+  "element": "Fire",
+  "tags": [
+   "Cursed Clan (5 persos dans la famille)",
+   "Team 7 (7 persos dans la famille)"
+  ],
+  "degats": 1560000,
+  "spa": 6,
+  "crit": 10,
+  "critDmg": 25,
+  "texte_du_jeu": "[CAPACITÉ] Celestial Arrow (recharge 180 s)\nSummons Susanoo and fires an arrow, dealing 300% of his Damage to every enemy in the area.\n\n[PASSIF] Rinnegan\nAfter using his ability, activates the Rinnegan for 30 seconds: +10% Crit Rate, +20% Crit Damage, +15% Damage.\n\n[PASSIF 3★] Rinnegan Mastery\nActivates the 6 Tomoe Rinnegan - Rinnegan's own bonuses become +20% Crit Rate, +30% Crit Damage, +25% Damage.\n\nSynergy | Will of Power (Requires 3 Cursed Clan units placed)\nHis basic attacks apply Amaterasu if Rinnegan is active (3% of his Damage stat per tick, permanent).\n\nSynergy | Team 7 (Requires 3 Team 7 units placed)\nGain 10% Crit Rate.\n\nBond | Indra & Asura (Requires Maturo (Fox) placed)\nIf Maturo (Fox) is also placed, gain 10% Damage.",
+  "conseil_site": "Après sa capacité, Rinnegan 30 s (+crit, +Crit Damage, +dégâts). Plus de capacités, plus de Rinnegan.",
+  "note_site": ""
+ },
+ {
+  "n": "Tasuke (Ts)",
+  "vrai": "Sasuke (Ts)",
+  "rarete": "Secret",
+  "type": "Magique",
+  "element": "Fire",
+  "tags": [
+   "Cursed Clan (5 persos dans la famille)",
+   "Akatsuki (6 persos dans la famille)"
+  ],
+  "degats": 330000,
+  "spa": 6,
+  "crit": 10,
+  "critDmg": 25,
+  "texte_du_jeu": "[PASSIF] Amaterasu\nAttacks burn enemies with black flames that never extinguish, dealing 2% of his damage every 1 second.\n\nSynergy | Rogue Shinobi (Requires 3 Cursed Clan units placed)\nTasuke (Ts) builds Chakra per takedown. After 50 takedowns, activates Curse Mark for 120 seconds (+15% Damage, +15% Crit Damage), then resets Chakra back to 0.",
+  "conseil_site": "Ses attaques posent des flammes noires qui ne s'éteignent jamais (2 % de ses dégâts par seconde) : DOT rentable.",
+  "note_site": ""
+ },
+ {
+  "n": "Tezu",
+  "vrai": "Zetsu",
+  "rarete": "Legendary",
+  "type": "Physique",
+  "element": "Wind",
+  "tags": [
+   "Akatsuki (6 persos dans la famille)"
+  ],
+  "degats": 31500,
+  "spa": 10,
+  "crit": 10,
+  "critDmg": 25,
+  "texte_du_jeu": "[PASSIF] Clone Summon\nPeriodically summons a clone of himself that converts its own HP into damage against enemies.",
+  "conseil_site": "Il invoque régulièrement un clone qui transforme ses PV en dégâts.",
+  "note_site": ""
+ },
+ {
+  "n": "Thunder",
+  "vrai": "Zenitsu",
+  "rarete": "Secret",
+  "type": "Magique",
+  "element": "Earth",
+  "tags": [
+   "Slayer (12 persos dans la famille)",
+   "Kamaboko (6 persos dans la famille)"
+  ],
+  "degats": 45500,
+  "spa": 7,
+  "crit": 10,
+  "critDmg": 25,
+  "texte_du_jeu": "[CAPACITÉ] Sixfold (recharge 30 s)\nAfter activating this, on Thunder's next usage of Thunderclap and Flash, use Thunderclap and Flash Sixfold instead.\n\nThunderclap and Flash Sixfold:\n- Targets the 6 closest enemies to the base\n- 125% DMG to each\n\n[PASSIF] Sleeping Thunder\nBy default Thunder does not attack on his own. Once an enemy steps within 100 studs of the base, Thunder falls asleep for 7s. At the end of the timer, he awakens and releases Thunderclap and Flash.\n\nThunderclap and Flash:\n- Targets the strongest enemy who has taken damage\n- 1000% DMG\n\nSynergy | Rookie Slayers (Requires 3 Kamaboko units placed)\nThunder stays asleep for 3s instead of 7s.",
+  "conseil_site": "Il n'attaque pas tout seul : quand un ennemi arrive à 100 studs de la base, il dort 7 s (3 s avec 3 Kamaboko posés), puis frappe à 1000 % l'ennemi le plus fort déjà blessé. Sa capacité fait frapper sa prochaine attaque sur les 6 ennemis les plus proches de la base.",
+  "note_site": "Son DPS affiché ne veut pas dire grand-chose : il tape seulement quand les ennemis approchent de la base. Aussi dans la boutique de l'événement Slayer : 3000 Slayer Coins."
+ },
+ {
+  "n": "Tiger",
+  "vrai": "Baek Yoonho",
+  "rarete": "Legendary",
+  "type": "Physique",
+  "element": "Fire",
+  "tags": [
+   "Leveling (8 persos dans la famille)"
+  ],
+  "degats": 16500,
+  "spa": 5,
+  "crit": 10,
+  "critDmg": 25,
+  "texte_du_jeu": "Synergy | Dungeon Expert (Requires 3 Leveling units placed)\nBasic attacks apply 5% Slow for 5s.",
+  "conseil_site": "Pas de capacité active ni de passif spécial sur le Trello : tout passe par ses attaques de base.",
+  "note_site": ""
+ },
+ {
+  "n": "Tiger (Beast)",
+  "vrai": "Baek Yoonho",
+  "rarete": "Divine",
+  "type": "Physique",
+  "element": "Fire",
+  "tags": [
+   "Leveling (8 persos dans la famille)"
+  ],
+  "degats": 875000,
+  "spa": 7,
+  "crit": 10,
+  "critDmg": 25,
+  "texte_du_jeu": "[CAPACITÉ] Beast Rage (recharge 80 s)\nTiger (Beast) screams out and gains a short burst of power.\n\nBeast Rage:\n- Lasts for 3 attacks\n- +30% Crit DMG\n- +15% DMG\n- Attacks apply 5 ticks of Bleed, each dealing 20% DMG\n\n[PASSIF] White Tiger\nWhen Tiger (Beast) secures 2 takedowns, his next attack applies Hemorrhage to the enemy.\n\n[PASSIF 3★] S-Rank Beast\nBeast Rage now lasts for 5 attacks.\n\nSynergy | Dungeon Expert (Requires 3 Leveling units placed)\nOn the last attack of Beast Rage, Tiger (Beast) applies 15% Slow for 5s and 5% Broken.",
+  "conseil_site": "Sa capacité le met en rage pour quelques attaques (5 à 3★) ; tous les 2 kills, Hémorragie.",
+  "note_site": ""
+ },
+ {
+  "n": "Tobeni",
+  "vrai": "Kobeni",
+  "rarete": "Mythic",
+  "type": "Physique",
+  "element": "Light",
+  "tags": [
+   "Devil Hunter (5 persos dans la famille)"
+  ],
+  "degats": 21450,
+  "spa": 3,
+  "crit": 10,
+  "critDmg": 25,
+  "texte_du_jeu": "Synergy | Devil Intel (Requires 3 Devil Hunters placed)\nEnemies that survive for 15 seconds become Exposed, taking 25% increased DMG from devil hunters.",
+  "conseil_site": "Pas de capacité active ni de passif spécial sur le Trello : tout passe par ses attaques de base.",
+  "note_site": ""
+ },
+ {
+  "n": "Tonjira",
+  "vrai": "Tanjiro",
+  "rarete": "Epic",
+  "type": "Magique",
+  "element": "Ice",
+  "tags": [
+   "Kamaboko (6 persos dans la famille)"
+  ],
+  "degats": 7200,
+  "spa": 6,
+  "crit": 10,
+  "critDmg": 25,
+  "texte_du_jeu": "",
+  "conseil_site": "Pas de capacité : il sert à évoluer. 1 copie + 10 Slayer Mask (butin de Wisteria) donnent Tonjira (Water) en 1 h.",
+  "note_site": ""
+ },
+ {
+  "n": "Tonjira (Marked)",
+  "vrai": "Tanjiro",
+  "rarete": "Cosmic",
+  "type": "Magique",
+  "element": "Light",
+  "tags": [
+   "Slayer (12 persos dans la famille)",
+   "Kamaboko (6 persos dans la famille)",
+   "Hunter Mark (6 persos dans la famille)"
+  ],
+  "degats": 1600000,
+  "spa": 5,
+  "crit": 10,
+  "critDmg": 25,
+  "texte_du_jeu": "[CAPACITÉ] Sun Halo Dragonhead Dance (recharge 60 s)\nTonjira (Marked) dances between all enemies, striking each of them.\n\nSun Halo Dragonhead Dance:\n- Hits each enemy once\n- 200% DMG to all struck enemies\n- DMG applies to all enemies on the final hit\n- All enemies are stunned for the duration of the ability, up until the final hit\n\n[PASSIF] Marked\nTonjira (Marked) focuses in and activates his Slayer Mark.\n\nSlayer Mark:\n- Lasts for 75s, then reverts back to Tonjira (Sun)\n- +20% DMG\n- +20% Crit Chance\n- +20% Crit DMG\n\n[PASSIF] Fake Rainbow\nIf Tonjira (Marked) is attacked in this form, dodge the hit and instantly perform a counter dealing 150% DMG and leaving the enemy Bleeding for 6 ticks, each dealing 20% DMG.\n\nSynergy | Demon Corps (Requires 3 Slayer units placed)\nIf allies adjacent to Tonjira (Marked) are attacked, gain +5% DMG permanently until he reverts back to Tonjira (Sun), where it then resets.",
+  "conseil_site": "Forme temporaire de Tonjira (Sun) : 75 s avec +20 % de dégâts, +20 % de chance crit et +20 % de dégâts crit. Sa capacité frappe tous les ennemis à 200 % et les étourdit tous jusqu'au dernier coup. S'il est attaqué, il esquive et contre-attaque.",
+  "note_site": "Tu ne peux pas l'avoir tout seul : Tonjira (Sun) se transforme après 100 kills ou assists. Il garde l'équipement de Tonjira (Sun)."
+ },
+ {
+  "n": "Tonjira (Sun)",
+  "vrai": "Tanjiro",
+  "rarete": "Cosmic",
+  "type": "Magique",
+  "element": "Light",
+  "tags": [
+   "Slayer (12 persos dans la famille)",
+   "Kamaboko (6 persos dans la famille)",
+   "Hunter Mark (6 persos dans la famille)"
+  ],
+  "degats": 2100000,
+  "spa": 7,
+  "crit": 10,
+  "critDmg": 25,
+  "texte_du_jeu": "[CAPACITÉ] Hinokami Kagura (recharge 180 s)\nTonjira (Sun) taps into Hinokami Kagura for a short duration.\n\nHinokami Kagura:\n- Lasts for 45s\n- Changes basic attack\n- Basic attacks apply 4 ticks of Burn, each dealing 40% DMG\n- Confirming a takedown extends Hinokami Kagura by 1s\n- +10% ATK Speed\n\n[PASSIF] Slayer Mark\nWhen Tonjira (Sun) has combined for a total of 100 takedowns / assists, transform temporarily into Tonjira (Marked).\n\n[PASSIF 3★] Opening Thread\nBurn applied by Tonjira (Sun) Executes enemies under 2% HP.\n\nSynergy | Demon Corps (Requires 3 Slayer units placed)\nHinokami Kagura now lasts for 60s, and Tonjira (Sun) gains +5% DMG while in it.",
+  "conseil_site": "Sa capacité Hinokami Kagura dure 45 s (60 s avec 3 Slayer posés) : ses attaques brûlent 4 fois à 40 % et il attaque 10 % plus vite. À 3★, ses brûlures achèvent les ennemis sous 2 % de PV. Après 100 kills ou assists, il devient Tonjira (Marked) pendant 75 s.",
+  "note_site": "Évolue depuis Tonjira (Water) dans la Tour infinie (vagues 150 à 300). Honored garde Hinokami Kagura plus souvent."
+ },
+ {
+  "n": "Tonjira (Water)",
+  "vrai": "Tanjiro",
+  "rarete": "Secret",
+  "type": "Magique",
+  "element": "Ice",
+  "tags": [
+   "Slayer (12 persos dans la famille)",
+   "Kamaboko (6 persos dans la famille)"
+  ],
+  "degats": 372000,
+  "spa": 6,
+  "crit": 10,
+  "critDmg": 25,
+  "texte_du_jeu": "[PASSIF] How to Evolve\nPlace him in Infinite Tower: 2500 takedowns and assists on waves 150-300 evolve him into Tonjira (Sun) (Cosmic), right where he stands.\n\nSynergy | Rookie Slayers (Requires 3 Kamaboko units placed)\nTonjira (Water)'s attacks do +10% DMG to enemies under 30% HP.",
+  "conseil_site": "Pas de capacité. Pose-le dans la Tour infinie : 2500 kills et assists des vagues 150 à 300 le font évoluer en Tonjira (Sun) (Cosmic), là où il est.",
+  "note_site": "Évolution de Tonjira : 1 copie + 10 Slayer Mask, 1 h."
+ },
+ {
+  "n": "Top",
+  "vrai": "Toph",
+  "rarete": "Uncommon",
+  "type": "Magique",
+  "element": "Earth",
+  "tags": [],
+  "degats": 2282,
+  "spa": 7,
+  "crit": 10,
+  "critDmg": 25,
+  "texte_du_jeu": "CATEGORY: MAGICAL",
+  "conseil_site": "Pas de capacité active ni de passif spécial sur le Trello : tout passe par ses attaques de base.",
+  "note_site": ""
+ },
+ {
+  "n": "Totako",
+  "vrai": "Jotaro",
+  "rarete": "Rare",
+  "type": "Physique",
+  "element": "Earth",
+  "tags": [
+   "Birthmark (6 persos dans la famille)",
+   "Time Stand User (5 persos dans la famille)"
+  ],
+  "degats": 1849.6000000000001,
+  "spa": 3.2,
+  "crit": 10,
+  "critDmg": 25,
+  "texte_du_jeu": "CATEGORY: PHYSICAL / Joestar /  Time Stand User\n\nEvolves into:",
+  "conseil_site": "Pas de capacité active ni de passif spécial sur le Trello : tout passe par ses attaques de base.",
+  "note_site": ""
+ },
+ {
+  "n": "Totako (The World)",
+  "vrai": "Jotaro (PT 4)",
+  "rarete": "Cosmic",
+  "type": "Physique",
+  "element": "Earth",
+  "tags": [
+   "Birthmark (6 persos dans la famille)",
+   "Time Stand User (5 persos dans la famille)"
+  ],
+  "degats": 1380000,
+  "spa": 6,
+  "crit": 10,
+  "critDmg": 25,
+  "texte_du_jeu": "[CAPACITÉ] Star Platinum, The World! (recharge 60 s)\nTime stops the entire battlefield for 0.5s (longer with Time Experience). Allies with the Time Stand User category, including Totako (The World), deal +25% DMG during this time.\n\n[PASSIF] Time Stop Mastery\nEach attack he lands on an enemy afflicted by Slow, Stun or Time Stop increases his Time Experience by 1 (cap 100).\n\n0 Time Experience: unlocks \"Star Platinum, The World!\"\n\n25: unlocks Star Platinum's Rage, time stop +0.5s\n\n50: unlocks Star Platinum's Precision, time stop +0.5s\n\n75: unlocks Star Platinum's Speed, time stop +0.5s\n\n100: unlocks Star Platinum's Durability, time stop +0.5s\n\n[PASSIF] Star Platinum's Rage\n(25 Time Experience) Every third attack, follow up onto the same enemy with a powerful stand punch, dealing 150% DMG.\n\n[PASSIF] Star Platinum's Precision\n(50 Time Experience) Attacks against enemies afflicted by Slow, Stun or Time Stop deal +25% DMG.\n\n[PASSIF] Star Platinum's Speed\n(75 Time Experience) Attacking an enemy afflicted by Slow, Stun or Time Stop grants +5% ATK speed for 5 seconds (cap 25%).\n\n[PASSIF] Star Platinum's Durability\n(100 Time Experience) If an ally adjacent to him is afflicted with a debuff or attacked by an enemy, instantly follow up on that enemy with Star Platinum's Rage (3s cooldown).\n\nSynergy | Birthmark (Requires 3 Birthmark units placed)\nThe cap of Time Experience increases to 150 and another tier is revealed.\n\n150 Time Experience: \"Star Platinum, The World!\" time stop duration increases by 2.5s.",
+  "conseil_site": "Son arrêt du temps donne +25 % aux Time Stand User. Plus il frappe d'ennemis contrôlés, plus l'arrêt dure.",
+  "note_site": ""
+ },
+ {
+  "n": "Tote",
+  "vrai": "Kasane Teto",
+  "rarete": "Exclusive",
+  "type": "Magique",
+  "element": "Ice",
+  "tags": [
+   "Virtual Idol (2 persos dans la famille)"
+  ],
+  "degats": 67200,
+  "spa": 2,
+  "crit": 10,
+  "critDmg": 25,
+  "texte_du_jeu": "[PASSIF] Harmony\nOnly 1 Placement. Increase the attack of allies by 15% and attack speed by 10%.",
+  "conseil_site": "Support : +15 % d'attaque et +10 % de vitesse à tous les alliés. Un seul exemplaire posé.",
+  "note_site": "Ses propres dégâts comptent peu : son set compte peu."
+ },
+ {
+  "n": "Uhato",
+  "vrai": "Hu Tao",
+  "rarete": "Limited",
+  "type": "Physique",
+  "element": "Fire",
+  "tags": [
+   "Crossover (6 persos dans la famille)"
+  ],
+  "degats": 1500000,
+  "spa": 5,
+  "crit": 10,
+  "critDmg": 25,
+  "texte_du_jeu": "[CAPACITÉ] Spirit Soother (recharge 90 s)\nUhato commands a Blazing Spirit to attack.\n\nBlazing Spirit:\n- Large AOE\n- 125% DMG\n- Applies 1 Pyro Stack\n\nPyro: each stack increases Uhato's Burn DMG on that enemy by 1%. At max stacks (5), on the next attack that applies Burn, all Pyro stacks explode and grant Uhato +50% Burn DMG for 10s.\n\n[PASSIF] Guide to Afterlife\nWhen an enemy is within 50% distance from the base, Uhato activates Paramita Papilio.\n\nParamita Papilio:\n- Uhato's basic attacks apply 5 ticks of Burn, each dealing 10% DMG\n- Uhato's basic attacks apply 1 Pyro Stack (cap 5)\n\nPyro:\n- Each stack increases Uhato's Burn DMG by 1%\n- At max stacks (5), on the next attack that applies Burn, all Pyro stacks explode and grant Uhato +50% Burn DMG for 10s\n\n[PASSIF 3★] Flutter By\nWhenever Guide to Afterlife isn't active, gain +10% Crit Chance and +15% Crit DMG.\n\nSynergy | Funeral Parlor (Requires 3 Crossover units placed)\nIf Uhato confirms a takedown on an enemy with any Pyro stacks, transfer those stacks to the nearest enemy with no Pyro stacks.",
+  "conseil_site": "Quand un ennemi arrive à mi-chemin de la base, ses attaques brûlent (5 fois 10 %) et posent du Pyro : +1 % de dégâts de brûlure par charge, et à 5 charges elles explosent : ses brûlures font +50 % pendant 10 s. Sa capacité lance un esprit en grande zone (125 %) qui pose aussi du Pyro.",
+  "note_site": "Passe de combat (saison 2), niveau 50 : gratuit, et avec Seraph, Honored ou Genius sur le passe premium. À 3★, quand aucun ennemi n'est à mi-chemin de la base, il gagne +10 % de chance crit et +15 % de dégâts crit."
+ },
+ {
+  "n": "UwU",
+  "vrai": "Uryu",
+  "rarete": "Divine",
+  "type": "Magique",
+  "element": "Ice",
+  "tags": [
+   "Quincy Blood (3 persos dans la famille)"
+  ],
+  "degats": 420000,
+  "spa": 6,
+  "crit": 10,
+  "critDmg": 25,
+  "texte_du_jeu": "[PASSIF] Arrow Rain\nAttacks hit and slow every enemy in the area where the arrow rain falls, instead of a single target.\n\nSynergy | Sternritter (Requires 3 Quincy Blood units placed)\nUwU grants +10% ATK Speed to all Quincy Blood allies, and +5% ATK Speed to himself.",
+  "conseil_site": "Pas de capacité active : ses flèches traversent les ennemis et ricochent de l'un à l'autre, ce qui les ralentit tous en même temps.",
+  "note_site": ""
+ },
+ {
+  "n": "Vampire",
+  "vrai": "Dio (Vampire)",
+  "rarete": "Exclusive",
+  "type": "Physique",
+  "element": "Wind",
+  "tags": [
+   "Brando (4 persos dans la famille)"
+  ],
+  "degats": 128000,
+  "spa": 3.2,
+  "crit": 10,
+  "critDmg": 25,
+  "texte_du_jeu": "CATEGORY: PHYSICAL / Brando",
+  "conseil_site": "Pas de capacité active ni de passif spécial sur le Trello : tout passe par ses attaques de base.",
+  "note_site": ""
+ },
+ {
+  "n": "Veteka",
+  "vrai": "Vegeta",
+  "rarete": "Uncommon",
+  "type": "Magique",
+  "element": "Wind",
+  "tags": [
+   "Super Warrior (6 persos dans la famille)"
+  ],
+  "degats": 2776,
+  "spa": 8,
+  "crit": 10,
+  "critDmg": 25,
+  "texte_du_jeu": "Synergy | Limit Break (Requires 3 Super Warriors placed)\nIf at least 3 Super Warriors are active, every 25 seconds a random Super Warrior enters Limit Break for 10 seconds, gaining 50% DMG and 15% Attack Speed.",
+  "conseil_site": "Pas de capacité active ni de passif spécial sur le Trello : tout passe par ses attaques de base.",
+  "note_site": ""
+ },
+ {
+  "n": "Vincent",
+  "vrai": "Vergil",
+  "rarete": "Cosmic",
+  "type": "Magique",
+  "element": "Ice",
+  "tags": [
+   "Crossover (6 persos dans la famille)"
+  ],
+  "degats": 1840000,
+  "spa": 8,
+  "crit": 10,
+  "critDmg": 25,
+  "texte_du_jeu": "[PASSIF] Dimensional Blade\nVincent's basic attacks have a 50% Chance to trigger a Follow-Up with Judgement Cut. Each Judgement Cut can trigger an additional Judgement Cut, with the additional Follow-Up chance decreasing by 1% for each successive trigger.\n\nJudgement Cut:\n- 50% DMG\n- Small AOE\n- Can Re-Trigger\n\n[PASSIF 3★] Approaching Storm\nFor each Judgement Cut that triggers past the initial Follow-Up, gain 1 Concentration. At 5 Concentration, Vincent's next additional Judgement Cut consumes all stacks and procs Judgement Cut End instead.\n\nJudgement Cut End:\n- Freezes all enemies for 3s (bypasses CC lockout)\n- Hits all enemies for 350% DMG\n- Damage applies to all enemies at the end of the freeze\n\nSynergy | Bury The Light (Requires 3 Crossover units placed)\nWhenever Vincent triggers Judgement Cut, Freeze the enemy for 2s. Any additional Judgement Cut triggers refreshes this Freeze duration.",
+  "conseil_site": "Pas de capacité. Chaque attaque a 50 % de chance de lancer Judgement Cut (50 %, petite zone), qui peut se relancer lui-même (1 % de chance en moins à chaque fois) : en moyenne, environ 1 Judgement Cut par attaque.",
+  "note_site": "Événement Crossover Express (jusqu'au 20 décembre 2026) : palier 27 du passe Express premium (avec Seraph, Honored ou Genius), ou 0,5 % de chance dans une Crossover Capsule. À 3★, toutes les 5 relances, Judgement Cut End gèle tous les ennemis 3 s (même pendant le CC Lockout) et les frappe à 350 %. Avec 3 persos Crossover, chaque Judgement Cut gèle l'ennemi 2 s."
+ },
+ {
+  "n": "White Reaper",
+  "vrai": "Arima",
+  "rarete": "Limited",
+  "type": "Physique",
+  "element": "Light",
+  "tags": [
+   "Ghoul Investigator (3 persos dans la famille)"
+  ],
+  "degats": 1150000,
+  "spa": 5,
+  "crit": 10,
+  "critDmg": 25,
+  "texte_du_jeu": "[CAPACITÉ] White Reaper (recharge 250 s)\nIXA: hits all Boss enemies for 250% DMG and leaves them permanently Hemorrhaged (+50% Bleed damage taken).\n\nNarukami: hits all non-Boss enemies for 85% DMG and stuns them for 5s.\n\nCan't be cast with no valid target.\n\n[PASSIF] Quinque Switch\nEvery 30s, passively switches between wielding IXA and Narukami (starts with IXA).\n\n[PASSIF 3★] Quinque Mastery\nGains buffs depending on which Quinque he is using: +10% Damage on basic attacks while wielding IXA, +10% Attack Speed while wielding Narukami.\n\nSynergy | The Doves (Requires 3 Ghoul Investigator units placed)\nWhite Reaper uses both IXA and Narukami at the same time (the passive switch still applies to basic attacks and Quinque Mastery).",
+  "conseil_site": "IXA (boss : 250 % et Hémorragie) et Narukami (les autres : étourdis 5 s). Il change d'arme toutes les 30 s.",
+  "note_site": ""
+ },
+ {
+  "n": "Wind",
+  "vrai": "Sanemi",
+  "rarete": "Cosmic",
+  "type": "Physique",
+  "element": "Wind",
+  "tags": [
+   "Slayer (12 persos dans la famille)",
+   "Hashira (7 persos dans la famille)",
+   "Hunter Mark (6 persos dans la famille)"
+  ],
+  "degats": 1560000,
+  "spa": 6.5,
+  "crit": 10,
+  "critDmg": 25,
+  "texte_du_jeu": "[CAPACITÉ] Fourth Form: Rising Dust Storm (recharge 111 s)\nWind swings his blade and creates a Dust Storm wherever the most enemies are, and it stays in place. Enemies can walk in and out of the Dust Storm.\n\nDust Storm:\n- Big AOE\n- Does 150% DMG over 10 ticks\n- Applies Laceration for 4 ticks, each dealing 15% DMG\n\nLaceration: functions the same as Bleed, but each tick can crit based off the user's Crit Chance, using the user's Crit DMG.\n\n[PASSIF] Slayer Mark\nWhen Wind has combined for a total of 100 takedowns / assists, transform temporarily into Wind (Marked).\n\n[PASSIF 3★] Wind Hashira\nWhenever Wind's attacks don't do more than 3% of an enemy's Max HP, gain +1% DMG against that enemy until they are defeated.\n\nSynergy | Mysterious Marking (Requires 3 Hunter Mark units placed)\nAfter defeating an enemy, Wind gains 25% ATK Speed for 5s.",
+  "conseil_site": "Sa capacité pose une grande tempête qui reste sur place : 150 % de dégâts et des lacérations qui peuvent critiquer. À 3★, chaque coup lui donne +1 % de dégâts contre les gros ennemis. Après 100 kills ou assists, il devient Wind (Marked) pendant 75 s.",
+  "note_site": "Le set Ken ne marche pas avec la lacération (le jeu le dit) : garde Union."
+ },
+ {
+  "n": "Wind (Marked)",
+  "vrai": "Sanemi",
+  "rarete": "Cosmic",
+  "type": "Physique",
+  "element": "Wind",
+  "tags": [
+   "Slayer (12 persos dans la famille)",
+   "Hashira (7 persos dans la famille)",
+   "Hunter Mark (6 persos dans la famille)"
+  ],
+  "degats": 1080000,
+  "spa": 4,
+  "crit": 10,
+  "critDmg": 25,
+  "texte_du_jeu": "[CAPACITÉ] Fifth Form: Cold Mountain Wind (recharge 80 s)\nWind (Marked) focuses in on the closest enemy to the base and performs Cold Mountain Wind on them.\n\nCold Mountain Wind:\n- AOE\n- 200% DMG (100% over 5 barrage ticks, 100% on the final slash)\n- Applies Laceration for 10 ticks, each dealing 10% DMG\n\nLaceration: functions the same as Bleed, but each tick can crit based off the user's Crit Chance, using the user's Crit DMG.\n\n[PASSIF] Marked\nWind (Marked) focuses in and activates his Slayer Mark.\n\nSlayer Mark:\n- Lasts for 75s, then reverts back to Wind\n- +20% DMG\n- +20% Crit Chance\n- +20% Crit DMG\n\n[PASSIF] Marechi Blood\nEnemies who attack Wind are deterred by his blood, and are then Stunned for 2s.\n\nSynergy | Mysterious Marking (Requires 3 Hunter Mark units placed)\nWhile Wind (Marked) has his Slayer Mark active, basic attacks apply 2 ticks of Laceration, each dealing 25% DMG.",
+  "conseil_site": "Forme temporaire de Wind : 75 s avec +20 % de dégâts, +20 % de chance crit et +20 % de dégâts crit. Les ennemis qui l'attaquent sont étourdis 2 s. Avec 3 persos Hunter Mark posés, ses attaques font aussi des lacérations.",
+  "note_site": "Tu ne peux pas l'avoir tout seul : Wind se transforme après 100 kills ou assists. Il garde l'équipement de Wind."
+ }
+]

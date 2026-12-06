@@ -1,0 +1,69 @@
+<section id="vue-traits" data-vue-page="traits">
+  <div class="vue-tete">
+    <h2>Traits</h2>
+    <p>Le trait se tire avec des Trait Shards. Chiffres, chances et pitié lus dans la base de données du jeu.</p>
+  </div>
+  <div class="section">
+    <h3>Trait ou mutation : la différence</h3>
+    <div class="tableau"><table>
+      <thead><tr><th></th><th>Trait</th><th>Mutation</th></tr></thead>
+      <tbody>
+        <tr><td><b>Comment l'avoir</b></td><td>Tu le tires toi-même avec des Trait Shards, autant de fois que tu veux.</td><td>Elle vient avec le perso au moment où tu l'invoques. La météo du moment change les chances.</td></tr>
+        <tr><td><b>Combien</b></td><td>13 : Instinct, Psychic, Berserker, Limitless, Hollow, Awakened, Midas, Blitz, Marksman, Assassin, Precise, Superior, Swift</td><td>8 : Seraph, Genius, Honored, Angelic, Blossom, Astral, Diamond, Gold</td></tr>
+        <tr><td><b>Ce que ça donne</b></td><td>+ % de dégâts, vitesse, crit, recharge de la capacité</td><td>Multiplie les dégâts (×1,5 à ×3), parfois avec un petit bonus</td></tr>
+      </tbody>
+    </table></div>
+    <p class="aide">Instinct, Psychic, Berserker… sont des traits, pas des mutations.</p>
+  </div>
+  <div class="section">
+    <div class="tableau"><table>
+      <thead><tr><th>Trait</th><th>Rareté</th><th>Chance</th><th>Pitié</th><th>Ce qu'il donne</th><th>Gain de DPS</th></tr></thead>
+      <tbody id="table-traits"></tbody>
+    </table></div>
+    <p class="aide">Pitié : au bout de ce nombre de tirages, le jeu te donne le trait. « Gain de DPS » : sur un perso normal sans accessoire (10 % de crit, 25 % de dégâts crit). « Temps entre 2 attaques » plus court = le perso tape plus souvent.</p>
+  </div>
+  <div class="section" id="calcul-shards">
+    <h3>Combien de Trait Shards ?</h3>
+    <p>Coche le trait que tu veux (ou plusieurs : tu t'arrêtes au premier qui tombe). Le site calcule combien de tirages il faut, avec les chances et la pitié du jeu. Un tirage coûte 1 Trait Shard.</p>
+    <div class="sh-cibles" id="sh-cibles" role="group" aria-label="Traits voulus"></div>
+    <div class="grille3">
+      <label class="champ" for="sh-actuel">Trait actuel du perso<select id="sh-actuel"></select></label>
+      <label class="champ" for="sh-pitie">Tirages déjà faits (pitié)<input id="sh-pitie" type="number" min="0" step="1" value="0"></label>
+      <label class="champ" for="sh-n">Tes Trait Shards<input id="sh-n" type="number" min="0" step="1" value="100"></label>
+    </div>
+    <div class="stats sh-res" id="sh-res" aria-live="polite"></div>
+    <p class="aide" id="sh-note"></p>
+    <p class="aide">Les chances ne changent pas avec ta chance (luck), la météo ou les potions. Le tirage ne redonne jamais le trait que le perso a déjà : les autres chances montent un peu, c'est compté. Seuls les traits Secret et Mythic ont une pitié.</p>
+  </div>
+  <div class="section">
+    <h3>Comment le jeu calcule le DPS affiché</h3>
+    <ol class="etapes">
+      <li>Dégâts d'un coup = dégâts de base × étoiles × trait × mutation × stats Dégâts × set × accessoire spécial × set Union / Emperor.</li>
+      <li>Temps entre 2 coups = temps de base × trait × stats Cooldown, divisé par la vitesse de la mutation.</li>
+      <li>Chance de crit = 10 % + ton amélioration Unit Crit Chance + trait + mutation + stats Chance crit. Un crit fait (1 + 25 % + dégâts crit du trait et des stats) × la mutation. Le set Berserker coupe les crits.</li>
+      <li>DPS affiché = dégâts ÷ temps × coups critiques moyens × ton amélioration Unit Damage.</li>
+    </ol>
+    <p class="aide">C'est le même calcul que le jeu. Testé sur 8 persos posés dans le jeu : le simulateur tombe au chiffre près. Quelques persos ont un passif que le jeu compte aussi dans ce chiffre (par exemple Joe (Act 4) : ×1,15 ; Ken (Centipede) : sa Faim) : pour eux, le jeu affiche un peu plus.</p>
+  </div>
+  <div class="section">
+    <h3>Comment on tire un trait</h3>
+    <ul class="etapes">
+      <li>Chaque tirage coûte des Trait Shards.</li>
+      <li>Les chances du tableau sont fixes : ta chance (luck), la météo et les potions ne les changent pas.</li>
+      <li>Le tirage ne te redonne jamais le trait que ton perso a déjà : les chances des autres traits montent un tout petit peu.</li>
+      <li>La pitié est comptée pour chaque trait rare (Instinct, Psychic, Berserker, Limitless, Hollow, Awakened). Arrivé au chiffre, le jeu te donne le trait.</li>
+      <li>« Auto Stop » : coche les traits que tu veux garder. Le jeu te prévient avant de relancer un perso qui en a un.</li>
+      <li>Chaque perso peut garder un 2e trait en réserve et l'échanger avec le sien.</li>
+    </ul>
+    <p class="aide">Règles du jeu.</p>
+  </div>
+  <div class="section">
+    <h3>Les conseils des joueurs</h3>
+    <ul class="etapes">
+      <li>Pour faire des dégâts : Instinct, puis Psychic, puis Berserker.</li>
+      <li>Perso qui fait surtout des dégâts dans le temps (brûlure, saignement) : Hollow.</li>
+      <li>Perso qui vit de sa capacité active : Limitless ou Psychic (−30 % de recharge).</li>
+      <li>Si tu n'as plus beaucoup de Trait Shards : vise au moins Awakened.</li>
+    </ul>
+  </div>
+</section>

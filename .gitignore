@@ -1,0 +1,33 @@
+# Ce dépôt est PUBLIC : il ne contient que le site.
+# Tout ce dossier est ignoré par défaut, puis on ré-autorise seulement le site et ses sources.
+# Un nouveau fichier posé ailleurs dans defeat_anime_rng/ ne partira donc jamais sur GitHub par accident.
+/*
+!/.gitignore
+!/.gitattributes
+!/netlify.toml
+!/README.md
+!/site_simulateur/
+!/wiki_simulateur/
+/wiki_simulateur/*
+!/wiki_simulateur/atelier/
+
+# Dans l'atelier : fichiers propres à un PC
+__pycache__/
+*.pyc
+/wiki_simulateur/atelier/dossier_jeu.txt
+/wiki_simulateur/atelier/_donnees_tmp.js
+
+# Dans l'atelier : sauvegardes (…_avant_…)
+/wiki_simulateur/atelier/*_avant_*
+
+# Jamais dans le dépôt, où qu'ils soient : fichiers Lua et relevés perso
+*.lua
+*.luau
+scans_*.txt
+donnees_jeu*.txt
+
+# Divers
+*.rar
+*.zip
+Thumbs.db
+desktop.ini

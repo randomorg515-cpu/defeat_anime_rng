@@ -1,0 +1,51 @@
+<section id="vue-team" data-vue-page="team">
+  <div class="vue-tete">
+    <h2>Créateur de team</h2>
+    <p>Pose tes persos dans la base, comme dans le jeu. Chaque perso a ses étoiles, sa mutation, son trait et ses accessoires. Le DPS compte tes améliorations de l'arbre et les boosts que les persos se donnent entre eux (voisins, synergies, supports).</p>
+  </div>
+  <div class="modes" role="group" aria-label="Mode de jeu" id="modes-team"></div>
+  <div class="team-haut">
+    <div class="panneau team-resume">
+      <div class="resultat-grand">
+        <span class="etiq" id="team-titre">DPS de la team</span>
+        <span class="valeur" id="team-dps">0</span>
+        <span class="sous" id="team-sous"></span>
+      </div>
+      <p class="cc-conseil" id="team-double" hidden></p>
+      <div class="note-team" id="team-note"></div>
+      <label class="champ team-objectif" for="team-objectif">Team conseillée pour<select id="team-objectif"></select></label>
+      <div class="ligne-btn">
+        <button class="btn prim" type="button" id="team-conseil">Team conseillée</button>
+        <button class="btn" type="button" id="team-remplir">Le plus de dégâts</button>
+        <button class="btn" type="button" id="team-max">Tout en build max</button>
+        <button class="btn" type="button" id="team-vider">Vider la team</button>
+        <button class="btn" type="button" id="team-lien">Copier le lien de la team</button>
+      </div>
+      <label class="case-ligne" for="team-mien"><input type="checkbox" id="team-mien"> Seulement mes persos <span class="aide" id="team-mien-aide"></span></label>
+      <p class="aide" id="team-conseil-aide"></p>
+      <div class="team-cc" id="team-cc"></div>
+      <p class="aide" id="team-arbre"></p>
+    </div>
+    <div class="panneau">
+      <h3>Synergies et boosts</h3>
+      <div id="team-synergies" class="colonne"></div>
+    </div>
+  </div>
+  <div class="panneau mes-teams" id="mes-teams">
+    <h3>Mes teams enregistrées</h3>
+    <p class="aide">Garde plusieurs teams avec un nom (Tour, Raid Kaneki…) et passe de l'une à l'autre en un clic. Elles restent dans ce navigateur.</p>
+    <div class="tn-ajout">
+      <label class="champ" for="tn-nom">Nom de la team<input id="tn-nom" type="text" maxlength="40" placeholder="ex : Tour, Raid Kaneki" autocomplete="off"></label>
+      <button class="btn prim" type="button" id="tn-garder">Enregistrer cette team</button>
+    </div>
+    <div class="tn-liste" id="tn-liste"></div>
+  </div>
+  <div class="slots" id="team-slots"></div>
+  <p class="aide">L'ordre compte : les persos côte à côte sont « voisins » (Griffon (Light), Atomic, Run…). Utilise les flèches pour les déplacer. Sous chaque perso, règle sa barre et coche sa capacité pour la compter comme si elle était lancée. Les autres effets sous condition (kills, boss, saignement…) sont listés dans les synergies, mais pas comptés dans le DPS.</p>
+
+  <div class="section" id="soutiens">
+    <h3>Persos qui boostent les autres</h3>
+    <p>Ils donnent des bonus à leurs alliés. Pose-les dans la team : leurs boosts sont comptés tout seuls. Pour ceux qui boostent avec leur capacité, coche « Capacité » sous le perso.</p>
+    <div class="soutiens" id="team-soutiens"></div>
+  </div>
+</section>

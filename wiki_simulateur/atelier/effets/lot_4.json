@@ -1,0 +1,507 @@
+[
+ {
+  "n": "Kazuma",
+  "soi_un": {
+   "cc": 10
+  },
+  "soi_vagues": {
+   "cc": 10
+  },
+  "capa": {
+   "declencheur": "aucun",
+   "un": 0,
+   "vagues": 0
+  },
+  "soutien": [
+   {
+    "stat": "cc",
+    "val": 10,
+    "portee": "equipe",
+    "source": "toujours",
+    "un": true,
+    "vagues": true
+   }
+  ],
+  "notes": "Capacité Steal : 50 % de chance de voler un Trait Shard (butin), ne compte pas. Lucky Boost : +5 % de chance de crit à toute l'équipe, 10 % avec la synergie Adventurer's Party (3 persos) ; compté aussi sur lui-même."
+ },
+ {
+  "n": "Ken",
+  "att_un": 0,
+  "att_vagues": 43,
+  "att_crit": true,
+  "notes": "Ricochet : 50 % de chance de rebondir sur l'ennemi le plus proche à 50 % des dégâts (+25). Synergie Tokyo's Hunger (Ghoul) : le ricochet fait saigner 3 ticks de 15 % (+22 en moyenne, un peu moins car l'ennemi meurt parfois avant). Contre un boss seul il n'y a personne pour le ricochet : 0. Les 15 % sont pris sur ses dégâts (pas sur le ricochet réduit), incertain."
+ },
+ {
+  "n": "Ken (Centipede)",
+  "att_un": 240,
+  "att_vagues": 120,
+  "soi_un": {
+   "dmg": 100,
+   "cc": 100,
+   "cd": 50
+  },
+  "soi_vagues": {},
+  "capa": {
+   "declencheur": "recharge",
+   "un": 0,
+   "vagues": 0,
+   "soi": {
+    "dmg": 10,
+    "dur": 10
+   }
+  },
+  "notes": "Contre un boss la Faim monte à 120 (palier 100 + saignement 2 × 120 %). En vagues, −10 de Faim par kill : elle reste vers 20 (saignement 2 × 20 % + coup de zone 40 % sur ~2 ennemis). Capacité : +50 de Faim et +10 % 10 s (synergie Ghoul)."
+ },
+ {
+  "n": "Ken (Investigator)",
+  "att_un": 40,
+  "att_vagues": 90,
+  "att_crit": true,
+  "notes": "Suite de Kagune (3 coups, 125 % au total avec la synergie The Doves) seulement si la cible est ralentie, étourdie ou recule : il ne pose aucun contrôle lui-même, ça dépend de l'équipe. Hypothèse : cible contrôlée ~1/3 du temps contre un boss, ~1/2 en vagues. 3★ : si la suite tue, attaque normale gratuite sur l'ennemi le plus proche (jusqu'à 3 enchaînements), comptée en vagues. Exécute sous 5 % de PV les ennemis qui saignent (boss compris, synergie) : contre un boss = 5 % des PV une fois, presque rien."
+ },
+ {
+  "n": "Kyran",
+  "soi_un": {
+   "dmg": 7,
+   "vit": 2
+  },
+  "soi_vagues": {
+   "dmg": 7,
+   "vit": 2
+  },
+  "notes": "Seulement la synergie Limit Break (Super Warrior), comptée comme pour Gometa : environ 1 fois sur 3 pour lui, soit +50 % dégâts et +15 % vitesse pendant 10 s toutes les 75 s."
+ },
+ {
+  "n": "Levitate",
+  "capa": {
+   "declencheur": "recharge",
+   "un": 150,
+   "vagues": 1200,
+   "crit": true
+  },
+  "ctl": [
+   {
+    "type": "stun",
+    "s": 2,
+    "zone": "carte",
+    "source": "capa",
+    "boss": false
+   }
+  ],
+  "soutien": [
+   {
+    "stat": "ampli",
+    "val": 40,
+    "portee": "equipe",
+    "source": "capa",
+    "dur": 2,
+    "un": false,
+    "vagues": true
+   }
+  ],
+  "notes": "Capacité : soulève tous les ennemis 2 s (étourdis, puis silence 2 s) puis les écrase pour 150 % (125 % + synergie S-Class Hero), sur 8 ennemis en vagues. Le texte ne dit pas si le boss est soulevé. Psychic Binding : +5 % de dégâts subis par ennemi soulevé (8 ennemis = +40 %) pendant les 2 s seulement ; contre un boss seul +5 %, négligeable. Barrière 3★ (renvoie un étourdissement de 2 s si on l'attaque pendant la capacité) : rare, pas comptée."
+ },
+ {
+  "n": "Light",
+  "att_vagues": 7,
+  "att_crit": true,
+  "soi_un": {
+   "cd": 4
+  },
+  "soi_vagues": {
+   "dmg": 70,
+   "vit": 18
+  },
+  "capa": {
+   "declencheur": "recharge",
+   "un": 0,
+   "vagues": 0,
+   "soi": {
+    "dmg": 116,
+    "vit": 30,
+    "dur": 15
+   }
+  },
+  "notes": "Sword of Light 15 s : +30 % vitesse, et avec la synergie Dungeon Experts +15 % dégâts et coups multiples 8 → 15 (lu comme ×15/8 : 1,15 × 1,875 = +116 %, incertain). Le +50 % de dégâts crit ne marche que sur les boss : mis dans soi_un en moyenne (15 s sur 170 s). En vagues chaque kill rallonge l'épée de 3 s (max 30 s) : avec ~1 kill par attaque elle reste ~70 % du temps ; le surplus au-delà des 15 s est dans soi_vagues. Dancing Blade (3★) : coup gratuit sur un boss après un kill, seulement s'il y a un boss sur la carte (rare en vagues, jamais contre un boss seul)."
+ },
+ {
+  "n": "Lord",
+  "soi_un": {
+   "dmg": 100
+  },
+  "soi_vagues": {
+   "dmg": 100
+  },
+  "capa": {
+   "declencheur": "recharge",
+   "un": 4500,
+   "vagues": 4500,
+   "crit": false
+  },
+  "ctl": [
+   {
+    "type": "slow",
+    "force": 5,
+    "s": 0,
+    "zone": "cible",
+    "source": "passif",
+    "uptime": 0.8,
+    "boss": true
+   }
+  ],
+  "soutien": [
+   {
+    "stat": "ampli",
+    "val": 15,
+    "portee": "equipe",
+    "source": "attaques",
+    "uptime": 0.5,
+    "un": true,
+    "vagues": false
+   },
+   {
+    "stat": "ampli",
+    "val": 15,
+    "portee": "equipe",
+    "source": "attaques",
+    "uptime": 0.2,
+    "un": false,
+    "vagues": true
+   }
+  ],
+  "notes": "Supposé niveau 100 (environ 8 000 kills, sauvegardé) : +100 % dégâts (EXP Stat Boost). Capacité au niveau 91-100 : Doom Lord 45 s, 9 coups de 500 % sur sa cible = 4500 % par capacité. Fear (Doom Lord + Despair Aura, boss compris) : −5 % de vitesse et +15 % de dégâts subis, mais seulement à moins de 50 studs de la base (supposé la moitié du temps contre le boss, peu en vagues). Sort du niveau 100 (300 % sur tous + exécute les boss sous 3 %) : une fois par heure avec 10 s sans attaquer, pas compté. Perd 5 niveaux par raid perdu ; changement de type au niveau 50 : neutre."
+ },
+ {
+  "n": "Love",
+  "att_un": 430,
+  "att_vagues": 40,
+  "att_crit": false,
+  "dot_un": 48,
+  "dot_vagues": 80,
+  "capa": {
+   "declencheur": "recharge",
+   "un": 5700,
+   "vagues": 2500,
+   "crit": false
+  },
+  "notes": "Love Bites : avec ~80 % de crit (build max) chaque attaque remplit ~26 % ; à 100 % explosion de +2500 % (25 coups) puis 6 s de pause : environ 1 explosion toutes les 5 attaques contre un boss (≈ +430 % par attaque). En vagues les ennemis meurent avant d'être remplis : surtout sur les Elites. Rake (synergie Viscount of New York, Crossover) : 500 % en grand cône toutes les 10 s + 30 % de Love Bites, seulement quand des ennemis sont à moins de 50 studs de la base (supposé la moitié du temps), mis en dot. Capacité : ~80 chauves-souris (70 + 2 par explosion) × 25 % = 2000 % + ~1,5 explosion contre un boss ; en vagues les chauves-souris se partagent entre les ennemis. Sanguine Retreat (2e bouton) : marche seulement si on l'attaque, pas compté."
+ },
+ {
+  "n": "Mab",
+  "notes": "Ses passifs n'ont aucun chiffre : ils servent seulement à évoluer en Mab (100%). Rien à compter."
+ },
+ {
+  "n": "Mab (100%)",
+  "soi_un": {
+   "cd": 16,
+   "boss": 16,
+   "dmg": 2
+  },
+  "soi_vagues": {
+   "dmg": 18,
+   "vit": 22,
+   "cd": 20
+  },
+  "notes": "Barres d'émotion (3★) : une fois une barre à 100 %, chaque coup donne +1 % (max 25 %). Contre un boss (3 min) : Animosity et Courage pleines en 10 attaques puis montent à +25 % crit dmg / +25 % dégâts aux boss (moyenne ~16) ; Anger (50 attaques) arrive à peine à la fin ; Rejection et Ecstasy demandent des assists/kills : rien. En vagues (partie longue) : Anger, Ecstasy et Animosity finissent à +25 % dégâts / vitesse / crit dmg (moyennes un peu plus basses). Rejection (+1 % Vulnerable par coup) reste minuscule en vagues car l'ennemi meurt vite. Transformation en Mab (???%) quand les 5 barres sont pleines : impossible contre un boss seul, rare en vagues (Courage demande des coups sur des boss) ; forme inconnue, pas comptée."
+ },
+ {
+  "n": "Maturo",
+  "soi_un": {
+   "vit": 5
+  },
+  "soi_vagues": {
+   "vit": 5
+  },
+  "notes": "Seulement la synergie Destined Team (Team 7) : +5 % vitesse d'attaque. Elle parle de 2 clones de l'ombre au lieu de 1, mais son texte ne décrit pas ces clones (dégâts inconnus) : pas comptés."
+ },
+ {
+  "n": "Maturo (Fox)",
+  "soi_un": {
+   "dmg": 10
+  },
+  "soi_vagues": {
+   "dmg": 10
+  },
+  "capa": {
+   "declencheur": "recharge",
+   "un": 188,
+   "vagues": 810,
+   "crit": true
+  },
+  "ctl": [
+   {
+    "type": "stun",
+    "s": 3,
+    "zone": "zone",
+    "source": "capa",
+    "boss": false
+   },
+   {
+    "type": "slow",
+    "force": 15,
+    "s": 2,
+    "zone": "cible",
+    "source": "attaques",
+    "chance": 100,
+    "boss": false
+   }
+  ],
+  "soutien": [
+   {
+    "stat": "ampli",
+    "val": 10,
+    "portee": "magiques",
+    "source": "attaques",
+    "uptime": 1,
+    "un": true,
+    "vagues": false
+   },
+   {
+    "stat": "ampli",
+    "val": 10,
+    "portee": "magiques",
+    "source": "attaques",
+    "uptime": 0.3,
+    "un": false,
+    "vagues": true
+   }
+  ],
+  "notes": "Capacité à 3★ (Destructive Shuriken) : 150 % × 1,25 = 188 % sur la cible et 125 % à tous à 40 studs (supposé ~5 autres ennemis en vagues), étourdit 3 s. Truth Breaker : les ennemis touchés par ses orbes sont Exposed (+10 % de dégâts magiques reçus) ; lui est physique, ça aide les alliés magiques (sur le boss presque tout le temps, en vagues seulement ses cibles). Synergie Team 7 : les orbes ralentissent 2 s (force non donnée, 15 % supposé). Lien Indra & Asura (Tasuke (Susan)) : +10 % dégâts."
+ },
+ {
+  "n": "Maturo (Sage)",
+  "soi_vagues": {
+   "vit": -2,
+   "cc": 2
+  },
+  "capa": {
+   "declencheur": "recharge",
+   "un": 250,
+   "vagues": 250,
+   "crit": false
+  },
+  "notes": "Capacité : 5 clones, chacun a 50 % de ses dégâts en PV et les transforme en dégâts : 250 % par capacité au total. Synergie Team 7 : Sage Mode après 500 s sur le terrain, pendant 120 s (−10 % vitesse, +10 % crit), puis ça recommence : ~20 % du temps en partie longue, jamais dans un combat de boss de 3 min. Presque neutre."
+ },
+ {
+  "n": "Medallion",
+  "capa": {
+   "declencheur": "recharge",
+   "un": 100,
+   "vagues": 800,
+   "crit": true
+  },
+  "notes": "Capacité : 100 % de ses dégâts à tous les ennemis de la carte (8 en vagues). Rien d'autre."
+ },
+ {
+  "n": "Meeku",
+  "soutien": [
+   {
+    "stat": "dmg",
+    "val": 20,
+    "portee": "equipe",
+    "source": "toujours",
+    "un": true,
+    "vagues": true
+   }
+  ],
+  "notes": "Encore : +10 % d'attaque aux alliés, +2 % par étoile en plus ; les étoiles vont de 0★ à 5★ dans le jeu, donc +20 % au maximum (si le jeu comptait jusqu'à 10★ ce serait +28 à 30 %). Un seul exemplaire posé. Famille Virtual Idol (2 persos) : pas de synergie."
+ },
+ {
+  "n": "Michael",
+  "notes": "Aucun passif ni capacité : seulement ses attaques de base (physique)."
+ },
+ {
+  "n": "Mirumu",
+  "capa": {
+   "declencheur": "recharge",
+   "un": 0,
+   "vagues": 0,
+   "soi": {
+    "cc": 20,
+    "dur": 20
+   }
+  },
+  "ctl": [
+   {
+    "type": "slow",
+    "force": 15,
+    "s": 20,
+    "zone": "zone",
+    "source": "capa",
+    "boss": false
+   }
+  ],
+  "soutien": [
+   {
+    "stat": "ampli",
+    "val": 35,
+    "portee": "equipe",
+    "source": "capa",
+    "dur": 20,
+    "un": true,
+    "vagues": true
+   },
+   {
+    "stat": "cc",
+    "val": 20,
+    "portee": "tag:Slime Reincarnation",
+    "source": "capa",
+    "dur": 20,
+    "un": true,
+    "vagues": true
+   }
+  ],
+  "notes": "Capacité : pluie qui ralentit (force non donnée, 15 % supposé) et rend Vulnerable. Comptée avec le lien Absolute Loyalty (Demon) : pluie 20 s, Vulnerable 35 %, +20 % de crit pour les Slime Reincarnation (elle et Demon). Attention : il faut la lancer pendant la Despair Time de Demon, sinon seulement 10 s et 20 %. Ne fait pas de dégâts elle-même."
+ },
+ {
+  "n": "Misona",
+  "notes": "Aucun passif ni capacité : seulement ses attaques de base (magique)."
+ },
+ {
+  "n": "Moon",
+  "capa": {
+   "declencheur": "recharge",
+   "un": 0,
+   "vagues": 0,
+   "sans_attaque": 2
+  },
+  "notes": "Pas de dégâts en plus. Quickhack : elle arrête d'attaquer 1 s par ennemi attaché (1 s contre un boss, ~3 s en vagues) puis recopie le dernier effet posé (Download) sur tous les ennemis attachés : sa valeur dépend des effets de l'équipe, impossible à chiffrer. Synergie Netrunner : bouton pour bloquer l'effet stocké. Lien The Moon (Streetkid (Ts)) : calme son Cyberpsycho une fois par partie, pas de dégâts."
+ },
+ {
+  "n": "Mozzarella",
+  "soi_vagues": {
+   "vit": 5,
+   "cc": 3,
+   "dmg": 2
+  },
+  "capa": {
+   "declencheur": "recharge",
+   "un": 0,
+   "vagues": 2400,
+   "crit": true
+  },
+  "ctl": [
+   {
+    "type": "recul",
+    "s": 6,
+    "zone": "zone",
+    "source": "capa",
+    "boss": false
+   }
+  ],
+  "notes": "Scan 40 s : ses attaques ricochent sur 3 ennemis (−20 % à chaque rebond), +1 rebond par kill/assist (Rotation, max 7, jusqu'à 10 ennemis). En vagues : ~11 attaques pendant le Scan avec +150 à +270 % de rebonds chacune. Contre un boss seul : pas de rebond ni de Rotation, la capacité ne fait rien. Synergie Horse Race Participant (Ball Race) : +3 % vitesse et +2 % crit par Rotation pendant le Scan ; Golden Spin (3★, 7 Rotations) : +10 % de ses dégâts physiques, ignore les résistances, fait reculer 1 s (recharge 5 s, ~6 fois par Scan). Ces bonus sont en moyenne dans soi_vagues (40 s sur 150 s)."
+ },
+ {
+  "n": "Myukei",
+  "soi_un": {
+   "dmg": 50,
+   "cc": 30
+  },
+  "soi_vagues": {
+   "dmg": 10,
+   "cc": 30
+  },
+  "soutien": [
+   {
+    "stat": "ampli",
+    "val": 30,
+    "portee": "physiques",
+    "source": "attaques",
+    "uptime": 0.95,
+    "un": true,
+    "vagues": false
+   },
+   {
+    "stat": "ampli",
+    "val": 30,
+    "portee": "physiques",
+    "source": "attaques",
+    "uptime": 0.3,
+    "un": false,
+    "vagues": true
+   }
+  ],
+  "notes": "Synergie Egoist : +10 % dégâts 10 s par attaque sur le même ennemi, max 50 % : au max contre un boss, ~10 % en vagues (les ennemis meurent vite). Commune à tous les Egoists, comptée seulement sur lui (pas en soutien). Lien Japan's Hope (Prodigy) : +30 % de crit ; avec le build max il crit presque toujours, donc sa cible est Broken (+30 % de dégâts physiques reçus, 10 s) presque tout le temps contre un boss, moins en vagues."
+ },
+ {
+  "n": "Niss",
+  "soi_un": {
+   "dmg": 50
+  },
+  "soi_vagues": {
+   "dmg": 10,
+   "cc": 15
+  },
+  "soutien": [
+   {
+    "stat": "cc",
+    "val": 15,
+    "portee": "equipe",
+    "source": "toujours",
+    "un": false,
+    "vagues": true
+   }
+  ],
+  "notes": "Perfect Assist : +3 % de crit à l'équipe pendant 20 s par assist sur un kill, max 15 % : au max en vagues, rien contre un boss seul (pas de kill). Synergie Egoist : +10 % dégâts par attaque sur le même ennemi (10 s, max 50 %) : 50 contre un boss, ~10 en vagues ; commune à tous les Egoists, comptée seulement sur lui."
+ },
+ {
+  "n": "Nomad",
+  "ctl": [
+   {
+    "type": "stun",
+    "s": 1.5,
+    "zone": "cible",
+    "source": "attaques",
+    "n": 3,
+    "boss": false
+   }
+  ],
+  "soutien": [
+   {
+    "stat": "ampli",
+    "val": 15,
+    "portee": "magiques",
+    "source": "attaques",
+    "uptime": 0.1,
+    "un": true,
+    "vagues": true
+   }
+  ],
+  "notes": "Neural Overload : toutes les 3 attaques sur le même ennemi, étourdit 0,25 s, +0,25 s à chaque fois (max 1,5 s). En vagues l'ennemi meurt souvent avant la 3e attaque : surtout sur les Elites. Le texte ne dit pas si ça marche sur les boss. 3★ : Exposed 15 % pendant l'étourdissement (peu de temps). Après 10 étourdissements il se transforme en Nomad (Capri) un moment : forme inconnue, pas comptée. Synergie Snake Nation Survivor : 2 % de Confusion par étourdissement, négligeable."
+ },
+ {
+  "n": "Paper",
+  "att_un": 40,
+  "att_vagues": 120,
+  "att_crit": false,
+  "notes": "Chaque attaque crée un clone en papier (invocation) qui transforme ses PV en dégâts ; les PV du clone ne sont pas donnés : valeur prudente 40 % d'un coup par clone, mise dans att car il y a un clone par attaque. Synergie Red Clouds (Akatsuki) : l'ennemi touché par un clone explose en zone moyenne (supposé ~2 autres ennemis touchés au même montant en vagues)."
+ },
+ {
+  "n": "Parizel",
+  "soi_un": {
+   "dmg": 140
+  },
+  "soi_vagues": {
+   "dmg": 100
+  },
+  "notes": "Emperor's Ego : +10 % dégâts 25 s par crit, max 100 %. Avec le build max (~80 % de crit, une attaque toutes les ~2-3 s) il reste au max ou presque après ~30 s : ~90 en moyenne. Synergie Egoist : +10 % par attaque sur le même ennemi (max 50 %) : +50 contre un boss, ~+10 en vagues ; commune à tous les Egoists, comptée seulement sur lui."
+ },
+ {
+  "n": "Pasta",
+  "notes": "Aucun passif ni capacité : seulement ses attaques de base (physique)."
+ },
+ {
+  "n": "Pasta (Demon)",
+  "notes": "Aucun passif ni capacité : seulement ses attaques de base (physique)."
+ },
+ {
+  "n": "Pemiel",
+  "capa": {
+   "declencheur": "recharge",
+   "un": 150,
+   "vagues": 700,
+   "crit": true
+  },
+  "notes": "Cero Doble : la force dépend des charges, gagnées quand elle absorbe une attaque ou un debuff qui vise un allié (1 toutes les 3 s max, 10 max à 3★). Valeur prudente contre un boss : 4-6 charges (×1,5, zone moyenne) = 150 %. En vagues, plus d'attaques ennemies : souvent 7+ charges (×2, grande zone) ~700 % au total ; la Reverb posée à 7+ n'est pas détaillée dans son texte, pas comptée. Synergie Hollow's Instinct : rend 2 charges après un tir à 7+. Si les ennemis n'attaquent jamais ses alliés : seulement ×0,75 (75 %)."
+ }
+]

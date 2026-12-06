@@ -1,0 +1,53 @@
+/* ---------- créateur de team ---------- */
+.modes { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; }
+.modes .choix { flex: 1 1 140px; padding: 10px 12px; text-align: left; }
+.team-haut { display: grid; gap: 16px; grid-template-columns: minmax(0, 1fr); margin-bottom: 16px; }
+@media (min-width: 900px) { .team-haut { grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr); align-items: start; } }
+.slots { display: grid; gap: 12px; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); margin-bottom: 12px; }
+.slot { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 12px; display: flex; flex-direction: column; gap: 10px; min-width: 0; }
+.slot.vide-slot { border-style: dashed; }
+.slot-tete { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; gap: 8px; align-items: center; }
+.slot-num { font-family: var(--font-display); font-weight: 700; color: var(--muted); min-width: 1.6em; text-align: center; }
+.slot-fleches { display: inline-flex; gap: 4px; }
+.slot-fleches button { border: 1px solid var(--line); background: var(--surface-2); border-radius: 7px; padding: 4px 8px; cursor: pointer; font-weight: 700; line-height: 1; }
+.slot-fleches button:disabled { opacity: .35; cursor: default; }
+.slot-dps { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); padding: 8px 0; }
+.slot-dps b { font-family: var(--font-display); color: var(--accent); font-size: 1.35rem; font-variant-numeric: tabular-nums; }
+.slot-dps span { color: var(--muted); font-size: .8rem; text-align: right; }
+.slot .grille2 { gap: 8px; }
+.slot label.champ { font-size: .78rem; }
+.slot select { padding: 6px 8px; font-size: .88rem; }
+.recus { display: flex; flex-wrap: wrap; gap: 4px; }
+.recus .chip { white-space: normal; text-align: left; }
+.chip.bon { color: var(--good); border-color: color-mix(in srgb, var(--good) 40%, transparent); background: color-mix(in srgb, var(--good) 8%, transparent); }
+.syn-liste { display: flex; flex-direction: column; gap: 8px; }
+.syn { border: 1px solid var(--line); border-radius: 10px; padding: 10px 12px; font-size: .86rem; display: flex; flex-direction: column; gap: 4px; }
+.syn.on { border-color: color-mix(in srgb, var(--good) 50%, transparent); background: color-mix(in srgb, var(--good) 6%, transparent); }
+.syn b { font-family: var(--font-display); }
+.syn .etat { align-self: flex-start; }
+.grille3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
+@media (max-width: 560px) { .grille3 { grid-template-columns: minmax(0, 1fr); } }
+
+/* ---------- index ---------- */
+.filtres-index { max-width: 420px; margin-bottom: 14px; }
+.rar-groupe { margin-bottom: 22px; display: flex; flex-direction: column; gap: 10px; }
+.rar-groupe h3 { display: flex; gap: 8px; align-items: center; }
+.mini-cartes { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 8px; }
+.mini-carte { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 9px 11px; text-align: left; cursor: pointer; display: flex; flex-direction: column; gap: 4px; min-width: 0; }
+.mini-carte:hover { border-color: var(--select); }
+.mini-carte b { font-family: var(--font-display); font-size: .98rem; }
+.mini-carte .vrai { color: var(--muted); font-size: .76rem; }
+.mini-carte .chips { gap: 4px; }
+.mini-carte .chip { font-size: .68rem; padding: 1px 6px; }
+.familles { display: grid; gap: 12px; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); }
+.famille { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px; display: flex; flex-direction: column; gap: 8px; min-width: 0; }
+.famille .serie { color: var(--muted); font-size: .78rem; text-transform: uppercase; letter-spacing: .06em; font-weight: 700; }
+.famille .chips button { cursor: pointer; background: var(--surface-2); }
+.famille ul { margin: 0; padding-left: 18px; display: flex; flex-direction: column; gap: 4px; font-size: .84rem; }
+
+/* ---------- arbre / prestiges ---------- */
+.noeud-niveaux { font-size: .82rem; }
+.noeud-niveaux table { min-width: 0; font-size: .82rem; }
+.noeud-niveaux td { padding: 3px 8px; border-bottom: 1px solid var(--line); }
+.noeud-dps { color: var(--good); font-weight: 700; font-size: .75rem; }
+.rang-chip { --c: var(--muted); display: inline-flex; font-weight: 700; font-size: .8rem; padding: 2px 9px; border-radius: 999px; color: var(--c); border: 1px solid color-mix(in srgb, var(--c) 50%, transparent); background: color-mix(in srgb, var(--c) 12%, transparent); white-space: nowrap; }

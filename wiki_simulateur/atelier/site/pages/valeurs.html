@@ -1,0 +1,39 @@
+<section id="vue-valeurs" data-vue-page="valeurs">
+  <div class="vue-tete">
+    <h2>Value list</h2>
+    <p>La value list des échanges, faite et tenue à jour par l'équipe de la DAR Value List (communauté du jeu). Elle s'affiche ici en direct depuis leur Google Sheets : quand ils la changent, tu vois tout de suite la nouvelle version.</p>
+  </div>
+
+  <div class="section" id="trade">
+    <h3>Comparateur de trade</h3>
+    <p class="aide">Remplis les deux côtés comme dans le menu de trade du jeu (9 cases chacun) : le site additionne leur valeur dans la value list, en caisses, et te dit qui donne le plus. Clique sur un perso pour choisir sa mutation.</p>
+    <p class="aide" id="trade-etat">Je lis la value list…</p>
+    <div class="trade">
+      <div class="trade-cote">
+        <h4>Tu donnes</h4>
+        <div class="trade-cases" id="trade-moi"></div>
+        <p class="trade-total" id="trade-total-moi"></p>
+      </div>
+      <div class="trade-cote">
+        <h4>Tu reçois</h4>
+        <div class="trade-cases" id="trade-lui"></div>
+        <p class="trade-total" id="trade-total-lui"></p>
+      </div>
+    </div>
+    <div class="trade-verdict" id="trade-verdict" aria-live="polite"></div>
+    <p><button type="button" class="btn" id="trade-vider">Vider le trade</button></p>
+    <div class="trade-choix" id="trade-choix" hidden>
+      <div class="trade-choix-tete"><b id="trade-choix-titre"></b><button type="button" class="btn" id="trade-fermer">Fermer</button></div>
+      <label class="champ">Perso <input type="search" id="trade-cherche" placeholder="Chercher un perso…" autocomplete="off"></label>
+      <div class="trade-liste" id="trade-liste"></div>
+    </div>
+  </div>
+
+  <div class="section">
+    <h3>La value list complète</h3>
+    <div class="valeurs-onglets" id="valeurs-onglets" role="group" aria-label="Onglets de la value list"></div>
+    <p class="aide">Les prix sont en caisses (crate value), pour un perso au maximum (5★, trait rouge et accessoires). La demande compte aussi. « ATOMIZE » : il vaut mieux l'atomiser. « Too New » : trop récent pour avoir un prix. Ce n'est pas exact à 100 % : tout est expliqué dans l'onglet FAQ.</p>
+    <div class="valeurs-cadre"><iframe id="valeurs-feuille" title="DAR Value List" referrerpolicy="no-referrer"></iframe></div>
+    <p class="aide"><a id="valeurs-lien" href="#" target="_blank" rel="noopener noreferrer">Ouvrir la value list dans Google Sheets</a> · Il faut internet pour la voir.</p>
+  </div>
+</section>

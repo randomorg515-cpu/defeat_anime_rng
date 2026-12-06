@@ -1,0 +1,492 @@
+[
+ {
+  "n": "Petal",
+  "vrai": "Byakuya",
+  "rarete": "Exclusive",
+  "type": "Magique",
+  "element": "Wind",
+  "tags": [
+   "Soul Reaper (7 persos dans la famille)"
+  ],
+  "degats": 410000,
+  "spa": 7,
+  "crit": 10,
+  "critDmg": 25,
+  "texte_du_jeu": "[CAPACITÉ] Blossom Cascade (recharge 140 s)\nPetal releases a Petal Cascade on the enemy he's targeting, latching onto every enemy within 50 studs of it.\n\nPetal Cascade:\n- Ticks 40 times for 2% DMG each, over 20s\n- Stays latched onto the enemy unless dispelled or it runs out\n\n[PASSIF] Scatter\nIf Petal's basic attack hits an enemy afflicted by Petal Cascade, a giant sphere of petals explodes around it, ending its Petal Cascade and hitting it and every enemy around it for 100% DMG. (Scatter can set off other Petal Cascade explosions.)\n\nSynergy | Shikai Mastery (Requires 3 Soul Reapers placed)\nPetal Cascade becomes Empowered.\n\nEmpowered Petal Cascade:\n- Ticks 40 times for 5% DMG each, over 20s\n- If the enemy falls under 10% HP, instantly cast Rikujokoro, Stunning it for 1.5s\n- Stays latched onto the enemy unless dispelled or it runs out",
+  "conseil_site": "Sa capacité marque une zone, et ses attaques font exploser les ennemis marqués (100 %).",
+  "note_site": ""
+ },
+ {
+  "n": "Phantom",
+  "vrai": "Joker (Persona 5)",
+  "rarete": "Cosmic",
+  "type": "Magique",
+  "element": "Dark",
+  "tags": [
+   "Crossover (6 persos dans la famille)"
+  ],
+  "degats": 1800000,
+  "spa": 7.5,
+  "crit": 10,
+  "critDmg": 25,
+  "texte_du_jeu": "[CAPACITÉ] All Out Attack (recharge 280 s)\nForces all team members to Fixate on the enemy with the most HP. All allies gain +5% DMG until the target is defeated.\n\nIf the target is defeated, all allies gain +5% Crit DMG (up to 15% per run).\n\n[PASSIF] Nightveil\nPhantom permanently summons Nightveil next to him. Nightveil is its own entity with its own kit, and is Stunned whenever Phantom is.\n\nNightveil:\n- Fixed stats: copies 50% of Phantom's current Cooldown and current DMG\n- Cannot Crit\n- Untargetable\n\nEach of Nightveil's basic attacks is one of:\n\nEiha:\n- 50% of Phantom's DMG (Magical)\n- 10% Chance to apply 5% Exposed for 5s\n\nDream Needle:\n- 50% of Phantom's DMG (Physical)\n- 10% Chance to apply 5% Broken for 5s\n\nSukunda:\n- 85% Chance to Slow by 25% for 10s\n- 15% Chance to Freeze for 2s\n\n[PASSIF] Arcana\nEvery 30s, Phantom pulls one of 12 Arcana (never the same one twice in a row). Only the current Arcana is active.\n\n0 - The Fool: basic attacks build 0.1% Hope. For each 1% Hope, gain +0.5% DMG permanently, up to 100% Hope (+50% DMG). Hope persists across servers.\n\nI - The Magician: basic attacks have a 20% Chance to trigger a Follow-Up basic attack for 25% DMG.\n\nII - The Priestess: basic attacks leave enemies 12% Vulnerable for 15s.\n\nIII - The Empress: basic attacks have a 12% Chance to trigger a Small AOE of 100% DMG.\n\nIV - The Emperor: +15% DMG.\n\nVI - The Lovers: two random Normal-class enemies are Soul-Linked (damage and effects are mirrored between them).\n\nVII - The Chariot: basic attacks pierce through one enemy (20% reduced DMG on the pierce).\n\nVIII - Strength: every third basic attack deals 200% DMG and Stuns for 2s.\n\nIX - The Hermit: every second basic attack Slows by 25% for 15s.\n\nXI - Justice: +25% DMG against enemies above 50% HP. Against enemies below 50% HP, +50% Crit DMG instead.\n\nXX - Judgement: basic attacks apply Burning (3 ticks x 10% DMG) and Bleeding (3 ticks x 10% DMG).\n\nXXI - The World: +50% DMG, +25% ATK Speed, +25% Crit Chance, +25% Crit DMG. Stops Time for 3s once when pulled. Basic attacks Slow by 10% for 15s, Burn (2 ticks x 15% DMG) and Bleed (2 ticks x 15% DMG).\n\nSynergy | With The Stars And Us (Requires 3 Crossover units placed)\nThe two allies adjacent to Phantom gain +5% ATK Speed and +5% Crit Chance.",
+  "conseil_site": "Il invoque Nightveil pour toujours (50 % de ses dégâts, sans crit) qui ralentit, gèle ou affaiblit les ennemis. Toutes les 30 s, il tire une des 12 Arcanes au hasard : +15 % de dégâts, des stuns, des brûlures… ou The World (+50 % de dégâts et le temps s'arrête 3 s). Sa capacité fait viser à toute la team l'ennemi qui a le plus de PV : +5 % de dégâts pour tous jusqu'à sa mort, puis +5 % de dégâts crit (max +15 %).",
+  "note_site": "Événement Crossover Express (jusqu'au 20 décembre 2026) : palier 40 du passe Express premium (avec Seraph, Honored ou Genius), ou 0,5 % de chance dans une Crossover Capsule. C'est le dernier palier. Avec 3 persos Crossover, ses 2 voisins gagnent +5 % de vitesse d'attaque et +5 % de chance crit."
+ },
+ {
+  "n": "Potential",
+  "vrai": "Megumi",
+  "rarete": "Secret",
+  "type": "Physique",
+  "element": "Dark",
+  "tags": [
+   "Jujutsu Sorcerer (7 persos dans la famille)"
+  ],
+  "degats": 399000,
+  "spa": 20,
+  "crit": 10,
+  "critDmg": 25,
+  "texte_du_jeu": "[PASSIF] Big Raga\nPeriodically summons Big Raga that converts its own HP into damage against enemies.\n\nSynergy | Black Flash (Requires 3 Jujutsu Sorcerers placed)\nHave a 30% chance to follow your attack up with a Black Flash, dealing 50% of your damage.",
+  "conseil_site": "Très lent (20 s) : il invoque régulièrement Big Raga, qui fait les dégâts.",
+  "note_site": ""
+ },
+ {
+  "n": "Powder",
+  "vrai": "Jinx",
+  "rarete": "Champion",
+  "type": "Physique",
+  "element": "Fire",
+  "tags": [],
+  "degats": 400000,
+  "spa": 2,
+  "crit": 10,
+  "critDmg": 25,
+  "texte_du_jeu": "[CAPACITÉ] Mega Death Rocket (recharge 110 s)\nPowder fires a huge rocket at the strongest enemy, dealing 250% DMG to it and every enemy within 25 studs. The rocket deals +1% DMG for every 1% HP an enemy is missing (up to +100%).\n\n[PASSIF] Spin Up\nEach attack Powder makes with her minigun grants +5% ATK Speed, stacking up to 6 times (+30%). The stacks are lost if Powder goes 3s without attacking.\n\n[PASSIF] Get Excited!\nWhenever Powder confirms an Elite or Boss-Class Enemy Takedown, she gains +40% ATK Speed for 6s. This timer refreshes on every new Elite or Boss-Class takedown.",
+  "conseil_site": "Mitrailleuse très rapide (2 s) qui accélère encore en tirant. Elle ne fait pas de dégâts sur la durée : DOT inutile.",
+  "note_site": ""
+ },
+ {
+  "n": "President",
+  "vrai": "Funny Valentine",
+  "rarete": "Exclusive",
+  "type": "Magique",
+  "element": "Earth",
+  "tags": [
+   "Ball Race (7 persos dans la famille)"
+  ],
+  "degats": 2100000,
+  "spa": 12,
+  "crit": 10,
+  "critDmg": 25,
+  "texte_du_jeu": "[CAPACITÉ] Love Train (recharge 130 s)\nPresident becomes intangible for 15s, activating Misfortune Redirection.\n\nMisfortune Redirection:\n- Enemy attacks / debuffs targeted on President are redirected onto an enemy as a 2s Stun\n- +10% ATK Speed\n\n[PASSIF] Clone Summon\nPresident's attack summons 3 clones. His attack's damage is split among them as HP, and each one goes after a different enemy.\n\n[PASSIF] Dirty Deeds\nWhenever President attacks, he has a 1% chance to send an enemy to an Alternate Dimension.\n\nAlternate Dimension:\n- Untargetable and gone from the fight for 5s\n- On return, Normal and Elite enemies lose 5% Max HP\n- On return, Boss enemies lose 3% Max HP and become permanently Deteriorated (no regeneration)\n- An enemy can only be sent once\n\n[PASSIF 3★] Done Dirt Cheap\nPresident's clones explode on impact in a medium AOE. (The AOE doesn't roll Dirty Deeds on each enemy - still 1% per attack.)\n\nSynergy | Filthy Acts at a Reasonable Price (Requires 3 Ball Race units placed)\nWhile Love Train is active allies within 1 tile of President on both sides gain +50% Dodge Chance and +20% ATK Speed.",
+  "conseil_site": "Chaque attaque crée 3 clones : plus d'attaques, plus de clones.",
+  "note_site": ""
+ },
+ {
+  "n": "Prodigy",
+  "vrai": "Sae",
+  "rarete": "Divine",
+  "type": "Magique",
+  "element": "Light",
+  "tags": [
+   "Egoist (7 persos dans la famille)"
+  ],
+  "degats": 1260000,
+  "spa": 12,
+  "crit": 10,
+  "critDmg": 25,
+  "texte_du_jeu": "[CAPACITÉ] Prodigies' Flow State (recharge 230 s)\nProdigy enters his Flow State for 20s. During this time, World-Class Midfielder gains additional effects.\n\nWorld-Class Assist:\n- Any ally marked with World-Class Assist gains 25% Dodge Chance while the mark is active\n- For every 50% Crit Chance Prodigy has, pass +1 Ball\n- For every 25% Crit Chance Prodigy has, Prodigy gains +10% ATK Speed\n\nAllies who receive a pass during this time keep their Dodge Chance until they perform a basic attack or dodge, even after Flow State ends.\n\n[PASSIF] World-Class Midfielder\nProdigy doesn't attack enemies. Instead, he chooses a random ally to pass to and marks them with World-Class Assist. The distance between Prodigy and the ally he passes to determines its effects.\n(World-Class Assist only works on basic attacks, and fades once a basic attack is performed. It cannot stack.)\n\nWorld-Class Assist:\n- 1-3 tiles away: +30% DMG to bosses, +30% DOT DMG\n- 4-6 tiles away: +5% Crit Chance, +25% Crit DMG\n- 7-8 tiles away: +25% DMG, +5% ATK Speed for 10s\n\n[PASSIF 3★] Perfect Pass\nProdigy analyzes the field and perfects his passes. World-Class Midfielder unlocks a new effect.\n\nWorld-Class Assist:\n- 9+ tiles away: +50% DMG, +50% Crit Chance, +10% ATK Speed for 10s, +50% DOT DMG\n\nBond | Toxic Brotherhood (Requires Run placed)\nWhen marking Run with World-Class Assist, it gains a unique effect instead.\n\nWorld-Class Assist (Run):\n- +40% DMG\n- Run's basic attack pierces through all enemies\n- Run's basic attack applies 30% Slow for 10s\n\nBond | Japan's Hope (Requires Myukei placed)\nWhen marking Myukei with World-Class Assist, it gains a unique effect instead.\n\nWorld-Class Assist (Myukei):\n- +70,000% DMG\n- +125,000% DMG against bosses\n- +10% Crit Chance",
+  "conseil_site": "Il n'attaque pas : il passe la balle à ses alliés. Chaque 50 % de Crit Chance donne +1 balle. Ses dégâts ne comptent pas.",
+  "note_site": "Avec Joe (Act 3) à côté (+15 % de crit), il peut passer les 50 %."
+ },
+ {
+  "n": "Qiora",
+  "vrai": "Ulquiorra",
+  "rarete": "Secret",
+  "type": "Magique",
+  "element": "Dark",
+  "tags": [
+   "Hollow (5 persos dans la famille)"
+  ],
+  "degats": 100800,
+  "spa": 4,
+  "crit": 10,
+  "critDmg": 25,
+  "texte_du_jeu": "[CAPACITÉ] Segunda Etapa (recharge 180 s)\nTransforms for 30 seconds: this throw and every normal attack land for 125% of his usual damage.",
+  "conseil_site": "Il se transforme et lance une attaque plus forte.",
+  "note_site": ""
+ },
+ {
+  "n": "Queen",
+  "vrai": "Erza",
+  "rarete": "Uncommon",
+  "type": "Physique",
+  "element": "Ice",
+  "tags": [
+   "Fairy Tail (3 persos dans la famille)"
+  ],
+  "degats": 1200,
+  "spa": 4,
+  "crit": 10,
+  "critDmg": 25,
+  "texte_du_jeu": "Synergy | Tail Guild (Requires 3 Fairy Tail units placed)\nQueen's attacks apply 2 ticks of Bleed, dealing 10% DMG each.",
+  "conseil_site": "Pas de capacité active ni de passif spécial sur le Trello : tout passe par ses attaques de base.",
+  "note_site": ""
+ },
+ {
+  "n": "Rabbit",
+  "vrai": "Touka",
+  "rarete": "Mythic",
+  "type": "Physique",
+  "element": "Fire",
+  "tags": [
+   "Ghoul (4 persos dans la famille)"
+  ],
+  "degats": 26000,
+  "spa": 4,
+  "crit": 10,
+  "critDmg": 25,
+  "texte_du_jeu": "Synergy | Tokyo's Hunger (Requires 3 Ghoul units placed)\nRabbit's kagune fires twice as many shards.",
+  "conseil_site": "Pas de capacité active ni de passif spécial sur le Trello : tout passe par ses attaques de base. Avec 3 Ghouls, elle tire deux fois plus d'éclats.",
+  "note_site": ""
+ },
+ {
+  "n": "Radama",
+  "vrai": "Madara",
+  "rarete": "Limited",
+  "type": "Physique",
+  "element": "Fire",
+  "tags": [
+   "Cursed Clan (5 persos dans la famille)"
+  ],
+  "degats": 1075000,
+  "spa": 4.3,
+  "crit": 10,
+  "critDmg": 25,
+  "texte_du_jeu": "[CAPACITÉ] Meteor (recharge 200 s)\nCalls down a massive meteor on the middle of the lane, hitting every enemy in the base for 2x his normal attack damage and applying Burn for 3 ticks, each dealing 30% of his Damage stat.\n\n[PASSIF] Battle Lust\nWhenever Radama secures a takedown, gain 3 Bloodlust (cap 50, resets if he goes 10s without a takedown). At 25 Bloodlust: +10% Damage, +10% Crit Rate. At 50 Bloodlust: basic attacks apply Burn for 2 ticks dealing 30% of his Damage stat; he can no longer gain Bloodlust until it resets to 0 after 60 seconds.\n\n[PASSIF 3★] Battle Master\nBattle Lust now grants 5 Bloodlust per takedown, and its no-takedown reset window is extended to 15 seconds.\n\nSynergy | Catastrophe (Requires 3 Cursed Clan units placed)\nRadama's ability is casted again after a 1 second delay.\n\n[PASSIF] Perfect Susan\nWhenever an enemy is within 50 studs, Susanoo slams it for 200% of his Damage stat (5 second cooldown).",
+  "conseil_site": "Sa météorite fait 2× et brûle (3 × 30 %). Les kills montent sa Bloodlust (+dégâts, +crit).",
+  "note_site": ""
+ },
+ {
+  "n": "Raijin",
+  "vrai": "Kashimo",
+  "rarete": "Divine",
+  "type": "Magique",
+  "element": "Wind",
+  "tags": [
+   "Jujutsu Sorcerer (7 persos dans la famille)"
+  ],
+  "degats": 272000,
+  "spa": 3.2,
+  "crit": 10,
+  "critDmg": 25,
+  "texte_du_jeu": "[CAPACITÉ] Raijin (recharge 100 s)\nFor 15 seconds, gain +40% Attack Speed and +40% Damage.\n\nSynergy | Black Flash (Requires 3 Jujutsu Sorcerers placed)\nHave a 30% chance to follow your attack up with a Black Flash, dealing 50% of your damage.",
+  "conseil_site": "Sa capacité (aura violette) booste sa vitesse et ses dégâts.",
+  "note_site": ""
+ },
+ {
+  "n": "Rio",
+  "vrai": "Dio",
+  "rarete": "Cosmic",
+  "type": "Magique",
+  "element": "Dark",
+  "tags": [
+   "Brando (4 persos dans la famille)",
+   "Time Stand User (5 persos dans la famille)"
+  ],
+  "degats": 1075000,
+  "spa": 5,
+  "crit": 10,
+  "critDmg": 25,
+  "texte_du_jeu": "[CAPACITÉ] Za Warudo (recharge 7 s)\nCan only be activated while a Time Stop is active. Switches Rio to Stand Form until the current Time Stop is over.\n\nStand Form:\n- Basic attacks have a 90% chance to be a Kick Barrage, dealing +10% DMG over 3 hits.\n- Basic attacks have a 10% chance to be Road Roller, dealing 200% DMG within a massive AOE in the center of the map (once per Za Warudo).\n\n[PASSIF] Vampiric Blood\nBasic attacks have a 25% chance to leave Vampiric Blood on the enemy for 10s. Enemies marked with Vampiric Blood have their regen cut by 33%, and re-summon as a Vampire if they die with it applied.\n\nVampires:\n- 1 HP\n- Attacking a non-Bleeding enemy Freezes it for 1s\n- Attacking a Bleeding enemy Freezes it for 3s and marks it with Vampiric Blood\n\n[PASSIF 3★] Time Stop Mastery\nWhen activating Za Warudo, extend the current Time Stop by 5s.\n\nSynergy | Joestar Hater (Requires 3 Brando units placed)\nZa Warudo becomes Empowered (10s cooldown).\n\nStand Form:\n- Basic attacks have a 75% chance to be a Kick Barrage, dealing +25% DMG over 6 hits.\n- Basic attacks have a 25% chance to be Road Roller, dealing 400% DMG within a map wide AOE (twice per Za Warudo).\n- Basic attacks follow up with a barrage of knives, leaving the enemy Bleeding for 10 ticks, each dealing 5% DMG.",
+  "conseil_site": "Forme Stand pendant les arrêts du temps ; à 3★ son Za Warudo allonge l'arrêt de 5 s.",
+  "note_site": ""
+ },
+ {
+  "n": "Rio (Heaven)",
+  "vrai": "Dio (Over Heaven)",
+  "rarete": "Limited",
+  "type": "Magique",
+  "element": "Light",
+  "tags": [
+   "Brando (4 persos dans la famille)",
+   "Time Stand User (5 persos dans la famille)"
+  ],
+  "degats": 1080000,
+  "spa": 6,
+  "crit": 10,
+  "critDmg": 25,
+  "texte_du_jeu": "[CAPACITÉ] The World, Over Heaven (recharge 504 s)\nRio (Heaven) stops time for 3.6 seconds, applying Heaven's Time Stop to the battlefield.\n\nHeaven's Time Stop (14.36 seconds):\n- All enemies have Overwrite applied onto them (enemies that already have it are unaffected)\n- All allies gain +14% ATK Speed, +14% Crit Chance and +14% Crit Damage\n- All allies gain +36% DMG\n- All enemies are 14% Vulnerable\n- All boss enemies walk backwards for 3.6s once Heaven's Time Stop is finished\n\nOverwrite applied by this ability that never transforms is lost when Heaven's Time Stop ends.\n\n[PASSIF] Overwrite\nAttacking an enemy applies Overwrite onto them.\n\nWhen a Magical ally hits an enemy with Overwrite, it randomly turns into 1 of 2 effects:\n- 14 ticks of Burn for 14% DMG each\n- 14 ticks of Bleed for 14% DMG each\n\nWhen a Physical ally hits an enemy with Overwrite, it randomly turns into 1 of 2 effects:\n- Critically Vulnerable: takes +36% Crit DMG for 36s\n- 3.6s of Stun\n\nOverwrite can only be applied again once the previous effect is fully done, and the same effect is never applied twice in a row. Rio (Heaven) himself cannot transform Overwrite.\n\n[PASSIF] Rewrite\nWhenever an enemy's Overwrite turns into an effect, Rio (Heaven) gains 1 Rewrite stack (cap 10). At 10 stacks, his next attack on a boss applies Heavenly Cripple.\n\nHeavenly Cripple:\n- The next Physical ally's hit is a guaranteed Crit\n- The next Magical ally's hit makes the enemy take 1.4x DOT DMG for 3.6s\n\n[PASSIF 3★] Heaven's Authority\nOverwrite applies another effect on top of the one it already applies.\n\nMagical ally - 1 of 3:\n- +14% DMG & +14% ATK Speed to all Magical allies for 14s\n- Hemorrhage, permanently (1.5x Bleed DMG)\n- Cauterize, permanently (1.5x Burn DMG)\n\nPhysical ally - 1 of 3:\n- +14% DMG & +14% ATK Speed to all Physical allies for 14s\n- +36% Crit Chance & +36% Crit DMG for 36s\n- 36% Slow for 36s\n\nSynergy | Manipulator of Fate (Requires 3 Time Stand User units placed)\nWhen an enemy comes closer than 36 studs to Rio (Heaven), instantly Time Stop the battlefield for 3.6s and deal 140% DMG to that enemy. (1436s global cooldown)",
+  "conseil_site": "Arrêt du temps de 3,6 s et effets Overwrite ; spécialiste des boss.",
+  "note_site": ""
+ },
+ {
+  "n": "Run",
+  "vrai": "Rin",
+  "rarete": "Cosmic",
+  "type": "Physique",
+  "element": "Dark",
+  "tags": [
+   "Egoist (7 persos dans la famille)"
+  ],
+  "degats": 1800000,
+  "spa": 10,
+  "crit": 10,
+  "critDmg": 25,
+  "texte_du_jeu": "[CAPACITÉ] Predator Eye (recharge 50 s)\nRun activates his Predator Eye for 10s.\n\nPredator Eye:\n- +50% Crit Chance against Slowed, Stunned, Walking Backwards or Time Stopped enemies\n- +100% Crit DMG against Slowed, Stunned, Walking Backwards or Time Stopped enemies\n\n[PASSIF] Destroyer Flow\nWhen Run has Egoist allies within 1 tile of him on both sides, Run awakens Destroyer Mode.\n\nDestroyer Mode:\n- +20% DMG\n- +10% Crit DMG\n\n[PASSIF 3★] Occular Exploitation\nRun's Predator Eye lasts until he secures a Takedown.\n\nSynergy | Egoist (Requires 3 Egoists placed)\nFor every Egoist on the field Run gains +5% DMG and +10% Crit DMG.\n\nBond | Toxic Brotherhood (Requires Prodigy placed)\nWhenever Prodigy performs an Assist with an Egoist ally, Run gains +1% DMG permanently (cap 15%).",
+  "conseil_site": "Predator Eye : +50 % de crit sur les ennemis ralentis ou étourdis. Jeu de crits, avec des Egoist à côté de lui.",
+  "note_site": ""
+ },
+ {
+  "n": "Salamander",
+  "vrai": "Natsu",
+  "rarete": "Rare",
+  "type": "Magique",
+  "element": "Fire",
+  "tags": [
+   "Fairy Tail (3 persos dans la famille)"
+  ],
+  "degats": 2870,
+  "spa": 3.5,
+  "crit": 10,
+  "critDmg": 25,
+  "texte_du_jeu": "Synergy | Tail Guild (Requires 3 Fairy Tail units placed)\nSalamander's attacks apply 2 ticks of Burn, dealing 33% DMG each.",
+  "conseil_site": "Pas de capacité active ni de passif spécial sur le Trello : tout passe par ses attaques de base.",
+  "note_site": ""
+ },
+ {
+  "n": "Sensei",
+  "vrai": "Kakashi",
+  "rarete": "Mythic",
+  "type": "Magique",
+  "element": "Earth",
+  "tags": [
+   "Team 7 (7 persos dans la famille)"
+  ],
+  "degats": 30000,
+  "spa": 4,
+  "crit": 10,
+  "critDmg": 25,
+  "texte_du_jeu": "Synergy | Destined Team (Requires 3 Team 7 units placed)\n-20% SPA.",
+  "conseil_site": "Pas de capacité active ni de passif spécial sur le Trello : tout passe par ses attaques de base.",
+  "note_site": ""
+ },
+ {
+  "n": "Shaman",
+  "vrai": "Tusk",
+  "rarete": "Divine",
+  "type": "Magique",
+  "element": "Wind",
+  "tags": [
+   "Monarch Servant (3 persos dans la famille)"
+  ],
+  "degats": 1100000,
+  "spa": 10,
+  "crit": 10,
+  "critDmg": 25,
+  "texte_du_jeu": "[CAPACITÉ] Shaman Empowerment (recharge 180 s)\nShaman rises up and channels a spell, casting Shadow Empowerment on all summons currently on the field.\n\nSummons a High Orc for 45s with 300% of Shaman's DPS (it is not counted as a Shadow).\n\nShadow Empowerment:\n- All allied summons gain +20% ATK Speed\n- All allied summons gain +25% Movement Speed\n\n[PASSIF] Shadow Mage\nEvery third attack Shaman performs leaves hit enemies 10% Vulnerable for 10s.\n\nSynergy | Shadow Army (Requires 3 Monarch Servant units placed)\nShaman's attacks apply 3 stacks of Spirit Burn to hit enemies, each dealing 10% DMG.\n\nSpirit Burn is a damage over time effect - Burn buffs apply to it.\n\nBond | My Liege (Requires Junwo (Monarch) placed)\nJunwo's Shadows gain +25% HP.",
+  "conseil_site": "Sa capacité renforce toutes les invocations ; une attaque sur 3 rend les ennemis vulnérables.",
+  "note_site": ""
+ },
+ {
+  "n": "Shark",
+  "vrai": "Kisame",
+  "rarete": "Divine",
+  "type": "Physique",
+  "element": "Ice",
+  "tags": [
+   "Akatsuki (6 persos dans la famille)"
+  ],
+  "degats": 800000,
+  "spa": 8,
+  "crit": 10,
+  "critDmg": 25,
+  "texte_du_jeu": "[CAPACITÉ] Water Prison Technique (recharge 60 s)\nShark closes up all of the Water Jutsu Pools and forms them into Water Prisons for 5s.\n\nWhile trapped in Water Prison:\n- 100% Slowed\n- +50% Critically Vulnerable\n\n[PASSIF] Water Release\nEvery 15s, Shark spawns 2 Water Jutsu Pools around the battlefield in random locations. Once the 15s are up, Shark disperses the previous Water Jutsu Pools and spawns 2 new ones in random locations.\n\nWhile standing in Water Jutsu Pool:\n- 25% Slow\n- 10% Critically Vulnerable\n\n[PASSIF 3★] Rogue Hidden Mist Shinobi\nShark now spawns 3 Water Jutsu Pools instead of 2.\n\nSynergy | Red Clouds (Requires 3 Akatsuki units placed)\nAll Akatsuki units, including Shark, are granted +30% Crit Chance when attacking an enemy currently standing in a Water Jutsu Pool, or trapped in a Water Prison.",
+  "conseil_site": "Contrôle : ses prisons d'eau bloquent les ennemis 5 s.",
+  "note_site": ""
+ },
+ {
+  "n": "Sheenka",
+  "vrai": "Shinra",
+  "rarete": "Epic",
+  "type": "Magique",
+  "element": "Fire",
+  "tags": [],
+  "degats": 4032,
+  "spa": 4,
+  "crit": 10,
+  "critDmg": 25,
+  "texte_du_jeu": "CATEGORY: MAGICAL",
+  "conseil_site": "Pas de capacité active ni de passif spécial sur le Trello : tout passe par ses attaques de base.",
+  "note_site": ""
+ },
+ {
+  "n": "Slayer",
+  "vrai": "Guts",
+  "rarete": "Secret",
+  "type": "Physique",
+  "element": "Earth",
+  "tags": [],
+  "degats": 248000,
+  "spa": 4,
+  "crit": 10,
+  "critDmg": 25,
+  "texte_du_jeu": "[PASSIF] Arm Cannon Gunpowder\nSlayer's basic attack has a 50% chance to be a flamethrower. This attack doesn't do impact damage. Instead, deal 3 ticks of Burn for 33% DMG each.\n\n[PASSIF] Arm Cannon Crossbow\nSlayer's basic attack has a 50% chance to be a crossbow shot. This attack does impact damage, pierces through 1 enemy, and deals 3 ticks of Bleed for 10% DMG each to enemies.",
+  "conseil_site": "Une attaque sur deux brûle (3 × 33 %), l'autre fait saigner (3 × 10 %) : DOT très rentable.",
+  "note_site": "Équiper le set Berserker complet le fait évoluer pour toujours en Slayer (Berserk) : les 2 pièces restent bloquées sur lui."
+ },
+ {
+  "n": "Slayer (Berserk)",
+  "vrai": "Guts (Berserk)",
+  "rarete": "Cosmic",
+  "type": "Physique",
+  "element": "Fire",
+  "tags": [],
+  "degats": 1620000,
+  "spa": 6,
+  "crit": 0,
+  "critDmg": 25,
+  "texte_du_jeu": "[CAPACITÉ] Outrage (recharge 150 s)\nUnleashes all of his Rage and attacks the entire map with his sword and arm cannon, then resets Rage to 0. Stronger the more Rage he has.\n\nAt 0 Rage: 100% DMG to all enemies.\n\nAt 50 Rage: 150% DMG to all enemies, 3 ticks of Burn and 3 ticks of Bleed for 25% DMG each.\n\nAt 100 Rage: 200% DMG to all enemies, 4 ticks of Burn and 4 ticks of Bleed for 50% DMG each, and Hemorrhage on all Boss enemies.\n\n[PASSIF] Sword Slam\nHis attacks slam the ground: the hit's damage is split among the target and every enemy within 15 studs of it.\n\n[PASSIF] Berserker\nPerforming an attack, assisting in a takedown, or confirming a takedown adds 1 Rage to Slayer (Berserk)'s meter (cap 100).\n\n[PASSIF 3★] Wrathful Armor\nEnemies within 50 studs of Slayer (Berserk) take 10% more Physical damage.",
+  "conseil_site": "Le set Berserker est verrouillé sur lui. Il ne peut pas critiquer : jamais de Crit Chance ni de Crit Damage.",
+  "note_site": ""
+ },
+ {
+  "n": "Snake",
+  "vrai": "Obanai",
+  "rarete": "Divine",
+  "type": "Magique",
+  "element": "Ice",
+  "tags": [
+   "Slayer (12 persos dans la famille)",
+   "Hashira (7 persos dans la famille)",
+   "Hunter Mark (6 persos dans la famille)"
+  ],
+  "degats": 1170000,
+  "spa": 9,
+  "crit": 10,
+  "critDmg": 25,
+  "texte_du_jeu": "[CAPACITÉ] Third Form: Coil Choke (recharge 70 s)\nSnake weaves around an enemy and forms a Snake Coil around them.\n\nSnake Coil:\n- Single target\n- Freezes the enemy for 5s\n- Any damage done to the enemy during this time is applied when the Freeze is lifted\n\n[PASSIF] Slayer Mark\nWhen Snake has combined for a total of 100 takedowns / assists, transform temporarily into Snake (Marked).\n\n[PASSIF 3★] Kaburamaru\nEach time Snake strikes an enemy, his snake Kaburamaru analyzes them and grants Snake +10% Crit Chance against that enemy. This resets upon attacking a new enemy, or being attacked.\n\nSynergy | The Pillars (Requires 3 Hashira units placed)\nSnake Coil gains additional effects.\n\nSnake Coil:\n- Tiny AOE around the target\n- 100% DMG",
+  "conseil_site": "Sa capacité gèle un ennemi 5 s : tous les dégâts reçus pendant le gel tombent d'un coup à la fin. Après 100 kills ou assists, il devient Snake (Marked) pendant 75 s.",
+  "note_site": "À 3★, son serpent lui donne +10 % de chance crit contre l'ennemi qu'il frappe : mise sur les crits."
+ },
+ {
+  "n": "Snake (Marked)",
+  "vrai": "Obanai",
+  "rarete": "Divine",
+  "type": "Magique",
+  "element": "Ice",
+  "tags": [
+   "Slayer (12 persos dans la famille)",
+   "Hashira (7 persos dans la famille)",
+   "Hunter Mark (6 persos dans la famille)"
+  ],
+  "degats": 570000,
+  "spa": 6,
+  "crit": 10,
+  "critDmg": 25,
+  "texte_du_jeu": "[CAPACITÉ] Bright Red Nichirin (recharge 170 s)\nSnake (Marked)'s sword glows bright red, gaining new effects for a short period of time.\n\nBright Red Nichirin:\n- Lasts for 50s\n- Attacks ignore Resistances, Debuffs, and Shields\n- Attacks apply Deteriorate until Bright Red Nichirin fades\n\n[PASSIF] Marked\nSnake (Marked) focuses in and activates his Slayer Mark.\n\nSlayer Mark:\n- Lasts for 75s, then reverts back to Snake\n- +20% DMG\n- +20% Crit Chance\n- +20% Crit DMG\n\n[PASSIF] Snake Master\nAttacks against enemies under 50% HP guarantee a Follow Up that deals 25% DMG.\n\nSynergy | The Pillars (Requires 3 Hashira units placed)\nIf Snake lands a Critical Hit, the ally to his left's next attack is also guaranteed to be a Critical Hit.",
+  "conseil_site": "Forme temporaire de Snake : 75 s avec +20 % de dégâts, +20 % de chance crit et +20 % de dégâts crit. Sa capacité fait ignorer les résistances, les debuffs et les boucliers pendant 50 s.",
+  "note_site": "Tu ne peux pas l'avoir tout seul : Snake se transforme après 100 kills ou assists. Il garde l'équipement de Snake."
+ },
+ {
+  "n": "Sonje",
+  "vrai": "Sanji",
+  "rarete": "Common",
+  "type": "Physique",
+  "element": "Fire",
+  "tags": [],
+  "degats": 458.5,
+  "spa": 3.5,
+  "crit": 10,
+  "critDmg": 25,
+  "texte_du_jeu": "CATEGORY: PHYSICAL",
+  "conseil_site": "Pas de capacité active ni de passif spécial sur le Trello : tout passe par ses attaques de base.",
+  "note_site": ""
+ },
+ {
+  "n": "Sound",
+  "vrai": "Uzui",
+  "rarete": "Limited",
+  "type": "Physique",
+  "element": "Earth",
+  "tags": [
+   "Slayer (12 persos dans la famille)",
+   "Hashira (7 persos dans la famille)"
+  ],
+  "degats": 1925000,
+  "spa": 7,
+  "crit": 10,
+  "critDmg": 25,
+  "texte_du_jeu": "[CAPACITÉ] String Performance (recharge 215 s)\nSound rushes between enemies, spinning his blades and causing giant explosions that deal damage and stun enemies along the way.\n\nString Performance:\n- Targets 10 enemies\n- Each hit is Single Target\n- After the first hit, targets enemies Sound has not hit yet. If there are no unique targets left, continues the performance with existing enemies. If there is only 1 enemy left, ends the performance after hitting them\n- Starts at 50% DMG, and for each enemy hit adds +10% DMG to the next hit\n- Each hit Stuns for 2s\n\n[PASSIF] Musical Score Technique\nEvery 30s, 5 Music Notes appear above 5 random enemies on the field for 20s. If Sound successfully lands hits on all of them before they die or the notes disappear, gain 1 Score (cap 10). String Performance can't hit these notes.\n\nFor each Score:\n- +1% ATK Speed\n- +1 target to String Performance\n- Chain your basic attack to an extra enemy, dealing 10% less damage each Chained Attack\n\n[PASSIF 3★] Sound Hashira\nWhenever Sound attacks an enemy with a Music Note, apply Reverb onto them.\n\nReverb: enemies with this take +25% DMG from the next attack (allies' attacks included).\n\nSynergy | The Pillars (Requires 3 Hashira units placed)\nEnemies struck by String Performance become 5% Vulnerable until String Performance ends (not stackable).",
+  "conseil_site": "Sa capacité enchaîne 10 ennemis ou plus et étourdit chacun 2 s ; chaque coup fait +10 % de plus que le précédent. Toutes les 30 s, 5 notes de musique apparaissent : touche-les toutes pour gagner 1 Score (max 10), qui donne une cible en plus, +1 % de vitesse d'attaque et une attaque en chaîne.",
+  "note_site": "Boutique de l'événement Slayer : 10 000 Slayer Coins."
+ },
+ {
+  "n": "Speed",
+  "vrai": "Sonic",
+  "rarete": "Secret",
+  "type": "Physique",
+  "element": "Wind",
+  "tags": [
+   "Villain Association (5 persos dans la famille)"
+  ],
+  "degats": 248000,
+  "spa": 4,
+  "crit": 10,
+  "critDmg": 25,
+  "texte_du_jeu": "[CAPACITÉ] Ten Shadows Burial (recharge 30 s)\nSpeed readies his blade and creates afterimages all around the battlefield. Speed hits every targetable enemy on the field for a divided amount of 100% DMG.\n\n(e.g. hits 10 enemies for 10% each, or 20 enemies for 5% each)\n\nSynergy | Demon Level Threat (Requires 3 Villain Association units placed)\nSpeed gains +25% Dodge Chance as well as +20% Crit Chance.",
+  "conseil_site": "Sa capacité frappe tous les ennemis de la map (100 % répartis).",
+  "note_site": ""
+ },
+ {
+  "n": "Stack",
+  "vrai": "Starrk",
+  "rarete": "Cosmic",
+  "type": "Physique",
+  "element": "Ice",
+  "tags": [
+   "Hollow (5 persos dans la famille)"
+  ],
+  "degats": 1100000,
+  "spa": 5,
+  "crit": 10,
+  "critDmg": 25,
+  "texte_du_jeu": "[CAPACITÉ] Cero (recharge 180 s)\nFires a massive laser blast, dealing 100% of his Damage stat to every enemy on the map.\n\nSynergy | Hollow's Instinct (Requires 3 Hollow units placed)\nStack's basic attacks now Pierce through 3 enemies, dealing 50% DMG past the first hit enemy.",
+  "conseil_site": "Sa capacité : un laser sur toute la map.",
+  "note_site": ""
+ },
+ {
+  "n": "Star",
+  "vrai": "Stark",
+  "rarete": "Secret",
+  "type": "Physique",
+  "element": "Earth",
+  "tags": [
+   "Elf Journey (4 persos dans la famille)"
+  ],
+  "degats": 300000,
+  "spa": 5,
+  "crit": 10,
+  "critDmg": 25,
+  "texte_du_jeu": "Synergy | 10 Year Journey (Requires 3 Elf Journey units placed)\nBasic attacks stun for 1 second (3s cooldown).",
+  "conseil_site": "Pas de capacité active ni de passif spécial sur le Trello : tout passe par ses attaques de base. Avec 3 Elf Journey, ses attaques étourdissent 1 s.",
+  "note_site": ""
+ },
+ {
+  "n": "Streetkid",
+  "vrai": "David",
+  "rarete": "Secret",
+  "type": "Physique",
+  "element": "Wind",
+  "tags": [
+   "Choom (6 persos dans la famille)"
+  ],
+  "degats": 378000,
+  "spa": 6,
+  "crit": 10,
+  "critDmg": 25,
+  "texte_du_jeu": "Synergy | Rookie Edgerunner (Requires 3 Choom units placed)\nStreetkid will Follow-Up with another basic attack after every third basic attack. This Follow-Up has +30% Crit Chance.",
+  "conseil_site": "Pas de capacité active ni de passif spécial sur le Trello : tout passe par ses attaques de base. Avec 3 Choom, une attaque sur 3 est doublée.",
+  "note_site": ""
+ }
+]

@@ -1,0 +1,132 @@
+<section id="vue-simulateur" data-vue-page="simulateur">
+  <div class="vue-tete">
+    <h2>Simulateur de build</h2>
+    <p>Choisis un perso, puis donne-lui ses étoiles, sa mutation, son trait et ses accessoires. Le DPS se met à jour tout de suite. Les chiffres des traits, des mutations et des accessoires viennent de la base de données du jeu.</p>
+  </div>
+  <div class="sim">
+    <div class="zone-perso colonne">
+      <div class="panneau">
+        <div class="chercheur">
+          <label class="champ" for="cherche-perso">Perso à tester
+            <input id="cherche-perso" type="search" placeholder="Tape un nom : Asura, Ken, Mab…" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="liste-perso">
+          </label>
+          <div class="liste-choix" id="liste-perso" role="listbox"></div>
+        </div>
+        <div id="fiche-perso" class="colonne"></div>
+      </div>
+    </div>
+
+    <div class="zone-build colonne">
+      <div class="panneau">
+        <h3>Étoiles <span class="aide" id="aide-etoiles"></span></h3>
+        <div class="segments" id="choix-etoiles" role="group" aria-label="Étoiles"></div>
+        <details class="pli prix-etoiles" id="prix-etoiles"><summary>ⓘ Prix des étoiles : doublons et Star Shards</summary><div class="contenu" id="prix-etoiles-corps"></div></details>
+      </div>
+      <div class="panneau">
+        <h3>Mutation</h3>
+        <div class="mutations" id="choix-mutation" role="group" aria-label="Mutation"></div>
+        <p class="aide" id="aide-mutation"></p>
+      </div>
+      <div class="panneau">
+        <h3>Trait</h3>
+        <label class="champ" for="choix-trait">Trait du perso
+          <select id="choix-trait"></select>
+        </label>
+        <p class="aide" id="aide-trait"></p>
+      </div>
+      <div class="panneau">
+        <h3>Accessoires</h3>
+        <div id="piece-haut"></div>
+        <div id="piece-bas"></div>
+        <div id="bonus-set" class="bonus-set"></div>
+        <div id="piece-special"></div>
+      </div>
+      <div class="panneau" id="panneau-boosts">
+        <h3>Boosts en combat</h3>
+        <p class="aide">Ce qui change pendant un combat : la barre du perso, sa capacité, sa forme, et les boosts des autres persos. Le DPS se met à jour tout seul. Le « DPS max » des classements ne les compte pas.</p>
+        <div id="boosts-perso" class="opts"></div>
+        <details class="pli" id="pli-soutiens">
+          <summary>Boosts des autres persos <span class="aide" id="nb-soutiens"></span></summary>
+          <div class="contenu"><p class="aide">Coche les persos posés avec lui. Pour une capacité, coche-la comme si elle était lancée.</p><div id="boosts-soutiens" class="opts"></div></div>
+        </details>
+        <ul class="liste-courte aide" id="boosts-comptes"></ul>
+      </div>
+      <div class="panneau">
+        <details class="pli" id="pli-creatif">
+          <summary>Mode créatif : tes propres bonus</summary>
+          <div class="contenu">
+            <p class="aide">Ajoute des bonus qui n'existent pas encore dans le simulateur (un buff, un passif, une nouvelle mise à jour…). Laisse à 0 pour rester comme le vrai jeu.</p>
+            <div class="grille4">
+              <label class="champ" for="libre-dmg">Dégâts +%<input id="libre-dmg" type="number" step="1" value="0"></label>
+              <label class="champ" for="libre-spd">Vitesse +%<input id="libre-spd" type="number" step="1" value="0"></label>
+              <label class="champ" for="libre-cc">Chance crit +%<input id="libre-cc" type="number" step="1" value="0"></label>
+              <label class="champ" for="libre-cd">Dégâts crit +%<input id="libre-cd" type="number" step="1" value="0"></label>
+            </div>
+            <p class="aide">Changer les stats de base du perso (si le jeu a changé ses chiffres) :</p>
+            <div class="grille2">
+              <label class="champ" for="base-dmg">Dégâts de base (ex : 1.7M)<input id="base-dmg" type="text" placeholder="du jeu"></label>
+              <label class="champ" for="base-spa">Secondes entre 2 attaques<input id="base-spa" type="number" step="0.1" min="0.1" placeholder="du jeu"></label>
+            </div>
+          </div>
+        </details>
+        <div class="ligne-btn">
+          <button class="btn prim" id="btn-max" type="button">Build max</button>
+          <button class="btn" id="btn-zero" type="button">Tout enlever</button>
+        </div>
+        <p class="aide">« Build max » essaie toutes les mutations des tirages, tous les traits, les sets et les stats, et garde le build qui donne le plus gros DPS à ce perso.</p>
+      </div>
+    </div>
+
+    <div class="zone-res colonne">
+      <div class="panneau" id="panneau-res">
+        <div class="resultat-grand">
+          <span class="etiq">DPS affiché</span>
+          <span class="valeur" id="res-dps">0</span>
+          <span class="sous">Le DPS que le jeu affiche au-dessus du perso : coups critiques moyens compris, sans passif ni buff d'allié.</span>
+        </div>
+        <div class="resultats-2">
+          <div class="res-mini"><span>En combat, au mieux</span><b id="res-combat">0</b></div>
+          <div class="res-mini"><span>Dégâts par coup</span><b id="res-coup">0</b></div>
+          <div class="res-mini"><span>Temps entre 2 coups</span><b id="res-spa">0</b></div>
+          <div class="res-mini"><span>Crit : chance · dégâts crit</span><b id="res-crit">0</b></div>
+          <div class="res-mini"><span>Recharge de la capacité</span><b id="res-acd">0 %</b></div>
+          <div class="res-mini"><span>Gain sur le perso nu</span><b id="res-gain">×1</b></div>
+          <div class="res-mini" id="res-sans-boite" hidden><span>Sans les boosts</span><b id="res-sans">0</b></div>
+        </div>
+        <p class="rang" id="res-rang"></p>
+        <details class="pli">
+          <summary>Le calcul, étape par étape</summary>
+          <div class="contenu">
+            <table class="detail"><tbody id="res-detail"></tbody></table>
+            <p class="aide" id="res-combat-note"></p>
+          </div>
+        </details>
+        <div class="jeu">
+          <span class="etiq">Comparer avec le jeu</span>
+          <p class="aide">Mets le perso comme dans ton jeu, puis tape le DPS affiché au-dessus de lui.</p>
+          <div class="ligne">
+            <input id="dps-jeu" type="text" placeholder="ex : 19.9M" aria-label="DPS affiché dans le jeu">
+          </div>
+          <p class="ecart" id="ecart-jeu"></p>
+          <span class="etiq">Tes améliorations (menu Upgrades)</span>
+          <div class="grille2">
+            <label class="champ" for="niv-dmg">Unit Damage : niveau (0 à 10)<input id="niv-dmg" type="number" min="0" max="10" step="1" value="10"></label>
+            <label class="champ" for="niv-cc">Unit Crit Chance : niveau (0 à 5)<input id="niv-cc" type="number" min="0" max="5" step="1" value="5"></label>
+          </div>
+          <p class="aide">Elles comptent pour tous tes persos. Unit Damage : +0,5 % de dégâts par niveau. Unit Crit Chance : le menu affiche +3 % par niveau, mais le DPS affiché ne compte que +1 % de chance de crit par niveau (vérifié dans le jeu).</p>
+        </div>
+        <div class="ligne-btn">
+          <button class="btn" id="btn-garder" type="button">Garder ce build pour comparer</button>
+          <button class="btn" id="btn-lien" type="button">Copier le lien du build</button>
+        </div>
+      </div>
+      <div class="panneau" id="panneau-gardes">
+        <h3>Builds gardés</h3>
+        <p class="aide">Garde un build, change ce que tu veux, puis clique sur « Comparer » : tu vois les deux builds côte à côte. Le % à côté d'un build gardé : son DPS par rapport au build actuel.</p>
+        <div class="gardes" id="gardes"></div>
+        <div class="comparaison" id="comparaison" hidden></div>
+      </div>
+    </div>
+  </div>
+</section>
+<div class="barre-bas" id="barre-bas"><span id="barre-nom">—</span><b id="barre-dps">0</b></div>

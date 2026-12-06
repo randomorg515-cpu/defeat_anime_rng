@@ -1,0 +1,483 @@
+[
+ {
+  "n": "4A",
+  "vrai": "2B",
+  "rarete": "Cosmic",
+  "type": "Physique",
+  "element": "Light",
+  "tags": [
+   "Crossover (6 persos dans la famille)"
+  ],
+  "degats": 1827000,
+  "spa": 6,
+  "crit": 10,
+  "critDmg": 25,
+  "texte_du_jeu": "[CAPACITÉ] Pod Program (recharge 25 s)\nSwitch what attack setting your Pod will automatically perform (Laser > Wave > Slow > P Shield).\n\nLaser:\n- Single Target\n- 150% DMG\n- 10s CD\n\nWave:\n- Full Map AOE\n- 20% DMG each hit\n- 14s CD\n\nSlow:\n- Medium AOE\n- Lasts for 6s\n- Slows by 35%\n- 17s CD\n\nP Shield:\n- Activates a one use Shield that blocks Stun\n- Lasts for 5s, then fades\n- 11s CD\n\nCD Reduction does not affect each Pod's CD (it still affects this ability's CD).\n\n[PASSIF] YoRHa Android\nEvery third Attack or Follow-Up 4A performs will lower the cooldown of her current Pod Program setting by 3s.\n\n[PASSIF 3★] Virtuous Contract\nWhenever Pod Program performs an action, 4A has a 50% Chance to Follow-Up with a basic attack that deals 40% DMG.\n\nSynergy | Flowers For Machines (Requires 3 Crossover units placed)\nUnlock a new active button titled Self Destruct.\n\nSelf Destruct:\n- Channels for 5s\n- Releases a massive Full Map AOE explosion dealing 500% DMG\n- Self-stuns for 5s, and Stuns the two allies adjacent to you for 2s\n- -35% DMG for 120s\n\n400s CD.",
+  "conseil_site": "Sa capacité choisit ce que son Pod fait tout seul : Laser (1 ennemi, 150 %, toutes les 10 s), Wave (toute la carte, 20 % par coup, toutes les 14 s), Slow (zone moyenne, −35 % de vitesse pendant 6 s, toutes les 17 s) ou P Shield (bloque un stun). Toutes les 3 attaques, la recharge du Pod baisse de 3 s.",
+  "note_site": "Événement Crossover Express (jusqu'au 20 décembre 2026) : palier 1 du passe Express premium (avec Seraph, Honored ou Genius), ou 0,5 % de chance dans une Crossover Capsule. À 3★, chaque action du Pod a 50 % de chance de lancer une attaque à 40 %. Avec 3 persos Crossover, Self Destruct frappe toute la carte à 500 %, mais l'étourdit 5 s, étourdit ses 2 voisins 2 s et lui retire 35 % de dégâts pendant 120 s."
+ },
+ {
+  "n": "Aiben",
+  "vrai": "Aizen",
+  "rarete": "Cosmic",
+  "type": "Magique",
+  "element": "Wind",
+  "tags": [],
+  "degats": 720000,
+  "spa": 6,
+  "crit": 10,
+  "critDmg": 25,
+  "texte_du_jeu": "[CAPACITÉ] Illusion (recharge 100 s)\nForces every enemy in the base to walk backward for 3 seconds before resuming their advance.",
+  "conseil_site": "Sa capacité fait reculer tous les ennemis pendant 3 s, puis ils reviennent à leur position d'origine.",
+  "note_site": ""
+ },
+ {
+  "n": "Ant",
+  "vrai": "Beru",
+  "rarete": "Cosmic",
+  "type": "Physique",
+  "element": "Dark",
+  "tags": [
+   "Monarch Servant (3 persos dans la famille)"
+  ],
+  "degats": 1350000,
+  "spa": 9,
+  "crit": 10,
+  "critDmg": 25,
+  "texte_du_jeu": "[CAPACITÉ] Ant Pierce (recharge 80 s)\nAnt focuses in on the closest enemy and pierces them from behind.\n\nAnt Pierce:\n- 100% DMG\n- Guaranteed Critical Hit\n- 50% chance to apply Fear, otherwise applies Dark Radiance\n\nDark Radiance: the enemy takes +20% DMG from Dark units.\n\n(Fear and Dark Radiance are Unique Amplifiers)\n\n[PASSIF] S-Rank Killer\nWhenever Ant lands a Critical Hit, Ant has a 25% chance to apply Fear.\n\nSynergy | Shadow Army (Requires 3 Monarch Servant units placed)\nWhenever Ant applies Fear, Ant gains +5% ATK Speed for 10s (cap 15%).\n\nBond | My Liege (Requires Junwo (Monarch) placed)\nEach Critical Hit Ant performs grants Ant +0.015% DMG (cap 83.3%)",
+  "conseil_site": "Tout passe par les crits : chaque crit a 25 % de chance de faire peur, et avec Junwo (Monarch) posé, chaque crit lui donne +0,015 % de dégâts (jusqu'à +83,3 %).",
+  "note_site": ""
+ },
+ {
+  "n": "Apa",
+  "vrai": "Aqua",
+  "rarete": "Mythic",
+  "type": "Magique",
+  "element": "Ice",
+  "tags": [
+   "Adventurer's Party (3 persos dans la famille)"
+  ],
+  "degats": 21000,
+  "spa": 4,
+  "crit": 10,
+  "critDmg": 25,
+  "texte_du_jeu": "[PASSIF] Speedy Boost\nYour team gains -5% SPA.\n\nSynergy | Adventurer's Party (Requires 3 Adventurer's Party members placed)\nBoost Speedy Boost to -10%.",
+  "conseil_site": "Support : toute l'équipe attaque 5 % plus vite.",
+  "note_site": ""
+ },
+ {
+  "n": "Ari",
+  "vrai": "Aki",
+  "rarete": "Cosmic",
+  "type": "Physique",
+  "element": "Earth",
+  "tags": [
+   "Devil Hunter (5 persos dans la famille)"
+  ],
+  "degats": 1000000,
+  "spa": 5,
+  "crit": 10,
+  "critDmg": 25,
+  "texte_du_jeu": "[CAPACITÉ] Curse (recharge 250 s)\nCurses the enemy with the most HP, dealing 400% of his Damage stat and lifting them helplessly for 2 seconds.\n\nSynergy | Devil Intel (Requires 3 Devil Hunters placed)\nEnemies that survive for 15 seconds become Exposed, taking 25% increased DMG from devil hunters.",
+  "conseil_site": "Sa capacité fait 400 % sur le plus gros PV et le soulève 2 s.",
+  "note_site": ""
+ },
+ {
+  "n": "Artist",
+  "vrai": "Deidara",
+  "rarete": "Exclusive",
+  "type": "Magique",
+  "element": "Fire",
+  "tags": [
+   "Akatsuki (6 persos dans la famille)"
+  ],
+  "degats": 80000,
+  "spa": 5,
+  "crit": 10,
+  "critDmg": 25,
+  "texte_du_jeu": "[CAPACITÉ] Clay Mines (recharge 85 s)\nArtist rains down 20 Clay Mines on random spots of the lane.\n\nClay Mine:\n- Detonates when walked over, dealing 70% DMG in a small AOE\n- Each detonation increases the DMG of every other Clay Mine by +1%\n- Mines detonate once, then disperse\n- Mines automatically disperse after 20s\n\nSynergy | Red Clouds (Requires 3 Akatsuki units placed)\nEnemies hit by Clay Mines become Exposed, taking 5% more Magical Damage for 15s.",
+  "conseil_site": "Sa capacité pose 20 mines d'argile.",
+  "note_site": ""
+ },
+ {
+  "n": "Asura",
+  "vrai": "Akaza",
+  "rarete": "Exclusive",
+  "type": "Physique",
+  "element": "Ice",
+  "tags": [],
+  "degats": 1715000,
+  "spa": 7,
+  "crit": 10,
+  "critDmg": 25,
+  "texte_du_jeu": "[CAPACITÉ] Compass Needle (recharge 45 s)\nAsura Fixates on the enemy with the most HP for 20s, gaining +10% DMG during this time. If the Fixated enemy dies, the needle points to the next enemy with the most HP.\n\nFixation:\n- Locks onto the target until it dies\n- Ends if Asura is interrupted (e.g. stunned) or the timer runs out\n\n[PASSIF] Annihilation\nAsura deals an Annihilation Strike every 3rd attack against his Fixated target.\n\nAnnihilation Strike:\n- Guaranteed Crit\n\n[PASSIF 3★] Afterglow\nEvery takedown Asura confirms while Compass Needle is active adds 1 to his Afterglow counter, which carries over between Compass Needles. When it reaches 5 during Compass Needle, he unleashes Afterglow, a devastating barrage of punches that rains down over the whole zone, and the counter resets.\n\nAfterglow:\n- Full map AOE\n- 200% DMG",
+  "conseil_site": "Toutes les 3 attaques, il frappe avec une Annihilation Strike (crit garanti), mais seulement l'ennemi qu'il a marqué comme cible avec sa capacité.",
+  "note_site": ""
+ },
+ {
+  "n": "Atomic",
+  "vrai": "Cid",
+  "rarete": "Exclusive",
+  "type": "Magique",
+  "element": "Fire",
+  "tags": [],
+  "degats": 1620000,
+  "spa": 6,
+  "crit": 10,
+  "critDmg": 25,
+  "texte_du_jeu": "[CAPACITÉ] Atomic (recharge 550 s)\nAtomic starts channeling his mana, not attacking in the process, eventually releasing his nuclear magic.\n\nAtomic:\n- Channels for 10s\n- Deals x3 DMG to the entire map\n- Deals 15 ticks of Burn to each enemy hit, dealing 25% DMG each\n- After the Burn is finished, enemies are left Cauterized permanently (they take 1.5x Burn DMG)\n\n[PASSIF] Mana Emission\nIf both allies adjacent to Atomic are Magical, Atomic gains +15% Magical DMG.\n\n[PASSIF] Unrivaled Swordsmanship\nIf Atomic's basic attack is negated in any way - shields, dodging, nullifying or interrupting - he instantly follows up with another basic attack that deals 150% DMG.\n\n[PASSIF 3★] Unrivaled Defense\nAtomic always blocks the first incoming attack / debuff from a unique enemy.",
+  "conseil_site": "Sa bombe nucléaire chargée est son gros coup.",
+  "note_site": "Mets 2 unités magiques à côté de lui : +15 % de dégâts magiques."
+ },
+ {
+  "n": "Badi",
+  "vrai": "Dabi",
+  "rarete": "Exclusive",
+  "type": "Magique",
+  "element": "Fire",
+  "tags": [],
+  "degats": 2100000,
+  "spa": 7,
+  "crit": 10,
+  "critDmg": 25,
+  "texte_du_jeu": "[CAPACITÉ] Eternal Flames (recharge 100 s)\nLight up the whole battlefield, damaging every enemy for 5 seconds.\n\n[PASSIF] Ground Fire\nEvery attack also ignites the ground under the target, splitting the hit's damage among every enemy caught in the area.",
+  "conseil_site": "Ses attaques brûlent seulement l'endroit où il frappe l'ennemi. Sa seule attaque de zone, c'est sa capacité : elle brûle tout le terrain pendant 5 s.",
+  "note_site": ""
+ },
+ {
+  "n": "Bald",
+  "vrai": "Saitama",
+  "rarete": "Secret",
+  "type": "Physique",
+  "element": "Earth",
+  "tags": [
+   "Hero Association (5 persos dans la famille)"
+  ],
+  "degats": 576000,
+  "spa": 9,
+  "crit": 10,
+  "critDmg": 25,
+  "texte_du_jeu": "[CAPACITÉ] Consecutive Normal Punches (recharge 60 s)\nBald targets the strongest enemy on the field and strikes them multiple times, dealing 200% DMG total to them.\n\nSynergy | C-Class Hero (Requires 3 Hero Association units placed)\nBald deals +20% DMG to enemies above 50% HP.",
+  "conseil_site": "Sa capacité frappe un boss plusieurs fois (200 % au total).",
+  "note_site": ""
+ },
+ {
+  "n": "Bald (Serious)",
+  "vrai": "Saitama (Serious)",
+  "rarete": "Cosmic",
+  "type": "Physique",
+  "element": "Earth",
+  "tags": [
+   "Hero Association (5 persos dans la famille)"
+  ],
+  "degats": 2750000,
+  "spa": 10,
+  "crit": 10,
+  "critDmg": 25,
+  "texte_du_jeu": "[CAPACITÉ] Killer Move: Serious Series (recharge 200 s)\nBald (Serious) chooses a move from his Serious Series based on the situation:\n\nOmnidirectional Serious Punch\nIf a Boss-Class enemy is in front of all other enemies, or there are only Boss-Class enemies on the field:\n- Single target (Boss-Class only)\n- 600% DMG\n\nSerious Sneeze\nIf an enemy is within 30 studs of the base:\n- Giant cone AOE\n- 100% DMG\n- 2s of Walking Backwards to every enemy hit\n\nSerious Table Flip\nIf there are 15+ enemies on the field:\n- Full map AOE\n- 150% DMG to every enemy hit\n\nSerious Side Hops\nIf no other requirement is met:\n- Self buff (not stackable)\n- +25% ATK Speed and +25% DMG for 15s\n\n(Priority when requirements overlap: Omnidirectional Serious Punch, then Serious Sneeze, then Serious Table Flip)\n\n[PASSIF] Overwhelming Power Is... Boring\nBald (Serious) has an innate 50% Crit Chance that cannot be raised higher. After landing 10 Crits, Bald (Serious) performs a random move from Killer Move: Serious Series at half strength.\n\n(Doesn't affect the ability's cooldown. Doesn't include Serious Chop.)\n\n[PASSIF 3★] Just a Hero For Fun\nWhenever Bald (Serious) or a Hero Association ally is attacked by an enemy, Bald (Serious) counters with a Serious Chop.\n\nSerious Chop:\n- Single target\n- 200% DMG\n- Stuns the enemy for 3s\n(20s CD)\n\nSynergy | Z-Class Hero (Requires 3 Hero Association units placed)\nEvery 20 takedowns Bald (Serious) confirms, he performs a random move from Killer Move: Serious Series at half strength.\n\n(Doesn't affect the ability's cooldown. Doesn't include Serious Chop.)",
+  "conseil_site": "50 % de crit fixe qui ne peut PAS monter : Crit Chance ne sert à rien, Crit Damage est rentable.",
+  "note_site": ""
+ },
+ {
+  "n": "Bambie",
+  "vrai": "Bambietta",
+  "rarete": "Divine",
+  "type": "Magique",
+  "element": "Ice",
+  "tags": [
+   "Quincy Blood (3 persos dans la famille)"
+  ],
+  "degats": 475000,
+  "spa": 5,
+  "crit": 10,
+  "critDmg": 25,
+  "texte_du_jeu": "[CAPACITÉ] Vollstandig (recharge 180 s)\nRains reishi bombs, splitting 100% of her Damage stat evenly across every enemy in the base (one bomb each).\n\n[PASSIF] Bombardment\nEvery 5th attack also hits 3 extra random enemies for full damage, on top of her normal target.\n\nSynergy | Sternritter (Requires 3 Quincy Blood units placed)\nBombardment now applies Reverb to the 3 extra targets.\n\nReverb:\n- The next attack on the enemy deals +25% DMG (allies' included)",
+  "conseil_site": "Sa capacité fait pleuvoir des bombes énormes ; une attaque sur 5 touche 3 ennemis en plus.",
+  "note_site": ""
+ },
+ {
+  "n": "Beast",
+  "vrai": "Zeke",
+  "rarete": "Secret",
+  "type": "Magique",
+  "element": "Earth",
+  "tags": [
+   "Titan Shifter (2 persos dans la famille)"
+  ],
+  "degats": 248000,
+  "spa": 4,
+  "crit": 10,
+  "critDmg": 25,
+  "texte_du_jeu": "[CAPACITÉ] Titan Shift (recharge 35 s)\nBeast transforms into the Beast Titan and hurls a rock at the highest HP enemy on the field, dealing +30% damage in a medium AOE.\n\nBond | Yeagers (Requires Ereh placed)\nEnemies struck by Beast take 25% more damage from Ereh's summons permanently.",
+  "conseil_site": "Sa capacité lance un rocher sur le plus gros PV (+30 %, zone moyenne).",
+  "note_site": ""
+ },
+ {
+  "n": "Bera",
+  "vrai": "Rebecca",
+  "rarete": "Divine",
+  "type": "Physique",
+  "element": "Earth",
+  "tags": [
+   "Choom (6 persos dans la famille)"
+  ],
+  "degats": 38500,
+  "spa": 7,
+  "crit": 10,
+  "critDmg": 25,
+  "texte_du_jeu": "[CAPACITÉ] Exploding Ammunition (recharge 75 s)\nOn Bera's next reload, she loads her gun with Explosive Bullets. Bera cannot proc Rounds Expert while the gun is loaded with this ammo.\n\nExplosive Bullets:\n- Medium AOE on hit\n- 85% DMG\n\n[PASSIF] Arms Expert\nBera has a Bullets Meter and shoots a constant stream of ammunition with her basic attack (3 bullets a second, 60 bullets). Once her Bullets run out, she takes time to reload her gun, which is based off her current ATK Speed.\n\n[PASSIF 3★] Rounds Expert\nEach Bullet Bera shoots has a chance to have a different effect.\n\nSlowing Bullet (5% Chance)\n- Applies a 15% Slow for 5s\n- 50% DMG\n\nFlaming Bullet (10% Chance)\n- Applies Burn for 8 Ticks that deal 10% DMG each\n- 60% DMG\n\nBleeding Bullet (10% Chance)\n- Applies Bleed for 8 Ticks that deal 10% DMG each\n- 60% DMG\n\nPiercing Bullet (15% Chance)\n- Pierces through 3 enemies and ignores shields\n- 75% DMG\n\nSynergy | Edgerunner (Requires 3 Choom units placed)\nWhen Bera loads her gun with Explosive Bullets via Exploding Ammunition, the last bullet she shoots out has new effects.\n\nEnhanced Explosive Bullet\n- Huge AOE\n- 150% DMG\n- Leaves enemies Cauterized",
+  "conseil_site": "Elle tire 3 balles par seconde puis recharge ; sa capacité charge des balles explosives.",
+  "note_site": ""
+ },
+ {
+  "n": "Blaze",
+  "vrai": "Rengoku",
+  "rarete": "Cosmic",
+  "type": "Magique",
+  "element": "Fire",
+  "tags": [
+   "Slayer (12 persos dans la famille)",
+   "Hashira (7 persos dans la famille)"
+  ],
+  "degats": 2030000,
+  "spa": 7,
+  "crit": 10,
+  "critDmg": 25,
+  "texte_du_jeu": "[CAPACITÉ] Ninth Form: Rengoku (recharge 60 s)\nBlaze readies his stance and channels for 5s. After time is up, Blaze releases Ninth Form: Rengoku.\n\nNinth Form: Rengoku:\n- 2000% DMG, down to 500% the closer the enemy is to the base\n- Tiny AOE\n- Leaves enemies 25% Slowed permanently\n- Applies Blaze on enemies for 100 ticks, each dealing 2% DMG\n- Self-Stuns for 999s (undispellable and undodgeable)\n- All Ablaze stacks fade\n\nBlaze: functions the same as Burn, but each tick can crit based off the user's Crit Chance, using the user's Crit DMG.\n\n[PASSIF] Indomitable Will\nBlaze builds Ablaze stacks when encountering different scenarios (cap 3).\n\nIf Stunned / Attacked:\n- Gain 1 Ablaze Stack\n\nIf an ally adjacent to Blaze is Stunned / Attacked:\n- Gain 1 Ablaze Stack\n\nIf an enemy reaches the base:\n- Gain 2 Ablaze Stacks\n\n[PASSIF] Set Your Heart Ablaze\nBlaze gains effects with each Ablaze stack.\n\n1 Ablaze:\n- Basic attacks have a 15% Chance to follow up with Third Form: Blazing Universe\n\n2 Ablaze:\n- Basic attacks have a 25% Chance to follow up with Third Form: Blazing Universe\n\n3 Ablaze:\n- Basic attacks have a 33% Chance to follow up with Third Form: Blazing Universe\n\nThird Form: Blazing Universe:\n- 15% DMG\n- Applies Blaze for 3 ticks, each dealing 10% DMG\n- 7s Cooldown\n\n[PASSIF 3★] Flame Hashira\nBlaze's basic attacks deal +25% DMG to enemies currently Burning, or Blazing.\n\nSynergy | The Pillars (Requires 3 Hashira units placed)\nWhen Blaze uses Ninth Form: Rengoku, all allied units gain +10% DMG for 60s.",
+  "conseil_site": "Sa capacité Ninth Form fait jusqu'à 2000 % de dégâts et pose 100 brûlures Blaze qui peuvent critiquer. Mais après, il reste étourdi pour toujours (999 s) : garde-la pour un gros boss.",
+  "note_site": "Coupe Auto Ability sur lui. Avec 3 Hashira posés, sa capacité donne +10 % de dégâts à toute la team pendant 60 s."
+ },
+ {
+  "n": "Blood",
+  "vrai": "Power",
+  "rarete": "Mythic",
+  "type": "Physique",
+  "element": "Dark",
+  "tags": [
+   "Devil (5 persos dans la famille)",
+   "Devil Hunter (5 persos dans la famille)"
+  ],
+  "degats": 23100,
+  "spa": 4,
+  "crit": 10,
+  "critDmg": 25,
+  "texte_du_jeu": "Synergy | Blood Frenzy (Requires 3 Devils placed)\nKilling an enemy boosts DMG by 5% for 10 seconds, up to 35%.\n\nSynergy | Devil Intel (Requires 3 Devil Hunters placed)\nEnemies that survive for 15 seconds become Exposed, taking 25% increased DMG from devil hunters.",
+  "conseil_site": "Pas de capacité active ni de passif spécial sur le Trello : tout passe par ses attaques de base.",
+  "note_site": ""
+ },
+ {
+  "n": "Blood Captain",
+  "vrai": "Unohana",
+  "rarete": "Champion",
+  "type": "Physique",
+  "element": "Wind",
+  "tags": [
+   "Soul Reaper (7 persos dans la famille)"
+  ],
+  "degats": 800000,
+  "spa": 4,
+  "crit": 10,
+  "critDmg": 25,
+  "texte_du_jeu": "[CAPACITÉ] Minazuki (recharge 300 s)\nActivates her Bankai for 60 seconds - her attacks apply Bleed (25% of the hit dealt over 3s), any damage she deals (attack or bleed) heals all summons for 50%, but her own attack speed is reduced by 20%.\n\nSynergy | True Bankai (Requires 3 Soul Reapers placed)\nHeal all summons for 50% of damage done whilst Blood Bankai is active.\n\n[PASSIF 3★] Bleed Specialist\nDamaging a bleeding enemy deals extra damage.",
+  "conseil_site": "Sa capacité Minazuki (recharge 300 s) active son Bankai pendant 60 s : ses attaques font saigner (25 % du coup sur 3 s) et tous ses dégâts soignent toutes les invocations de 50 %, mais elle attaque 20 % moins vite. Garde le Bankai actif le plus possible.",
+  "note_site": "Si son Bankai est presque toujours actif, le set Ken devient aussi bon qu'Union."
+ },
+ {
+  "n": "Boar",
+  "vrai": "Inosuke",
+  "rarete": "Mythic",
+  "type": "Physique",
+  "element": "Wind",
+  "tags": [
+   "Slayer (12 persos dans la famille)",
+   "Kamaboko (6 persos dans la famille)"
+  ],
+  "degats": 32500,
+  "spa": 5,
+  "crit": 10,
+  "critDmg": 25,
+  "texte_du_jeu": "Synergy | Rookie Slayers (Requires 3 Kamaboko units placed)\nBoar's attacks leave enemies Bleeding for 3 ticks, each dealing 5% DMG.",
+  "conseil_site": "Ses attaques font saigner seulement avec sa synergie : avec 3 persos Kamaboko posés, chaque attaque met 3 saignements à 5 %.",
+  "note_site": "Avec 3 persos Kamaboko posés, le set Ken (+15 % de dégâts quand il fait saigner) est meilleur qu'Union."
+ },
+ {
+  "n": "Bomb",
+  "vrai": "Reze",
+  "rarete": "Secret",
+  "type": "Physique",
+  "element": "Fire",
+  "tags": [
+   "Devil (5 persos dans la famille)"
+  ],
+  "degats": 125000,
+  "spa": 5,
+  "crit": 10,
+  "critDmg": 25,
+  "texte_du_jeu": "Synergy | Blood Frenzy (Requires 3 Devils placed)\nKilling an enemy boosts DMG by 5% for 10 seconds, up to 35%.",
+  "conseil_site": "Pas de capacité active ni de passif spécial sur le Trello : tout passe par ses attaques de base.",
+  "note_site": ""
+ },
+ {
+  "n": "Bomb (Hybrid)",
+  "vrai": "Reze (Hybrid)",
+  "rarete": "Cosmic",
+  "type": "Physique",
+  "element": "Fire",
+  "tags": [
+   "Devil (5 persos dans la famille)"
+  ],
+  "degats": 1140000,
+  "spa": 6,
+  "crit": 10,
+  "critDmg": 25,
+  "texte_du_jeu": "[CAPACITÉ] Bomb Barrage (recharge 120 s)\nLaunch 25 bombs across all enemies!\n\n[PASSIF] Bomb\nEach attack throws 5 explosive cards, each hitting a different random enemy for 1/5 of the damage.\n\nSynergy | Blood Frenzy (Requires 3 Devils placed)\nKilling an enemy boosts DMG by 5% for 10 seconds, up to 35%.",
+  "conseil_site": "Sa capacité lance 25 bombes ; ses attaques touchent 5 ennemis.",
+  "note_site": ""
+ },
+ {
+  "n": "Brawler",
+  "vrai": "Broly",
+  "rarete": "Divine",
+  "type": "Magique",
+  "element": "Ice",
+  "tags": [
+   "Super Warrior (6 persos dans la famille)"
+  ],
+  "degats": 386977.5,
+  "spa": 6.3,
+  "crit": 10,
+  "critDmg": 25,
+  "texte_du_jeu": "[CAPACITÉ] Rage Surge (recharge 60 s)\nTurns his laser into a piercing beam, dealing 100% of his Damage stat to every enemy in its path instead of just one.\n\nSynergy | Limit Break (Requires 3 Super Warriors placed)\nIf at least 3 Super Warriors are active, every 25 seconds a random Super Warrior enters Limit Break for 10 seconds, gaining 50% DMG and 15% Attack Speed.",
+  "conseil_site": "Sa capacité transforme son laser en attaque qui traverse toute la voie.",
+  "note_site": ""
+ },
+ {
+  "n": "Buffy",
+  "vrai": "Luffy",
+  "rarete": "Secret",
+  "type": "Physique",
+  "element": "Fire",
+  "tags": [],
+  "degats": 123000,
+  "spa": 6,
+  "crit": 10,
+  "critDmg": 25,
+  "texte_du_jeu": "CATEGORY: PHYSICAL\n\nEvolve into:",
+  "conseil_site": "Pas de capacité active ni de passif spécial sur le Trello : tout passe par ses attaques de base.",
+  "note_site": ""
+ },
+ {
+  "n": "Buffy (Joy)",
+  "vrai": "Luffy (Joy)",
+  "rarete": "Cosmic",
+  "type": "Physique",
+  "element": "Light",
+  "tags": [],
+  "degats": 850000,
+  "spa": 5,
+  "crit": 10,
+  "critDmg": 25,
+  "texte_du_jeu": "[CAPACITÉ] Sun God's Stomp (recharge 125 s)\nGrows giant and stomps every enemy on the map for 2x damage.",
+  "conseil_site": "Sa capacité : il grandit et écrase toute la map (×2).",
+  "note_site": ""
+ },
+ {
+  "n": "Busan",
+  "vrai": "Kuzan",
+  "rarete": "Rare",
+  "type": "Magique",
+  "element": "Ice",
+  "tags": [],
+  "degats": 2365,
+  "spa": 5,
+  "crit": 10,
+  "critDmg": 25,
+  "texte_du_jeu": "CATEGORY: MAGICAL",
+  "conseil_site": "Pas de capacité active ni de passif spécial sur le Trello : tout passe par ses attaques de base.",
+  "note_site": ""
+ },
+ {
+  "n": "Captain",
+  "vrai": "Levi",
+  "rarete": "Cosmic",
+  "type": "Physique",
+  "element": "Earth",
+  "tags": [
+   "Ackerman (2 persos dans la famille)"
+  ],
+  "degats": 1265000,
+  "spa": 5.5,
+  "crit": 10,
+  "critDmg": 25,
+  "texte_du_jeu": "[CAPACITÉ] Spinning Slash (recharge 105 s)\nCaptain latches onto the enemy with the most HP on the field and performs a rapid Spin Slash.\n\nSpin Slash:\n- Hits 10 times for 30% DMG each\n- Instantly activates Titan Killer (if already active, extends its current duration by 10s)\n- Applies Deteriorate to the targeted enemy for 10s\n\nDeteriorate: the enemy stops regenerating\n\n[PASSIF] Unrivaled Titan Killer\nAfter securing a Takedown on a boss-class enemy, Captain enters a bloodlusted state, Titan Killer. This state lasts 30s.\n\nTitan Killer:\n- +30% Boss DMG to boss-class enemies under 50% HP\n- Every boss-class enemy kill extends the duration of Titan Killer by 10s (cap 60s at once)\n- Fixates on boss-class enemies\n\nFixation: locks onto a boss-class enemy until it dies, only targeting boss-class enemies. Ends if Captain is interrupted (e.g. stunned) or Titan Killer runs out.\n\n[PASSIF 3★] Captain of the Survey Corps\nUnrivaled Titan Killer gains an additional effect.\n\nTitan Killer:\n- An additional +70% Boss DMG to boss-class enemies under 10% HP\n\nBond | Ackermans (Requires Kami placed)\nCaptain gains +50% Boss DMG.",
+  "conseil_site": "Tueur de boss : sa capacité vise le plus gros PV et active Titan Killer.",
+  "note_site": ""
+ },
+ {
+  "n": "Choco",
+  "vrai": "Choso",
+  "rarete": "Common",
+  "type": "Magique",
+  "element": "Wind",
+  "tags": [
+   "Jujutsu Sorcerer (7 persos dans la famille)"
+  ],
+  "degats": 665.5,
+  "spa": 5.5,
+  "crit": 10,
+  "critDmg": 25,
+  "texte_du_jeu": "Synergy | Black Flash (Requires 3 Jujutsu Sorcerers placed)\nHave a 30% chance to follow your attack up with a Black Flash, dealing 50% of your damage.",
+  "conseil_site": "Pas de capacité active ni de passif spécial sur le Trello : tout passe par ses attaques de base.",
+  "note_site": ""
+ },
+ {
+  "n": "Choi",
+  "vrai": "Choi Jong-In",
+  "rarete": "Divine",
+  "type": "Magique",
+  "element": "Fire",
+  "tags": [
+   "Leveling (8 persos dans la famille)"
+  ],
+  "degats": 546000,
+  "spa": 7,
+  "crit": 10,
+  "critDmg": 25,
+  "texte_du_jeu": "[CAPACITÉ] Flame Annihilation (recharge 180 s)\nSummons a giant flame spear, dealing 100% of his Damage stat to every enemy on the map.\n\nSynergy | Dungeon Experts (Requires 3 Leveling units placed)\nFlame Annihilation sets the whole zone on fire for 10 seconds. Every enemy in it takes 3 ticks of Burn, each dealing 60% of his damage (once per enemy).",
+  "conseil_site": "Sa capacité fait tomber une lance de feu sur toute la map ; avec la cape, ses attaques brûlent.",
+  "note_site": ""
+ },
+ {
+  "n": "Clown",
+  "vrai": "Joker",
+  "rarete": "Mythic",
+  "type": "Magique",
+  "element": "Fire",
+  "tags": [],
+  "degats": 22522.5,
+  "spa": 3.3,
+  "crit": 10,
+  "critDmg": 25,
+  "texte_du_jeu": "CATEGORY: MAGICAL",
+  "conseil_site": "Pas de capacité active ni de passif spécial sur le Trello : tout passe par ses attaques de base.",
+  "note_site": ""
+ },
+ {
+  "n": "Control",
+  "vrai": "Makima",
+  "rarete": "Limited",
+  "type": "Magique",
+  "element": "Dark",
+  "tags": [
+   "Devil (5 persos dans la famille)",
+   "Devil Hunter (5 persos dans la famille)"
+  ],
+  "degats": 875000,
+  "spa": 5,
+  "crit": 10,
+  "critDmg": 25,
+  "texte_du_jeu": "[CAPACITÉ] Full Control (recharge 35 s)\nLatch onto all enemies, stunning them for 3 seconds and making them take 20% more damage from all sources while stunned.\n\nSynergy | Blood Frenzy (Requires 3 Devils placed)\nKilling an enemy boosts DMG by 5% for 10 seconds, up to 35%.\n\nSynergy | Devil Intel (Requires 3 Devil Hunters placed)\nEnemies that survive for 15 seconds become Exposed, taking 25% increased DMG from devil hunters.",
+  "conseil_site": "Sa capacité étourdit tous les ennemis 3 s et leur fait prendre +20 % de dégâts.",
+  "note_site": ""
+ }
+]

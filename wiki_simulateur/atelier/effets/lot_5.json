@@ -1,0 +1,820 @@
+[
+ {
+  "n": "Petal",
+  "capa": {
+   "declencheur": "recharge",
+   "un": 130,
+   "vagues": 1000,
+   "crit": true
+  },
+  "ctl": [
+   {
+    "type": "stun",
+    "s": 1.5,
+    "zone": "cible",
+    "source": "capa",
+    "boss": false
+   }
+  ],
+  "notes": "Capacité Empowered (synergie Soul Reaper) : 40 ticks × 5 % sur 20 s, mais sa prochaine attaque de base fait exploser la cascade (Scatter, 100 %) et la termine. Contre le boss : ~3 s de ticks (~30 %) + explosion 100 % = 130. En vagues : la cascade s'accroche à tous les ennemis à 50 studs (~6), et les explosions s'enchaînent (chaque explosion touche les ennemis autour) : estimation ~1000 au total (incertain). Rikujokoro (stun 1,5 s sous 10 % PV) : rare, la cascade explose avant."
+ },
+ {
+  "n": "Phantom",
+  "att_un": 14,
+  "att_vagues": 24,
+  "att_crit": false,
+  "soi_un": {
+   "dmg": 11,
+   "vit": 2,
+   "cc": 2,
+   "cd": 4
+  },
+  "soi_vagues": {
+   "dmg": 11,
+   "vit": 2,
+   "cc": 2,
+   "cd": 4
+  },
+  "capa": {
+   "declencheur": "recharge",
+   "un": 0,
+   "vagues": 0,
+   "crit": false,
+   "soi": {
+    "dmg": 5,
+    "dur": 280
+   }
+  },
+  "ctl": [
+   {
+    "type": "slow",
+    "force": 25,
+    "s": 10,
+    "zone": "cible",
+    "source": "passif",
+    "uptime": 0.5,
+    "boss": false
+   },
+   {
+    "type": "stun",
+    "s": 2,
+    "zone": "cible",
+    "source": "attaques",
+    "chance": 13,
+    "boss": false
+   },
+   {
+    "type": "stun",
+    "s": 3,
+    "zone": "carte",
+    "source": "passif",
+    "uptime": 0.01,
+    "boss": false
+   }
+  ],
+  "soutien": [
+   {
+    "stat": "dmg",
+    "val": 5,
+    "portee": "equipe",
+    "source": "toujours",
+    "un": true,
+    "vagues": false
+   },
+   {
+    "stat": "cd",
+    "val": 10,
+    "portee": "equipe",
+    "source": "toujours",
+    "un": false,
+    "vagues": true
+   },
+   {
+    "stat": "ampli",
+    "val": 12,
+    "portee": "equipe",
+    "source": "attaques",
+    "uptime": 0.12,
+    "un": true,
+    "vagues": false
+   },
+   {
+    "stat": "vit",
+    "val": 5,
+    "portee": "voisins",
+    "source": "toujours",
+    "un": true,
+    "vagues": true
+   },
+   {
+    "stat": "cc",
+    "val": 5,
+    "portee": "voisins",
+    "source": "toujours",
+    "un": true,
+    "vagues": true
+   }
+  ],
+  "invoc_un": 5,
+  "invoc_vagues": 5,
+  "notes": "Arcanes moyennées (chacune 1/12 du temps) : Magician, Empress, Strength (200 % une attaque sur 3), Judgement et The World (Burn+Bleed 60 %) donnent ~14 % par attaque (+ Chariot perçant et Empress en zone en vagues ≈ 24). Emperor, Justice, The World et The Fool (+50 %, Hope supposé au max mais actif seulement quand The Fool est tirée, incertain) ≈ +11 % dégâts. Nightveil : 2 attaques par attaque de Phantom, 2 sur 3 font 50 % sans crit (≈ 5 %/s) ; Sukunda ralentit 25 % (~50 % du temps) ou gèle 2 s. Capacité : contre le boss +5 % dégâts à toute l'équipe tant qu'il vit (donc tout le combat) ; en vagues la cible meurt vite → +5 % dégâts crit par cible tuée (max 15 %, compté ~10). Exposed/Broken de Nightveil négligeables. Synergie Crossover : ses 2 voisins +5 % vitesse et +5 % chance crit."
+ },
+ {
+  "n": "Potential",
+  "att_un": 15,
+  "att_vagues": 15,
+  "att_crit": true,
+  "invoc_un": 5,
+  "invoc_vagues": 5,
+  "notes": "Synergie Black Flash (Jujutsu Sorcerer) : 30 % de chance d'un coup en plus à 50 % → +15. Big Raga : aucun chiffre dans le texte (fréquence et dégâts inconnus), valeur prudente ~5 %/s (autant que ses propres attaques, très lentes)."
+ },
+ {
+  "n": "Powder",
+  "soi_un": {
+   "vit": 28
+  },
+  "soi_vagues": {
+   "vit": 31
+  },
+  "capa": {
+   "declencheur": "recharge",
+   "un": 325,
+   "vagues": 1000,
+   "crit": true
+  },
+  "notes": "Spin Up : +30 % vitesse presque tout le temps (elle tire toutes les 2 s). Get Excited (+40 % vitesse 6 s par Elite/Boss tué) : 0 contre le boss, ~15 % du temps en vagues. Capacité : 250 % + bonus selon les PV manquants (boss ~30 % manquants supposé → ~325) ; en vagues ~3-4 ennemis à 25 studs → ~1000."
+ },
+ {
+  "n": "President",
+  "att_un": 0,
+  "att_vagues": 130,
+  "att_crit": true,
+  "capa": {
+   "declencheur": "recharge",
+   "un": 0,
+   "vagues": 0,
+   "crit": false,
+   "soi": {
+    "vit": 10,
+    "dur": 15
+   }
+  },
+  "ctl": [
+   {
+    "type": "stun",
+    "s": 5,
+    "zone": "cible",
+    "source": "attaques",
+    "chance": 1,
+    "boss": true
+   }
+  ],
+  "soutien": [
+   {
+    "stat": "vit",
+    "val": 20,
+    "portee": "voisins",
+    "source": "capa",
+    "dur": 15,
+    "un": true,
+    "vagues": true
+   }
+  ],
+  "notes": "Clones : le coup est réparti sur 3 clones (pas de dégâts en plus contre le boss). À 3★ ils explosent en zone moyenne : en vagues chaque tiers touche ~2-3 ennemis → +130. Dirty Deeds : 1 % par attaque d'envoyer un ennemi 5 s ailleurs (une fois par ennemi) ; au retour −5 % PV max (−3 % pour un boss + plus de régénération) : presque rien. Love Train : +10 % vitesse 15 s ; le renvoi en stun 2 s n'arrive que si des ennemis l'attaquent (non compté). Synergie Ball Race : voisins +20 % vitesse (et +50 % esquive) pendant Love Train."
+ },
+ {
+  "n": "Prodigy",
+  "capa": {
+   "declencheur": "recharge",
+   "un": 0,
+   "vagues": 0,
+   "crit": false,
+   "soi": {}
+  },
+  "soutien": [
+   {
+    "stat": "dmg",
+    "val": 50,
+    "portee": "equipe",
+    "source": "attaques",
+    "uptime": 0.11,
+    "un": true,
+    "vagues": true
+   },
+   {
+    "stat": "cc",
+    "val": 50,
+    "portee": "equipe",
+    "source": "attaques",
+    "uptime": 0.11,
+    "un": true,
+    "vagues": true
+   },
+   {
+    "stat": "vit",
+    "val": 10,
+    "portee": "equipe",
+    "source": "attaques",
+    "uptime": 0.18,
+    "un": true,
+    "vagues": true
+   }
+  ],
+  "notes": "N'attaque pas (ses dégâts ne comptent pas). Toutes les ~12 s il marque un allié au hasard : seule sa prochaine attaque de base est boostée. Supposé placé à 9+ cases (passif 3★) : +50 % dégâts, +50 % chance crit, +50 % DOT sur 1 attaque, +10 % vitesse 10 s → environ 1 attaque sur 10 de l'équipe boostée (uptime 0,11). Flow State (capacité) : +1 passe par 50 % de chance crit et +10 % vitesse par 25 % → un peu plus de passes 20 s (compté dans l'uptime). Liens : Run marqué → +40 % dégâts, perce tous les ennemis, ralentit 30 % 10 s ; Myukei marqué → +70 000 % dégâts (+125 000 % contre les boss) et +10 % crit : énorme coup pour Myukei (qui a peu de dégâts de base). Esquive non comptée."
+ },
+ {
+  "n": "Qiora",
+  "capa": {
+   "declencheur": "recharge",
+   "un": 125,
+   "vagues": 125,
+   "crit": true,
+   "soi": {
+    "dmg": 25,
+    "dur": 30
+   }
+  },
+  "notes": "Segunda Etapa : un lancer à 125 % puis toutes ses attaques à 125 % pendant 30 s (+25 % dégâts)."
+ },
+ {
+  "n": "Queen",
+  "att_un": 20,
+  "att_vagues": 20,
+  "att_crit": false,
+  "notes": "Synergie Tail Guild (Fairy Tail, 3 persos) : chaque attaque pose 2 ticks de Bleed à 10 %."
+ },
+ {
+  "n": "Rabbit",
+  "att_un": 50,
+  "att_vagues": 80,
+  "att_crit": true,
+  "notes": "Synergie Tokyo's Hunger (Ghoul) : deux fois plus d'éclats. Le texte ne dit pas si les dégâts sont partagés entre les éclats : valeur prudente +50 % contre un boss, +80 % en vagues (plus d'ennemis touchés). Incertain."
+ },
+ {
+  "n": "Radama",
+  "att_un": 0,
+  "att_vagues": 45,
+  "att_crit": false,
+  "dot_un": 40,
+  "dot_vagues": 40,
+  "soi_un": {},
+  "soi_vagues": {
+   "dmg": 9,
+   "cc": 9
+  },
+  "capa": {
+   "declencheur": "recharge",
+   "un": 580,
+   "vagues": 3500,
+   "crit": true
+  },
+  "notes": "Perfect Susan : coup de 200 % toutes les 5 s sur un ennemi à 50 studs → 40 %/s. Bloodlust (kills seulement, 5 par kill à 3★) : rien contre le boss ; en vagues ~20 s pour monter à 50 puis 60 s bloqué à 50 → +10 % dégâts/crit ~90 % du temps et Burn 2 × 30 % ~75 % du temps. Météore : 200 % + Burn 3 × 30 % = 290 % sur tous, lancé 2 fois (synergie Cursed Clan) → 580 contre le boss ; en vagues ~8 ennemis, le 2e météore touche les survivants → ~3500."
+ },
+ {
+  "n": "Raijin",
+  "att_un": 15,
+  "att_vagues": 15,
+  "att_crit": true,
+  "capa": {
+   "declencheur": "recharge",
+   "un": 0,
+   "vagues": 0,
+   "crit": false,
+   "soi": {
+    "dmg": 40,
+    "vit": 40,
+    "dur": 15
+   }
+  },
+  "notes": "Synergie Black Flash (Jujutsu Sorcerer) : 30 % × 50 % = +15. Capacité : +40 % dégâts et vitesse 15 s."
+ },
+ {
+  "n": "Rio",
+  "capa": {
+   "declencheur": "attaques",
+   "n": 20,
+   "un": 290,
+   "vagues": 1700,
+   "crit": true
+  },
+  "ctl": [
+   {
+    "type": "stun",
+    "s": 5,
+    "zone": "carte",
+    "source": "capa",
+    "boss": false
+   },
+   {
+    "type": "stun",
+    "s": 1,
+    "zone": "cible",
+    "source": "passif",
+    "uptime": 0.03,
+    "boss": false
+   }
+  ],
+  "notes": "Za Warudo ne marche QUE pendant un arrêt du temps d'un allié (Dino, Totako (The World), Rio (Heaven), arcane The World de Phantom) : supposé ~1 arrêt toutes les ~100 s (≈ toutes les 20 attaques). À 3★ il allonge l'arrêt de 5 s. Forme Stand Empowered (synergie Brando) : ~2 attaques, chacune 75 % Kick Barrage (+25 %), 25 % Road Roller 400 % sur toute la carte (max 2), + couteaux Bleed 10 × 5 % → ~290 contre le boss, ~1700 en vagues. Seul sans arrêt du temps allié : capacité inutile. Vampiric Blood : −33 % de régénération ; en vagues les ennemis tués marqués deviennent des vampires (1 PV) qui gèlent 1-3 s (petit contrôle)."
+ },
+ {
+  "n": "Rio (Heaven)",
+  "soi_un": {
+   "dmg": 2,
+   "vit": 2,
+   "cd": 16
+  },
+  "soi_vagues": {
+   "dmg": 5,
+   "vit": 5
+  },
+  "capa": {
+   "declencheur": "recharge",
+   "un": 0,
+   "vagues": 0,
+   "crit": false,
+   "soi": {
+    "dmg": 36,
+    "vit": 14,
+    "cc": 14,
+    "cd": 14,
+    "dur": 14.36
+   }
+  },
+  "ctl": [
+   {
+    "type": "stun",
+    "s": 3.6,
+    "zone": "carte",
+    "source": "capa",
+    "boss": false
+   },
+   {
+    "type": "recul",
+    "s": 3.6,
+    "zone": "cible",
+    "source": "capa",
+    "boss": true
+   },
+   {
+    "type": "stun",
+    "s": 3.6,
+    "zone": "cible",
+    "source": "passif",
+    "uptime": 0.05,
+    "boss": false
+   },
+   {
+    "type": "slow",
+    "force": 36,
+    "s": 36,
+    "zone": "cible",
+    "source": "passif",
+    "uptime": 0.3,
+    "boss": false
+   }
+  ],
+  "soutien": [
+   {
+    "stat": "dmg",
+    "val": 36,
+    "portee": "equipe",
+    "source": "capa",
+    "dur": 14.36,
+    "un": true,
+    "vagues": true
+   },
+   {
+    "stat": "vit",
+    "val": 14,
+    "portee": "equipe",
+    "source": "capa",
+    "dur": 14.36,
+    "un": true,
+    "vagues": true
+   },
+   {
+    "stat": "cc",
+    "val": 14,
+    "portee": "equipe",
+    "source": "capa",
+    "dur": 14.36,
+    "un": true,
+    "vagues": true
+   },
+   {
+    "stat": "cd",
+    "val": 14,
+    "portee": "equipe",
+    "source": "capa",
+    "dur": 14.36,
+    "un": true,
+    "vagues": true
+   },
+   {
+    "stat": "ampli",
+    "val": 14,
+    "portee": "equipe",
+    "source": "capa",
+    "dur": 14.36,
+    "un": true,
+    "vagues": true
+   },
+   {
+    "stat": "dmg",
+    "val": 10,
+    "portee": "magiques",
+    "source": "toujours",
+    "un": true,
+    "vagues": false
+   },
+   {
+    "stat": "cd",
+    "val": 36,
+    "portee": "equipe",
+    "source": "attaques",
+    "uptime": 0.45,
+    "un": true,
+    "vagues": false
+   },
+   {
+    "stat": "dmg",
+    "val": 14,
+    "portee": "equipe",
+    "source": "attaques",
+    "uptime": 0.12,
+    "un": true,
+    "vagues": false
+   },
+   {
+    "stat": "vit",
+    "val": 14,
+    "portee": "equipe",
+    "source": "attaques",
+    "uptime": 0.12,
+    "un": true,
+    "vagues": false
+   },
+   {
+    "stat": "dmg",
+    "val": 14,
+    "portee": "equipe",
+    "source": "attaques",
+    "uptime": 0.35,
+    "un": false,
+    "vagues": true
+   },
+   {
+    "stat": "vit",
+    "val": 14,
+    "portee": "equipe",
+    "source": "attaques",
+    "uptime": 0.35,
+    "un": false,
+    "vagues": true
+   },
+   {
+    "stat": "cc",
+    "val": 36,
+    "portee": "physiques",
+    "source": "attaques",
+    "uptime": 0.3,
+    "un": true,
+    "vagues": true
+   },
+   {
+    "stat": "cd",
+    "val": 36,
+    "portee": "physiques",
+    "source": "attaques",
+    "uptime": 0.3,
+    "un": true,
+    "vagues": true
+   }
+  ],
+  "notes": "Lui ne fait pas de dégâts en plus : tout passe par Overwrite, transformé par le coup d'un allié (équipe supposée moitié magique, moitié physique ; ~1 effet toutes les ~20 s sur le boss, ~6 s en vagues). Magique : Burn ou Bleed 14 × 14 % (≈ +10 % pour les alliés magiques contre le boss). Physique : Critically Vulnerable +36 % dégâts crit 36 s (~45 % du temps) ou stun 3,6 s. 3★ : en plus +14 % dégâts/vitesse au type de l'allié 14 s, Hemorrhage et Cauterize PERMANENTS sur le boss (Bleed et Burn de toute l'équipe ×1,5, gros pour les équipes DOT), ou +36 % crit/dégâts crit 36 s (cible du bonus pas claire), ou ralenti 36 %. Capacité (504 s) : arrêt du temps 3,6 s, toute l'équipe +36 % dégâts, +14 % vitesse/crit/dégâts crit, ennemis Vulnerable 14 % pendant 14,36 s, les boss reculent 3,6 s. Rewrite (coup critique garanti / DOT ×1,4 3,6 s) : rare. Synergie Time Stand User : arrêt du temps 3,6 s + 140 % une seule fois par partie (1436 s), non compté."
+ },
+ {
+  "n": "Run",
+  "soi_un": {
+   "dmg": 40,
+   "cc": 30,
+   "cd": 100
+  },
+  "soi_vagues": {
+   "dmg": 45,
+   "cc": 5,
+   "cd": 50
+  },
+  "capa": {
+   "declencheur": "recharge",
+   "un": 0,
+   "vagues": 0,
+   "crit": false,
+   "soi": {}
+  },
+  "notes": "Predator Eye (+50 % crit, +100 % dégâts crit contre un ennemi ralenti/étourdi/qui recule/arrêté) dure jusqu'à son prochain kill à 3★ : contre le boss il reste tout le combat (compté dans soi_un, ×0,6 car l'ennemi doit être contrôlé par l'équipe) ; en vagues il tue vite, presque rien. Destroyer Mode (Egoist des 2 côtés) : +20 % dégâts, +10 % dégâts crit. Synergie Egoist (3 Egoist supposés) : +15 % dégâts, +30 % dégâts crit. Lien Prodigy : +1 % dégâts par passe à un Egoist (max 15 %, ~+5 sur 3 min, ~+10 en vagues). Quand Prodigy le marque : +40 % dégâts, perce tous les ennemis, ralentit 30 % (compté chez Prodigy)."
+ },
+ {
+  "n": "Salamander",
+  "att_un": 66,
+  "att_vagues": 66,
+  "att_crit": false,
+  "notes": "Synergie Tail Guild (Fairy Tail, 3 persos) : chaque attaque pose 2 ticks de Burn à 33 %."
+ },
+ {
+  "n": "Sensei",
+  "soi_un": {
+   "vit": 25
+  },
+  "soi_vagues": {
+   "vit": 25
+  },
+  "notes": "Synergie Destined Team (Team 7) : −20 % de SPA, soit +25 % de vitesse d'attaque."
+ },
+ {
+  "n": "Shaman",
+  "att_un": 30,
+  "att_vagues": 30,
+  "att_crit": false,
+  "soi_un": {
+   "dmg": 3
+  },
+  "capa": {
+   "declencheur": "recharge",
+   "un": 1350,
+   "vagues": 1350,
+   "crit": false,
+   "sans_attaque": 2
+  },
+  "soutien": [
+   {
+    "stat": "ampli",
+    "val": 10,
+    "portee": "equipe",
+    "source": "attaques",
+    "uptime": 0.33,
+    "un": true,
+    "vagues": false
+   }
+  ],
+  "notes": "Capacité : High Orc 45 s avec 300 % de son DPS (≈ 3 × 10 %/s × 45 s = 1350 % au SPA de base, plus s'il attaque plus vite) ; Shadow Empowerment : +20 % vitesse d'attaque à toutes les invocations alliées (durée non donnée, non compté) ; il canalise (temps non donné, ~2 s supposé). Shadow Mage : une attaque sur 3 → Vulnerable 10 % 10 s (~1/3 du temps sur le boss). Synergie Shadow Army (Monarch Servant, 3 persos) : 3 stacks de Spirit Burn à 10 % par attaque (compté 3 ticks = +30, durée non donnée). Lien My Liege : PV des Shadows de Junwo, non compté."
+ },
+ {
+  "n": "Shark",
+  "soi_un": {
+   "cc": 6,
+   "cd": 2
+  },
+  "soi_vagues": {
+   "cc": 6,
+   "cd": 2
+  },
+  "capa": {
+   "declencheur": "recharge",
+   "un": 0,
+   "vagues": 0,
+   "crit": false
+  },
+  "ctl": [
+   {
+    "type": "slow",
+    "force": 25,
+    "s": 15,
+    "zone": "zone",
+    "source": "passif",
+    "uptime": 0.2,
+    "boss": false
+   },
+   {
+    "type": "stun",
+    "s": 5,
+    "zone": "zone",
+    "source": "capa",
+    "boss": false
+   }
+  ],
+  "soutien": [
+   {
+    "stat": "cd",
+    "val": 10,
+    "portee": "equipe",
+    "source": "attaques",
+    "uptime": 0.2,
+    "un": true,
+    "vagues": true
+   },
+   {
+    "stat": "cd",
+    "val": 50,
+    "portee": "equipe",
+    "source": "capa",
+    "dur": 1,
+    "un": true,
+    "vagues": true
+   },
+   {
+    "stat": "cc",
+    "val": 30,
+    "portee": "tag:Akatsuki",
+    "source": "attaques",
+    "uptime": 0.2,
+    "un": true,
+    "vagues": true
+   }
+  ],
+  "notes": "3 flaques d'eau (3★) posées au hasard, changées toutes les 15 s : supposé qu'un ennemi est dedans ~20 % du temps (incertain). Dans une flaque : ralenti 25 %, Critically Vulnerable 10 % (+10 % dégâts crit reçus). Capacité : les ennemis dans les flaques sont bloqués 5 s (ralenti 100 %) et prennent +50 % dégâts crit (durée comptée 1 s car ~20 % de chance d'être dedans). Synergie Red Clouds : +30 % chance crit pour les Akatsuki (lui compris) contre un ennemi dans une flaque/prison. Il ne fait aucun dégât en plus."
+ },
+ {
+  "n": "Sheenka",
+  "notes": "Aucun passif ni capacité : seulement ses attaques de base."
+ },
+ {
+  "n": "Slayer",
+  "att_un": 12,
+  "att_vagues": 75,
+  "att_crit": false,
+  "notes": "50 % lance-flammes (pas de coup, mais Burn 3 × 33 % = 99 %) et 50 % arbalète (coup normal + Bleed 3 × 10 %, perce 1 ennemi). Moyenne contre le boss ≈ +12 (le lance-flammes remplace le coup, sans crit). En vagues l'arbalète touche un 2e ennemi (100 % + 30 %) une fois sur deux → ~+75."
+ },
+ {
+  "n": "Slayer (Berserk)",
+  "soi_un": {
+   "dmg": 10
+  },
+  "soi_vagues": {
+   "dmg": 10
+  },
+  "capa": {
+   "declencheur": "recharge",
+   "un": 180,
+   "vagues": 3500,
+   "crit": false
+  },
+  "soutien": [
+   {
+    "stat": "ampli",
+    "val": 10,
+    "portee": "physiques",
+    "source": "toujours",
+    "un": true,
+    "vagues": true
+   }
+  ],
+  "notes": "Ne peut pas critiquer. Sword Slam : le coup est PARTAGÉ entre la cible et les ennemis à 15 studs → pas de dégâts en plus en vagues. Rage : +1 par attaque, assist ou kill. Contre le boss seulement ses attaques (~25-35 Rage à chaque Outrage) → ~180 % (entre 100 % à 0 Rage et 300 % à 50 Rage, incertain). En vagues la Rage est pleine (100) : 200 % + 4 Burn + 4 Bleed × 50 % sur toute la carte → ~3500 sur ~8 ennemis (une partie des DOT perdue), + Hemorrhage sur les boss. 3★ Wrathful Armor : ennemis à 50 studs +10 % dégâts physiques reçus (lui compris)."
+ },
+ {
+  "n": "Snake",
+  "soi_un": {
+   "cc": 10
+  },
+  "soi_vagues": {
+   "cc": 3,
+   "dmg": 6
+  },
+  "capa": {
+   "declencheur": "recharge",
+   "un": 100,
+   "vagues": 150,
+   "crit": true
+  },
+  "ctl": [
+   {
+    "type": "stun",
+    "s": 5,
+    "zone": "cible",
+    "source": "capa",
+    "boss": false
+   }
+  ],
+  "notes": "Kaburamaru (3★) : +10 % chance crit contre le même ennemi (toujours contre le boss, peu en vagues). Capacité : gèle 5 s, les dégâts reçus pendant le gel tombent à la fin (pas perdus) ; synergie Hashira : petite zone + 100 %. Slayer Mark : après 100 kills/assists il devient Snake (Marked) 75 s → jamais contre le boss ; en vagues ~1/3 du temps, avec ses stats affichées la forme Marked fait ~+20 % de DPS → compté +6 % dégâts."
+ },
+ {
+  "n": "Snake (Marked)",
+  "att_un": 12,
+  "att_vagues": 10,
+  "att_crit": true,
+  "soi_un": {
+   "dmg": 20,
+   "cc": 20,
+   "cd": 20
+  },
+  "soi_vagues": {
+   "dmg": 20,
+   "cc": 20,
+   "cd": 20
+  },
+  "capa": {
+   "declencheur": "recharge",
+   "un": 0,
+   "vagues": 0,
+   "crit": false,
+   "soi": {
+    "dmg": 10,
+    "dur": 50
+   }
+  },
+  "soutien": [
+   {
+    "stat": "cc",
+    "val": 12,
+    "portee": "voisins",
+    "source": "toujours",
+    "un": true,
+    "vagues": true
+   }
+  ],
+  "notes": "Décrit dans sa forme (75 s, puis redevient Snake) : +20 % dégâts, chance crit et dégâts crit. Snake Master : suite à 25 % garantie contre un ennemi sous 50 % PV (boss ~la moitié du temps → +12 ; vagues ~+10). Capacité Bright Red Nichirin 50 s : ignore résistances, debuffs et boucliers + Deteriorate (plus de régénération) : aucun chiffre, valeur prudente +10 % dégâts ; dans une forme de 75 s elle sert une fois (~2/3 du temps). Synergie Hashira : quand il crit, la prochaine attaque de l'allié à sa GAUCHE crit à coup sûr (~+25 % crit pour lui seul, compté +12 pour les 2 voisins)."
+ },
+ {
+  "n": "Sonje",
+  "notes": "Aucun passif ni capacité : seulement ses attaques de base."
+ },
+ {
+  "n": "Sound",
+  "att_un": 0,
+  "att_vagues": 240,
+  "att_crit": true,
+  "soi_un": {
+   "vit": 5
+  },
+  "soi_vagues": {
+   "vit": 3
+  },
+  "capa": {
+   "declencheur": "recharge",
+   "un": 50,
+   "vagues": 1400,
+   "crit": true
+  },
+  "ctl": [
+   {
+    "type": "stun",
+    "s": 2,
+    "zone": "carte",
+    "source": "capa",
+    "boss": false
+   }
+  ],
+  "soutien": [
+   {
+    "stat": "ampli",
+    "val": 25,
+    "portee": "equipe",
+    "source": "attaques",
+    "uptime": 0.06,
+    "un": true,
+    "vagues": true
+   }
+  ],
+  "notes": "Score (max 10, notes à toucher toutes les 30 s) : supposé ~5 contre le boss, ~3 en vagues (les ennemis notés meurent vite). Par Score : +1 % vitesse, +1 cible à la capacité, attaque en chaîne sur un ennemi de plus (90 %, 80 %, 70 %… → ~+240 en vagues, rien contre un boss seul). Capacité : contre un seul ennemi elle s'arrête après 1 coup (50 %) ; en vagues ~13 coups de 50 % +10 % par coup → ~1400, stun 2 s chacun. 3★ Reverb : l'attaque suivante (alliés compris) sur un ennemi noté fait +25 %. Synergie Hashira : Vulnerable 5 % pendant la capacité (très court, non compté)."
+ },
+ {
+  "n": "Speed",
+  "soi_un": {
+   "cc": 20
+  },
+  "soi_vagues": {
+   "cc": 20
+  },
+  "capa": {
+   "declencheur": "recharge",
+   "un": 100,
+   "vagues": 100,
+   "crit": true
+  },
+  "notes": "Capacité (30 s) : 100 % répartis entre tous les ennemis (100 % sur un boss seul, 100 % au total en vagues). Synergie Villain Association : +20 % chance crit (et +25 % esquive, non comptée)."
+ },
+ {
+  "n": "Stack",
+  "att_un": 0,
+  "att_vagues": 100,
+  "att_crit": true,
+  "capa": {
+   "declencheur": "recharge",
+   "un": 100,
+   "vagues": 800,
+   "crit": true
+  },
+  "notes": "Synergie Hollow's Instinct (Hollow) : ses attaques percent 3 ennemis à 50 % après le premier → ~2 ennemis de plus en vagues (+100). Capacité Cero : 100 % sur toute la carte (~8 ennemis)."
+ },
+ {
+  "n": "Star",
+  "ctl": [
+   {
+    "type": "stun",
+    "s": 1,
+    "zone": "cible",
+    "source": "attaques",
+    "chance": 100,
+    "boss": false
+   }
+  ],
+  "notes": "Synergie 10 Year Journey (Elf Journey) : chaque attaque étourdit 1 s (recharge 3 s, il attaque toutes les ≥ 3 s donc à chaque attaque). Pas de dégâts en plus."
+ },
+ {
+  "n": "Streetkid",
+  "att_un": 36,
+  "att_vagues": 36,
+  "att_crit": true,
+  "notes": "Synergie Rookie Edgerunner (Choom) : une attaque de base en plus toutes les 3 attaques (+33 %), avec +30 % chance crit sur ce coup (≈ +36)."
+ }
+]

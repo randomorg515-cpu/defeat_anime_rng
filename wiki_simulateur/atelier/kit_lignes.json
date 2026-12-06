@@ -1,0 +1,7004 @@
+[
+ {
+  "id": "k0001",
+  "en": "Forces every enemy in the base to walk backward for 3 seconds before resuming their advance.",
+  "ou": "unit Aiben",
+  "partie": 1
+ },
+ {
+  "id": "k0002",
+  "en": "Ant focuses in on the closest enemy and pierces them from behind.",
+  "ou": "unit Ant",
+  "partie": 1
+ },
+ {
+  "id": "k0003",
+  "en": "Ant Pierce:",
+  "ou": "unit Ant",
+  "partie": 1
+ },
+ {
+  "id": "k0004",
+  "en": "- 100% DMG",
+  "ou": "unit Ant",
+  "partie": 1
+ },
+ {
+  "id": "k0005",
+  "en": "- Guaranteed Critical Hit",
+  "ou": "unit Ant",
+  "partie": 1
+ },
+ {
+  "id": "k0006",
+  "en": "- 50% chance to apply Fear, otherwise applies Dark Radiance",
+  "ou": "unit Ant",
+  "partie": 1
+ },
+ {
+  "id": "k0007",
+  "en": "Dark Radiance: the enemy takes +20% DMG from Dark units.",
+  "ou": "unit Ant",
+  "partie": 1
+ },
+ {
+  "id": "k0008",
+  "en": "(Fear and Dark Radiance are Unique Amplifiers)",
+  "ou": "unit Ant",
+  "partie": 1
+ },
+ {
+  "id": "k0009",
+  "en": "Whenever Ant lands a Critical Hit, Ant has a 25% chance to apply Fear.",
+  "ou": "unit Ant",
+  "partie": 1
+ },
+ {
+  "id": "k0010",
+  "en": "Synergy | Shadow Army (Requires 3 Monarch Servant units placed)",
+  "ou": "unit Ant",
+  "partie": 1
+ },
+ {
+  "id": "k0011",
+  "en": "Whenever Ant applies Fear, Ant gains +5% ATK Speed for 10s (cap 15%).",
+  "ou": "unit Ant",
+  "partie": 1
+ },
+ {
+  "id": "k0012",
+  "en": "Bond | My Liege (Requires Junwo (Monarch) placed)",
+  "ou": "unit Ant",
+  "partie": 1
+ },
+ {
+  "id": "k0013",
+  "en": "Each Critical Hit Ant performs grants Ant +0.015% DMG (cap 83.3%)",
+  "ou": "unit Ant",
+  "partie": 1
+ },
+ {
+  "id": "k0014",
+  "en": "Your team gains -5% SPA.",
+  "ou": "unit Apa",
+  "partie": 1
+ },
+ {
+  "id": "k0015",
+  "en": "Synergy | Adventurer's Party (Requires 3 Adventurer's Party members placed)",
+  "ou": "unit Apa",
+  "partie": 1
+ },
+ {
+  "id": "k0016",
+  "en": "Boost Speedy Boost to -10%.",
+  "ou": "unit Apa",
+  "partie": 1
+ },
+ {
+  "id": "k0017",
+  "en": "Curses the enemy with the most HP, dealing 400% of his Damage stat and lifting them helplessly for 2 seconds.",
+  "ou": "unit Ari",
+  "partie": 1
+ },
+ {
+  "id": "k0018",
+  "en": "Synergy | Devil Intel (Requires 3 Devil Hunters placed)",
+  "ou": "unit Ari",
+  "partie": 1
+ },
+ {
+  "id": "k0019",
+  "en": "Enemies that survive for 15 seconds become Exposed, taking 25% increased DMG from devil hunters.",
+  "ou": "unit Ari",
+  "partie": 1
+ },
+ {
+  "id": "k0020",
+  "en": "Artist rains down 20 Clay Mines on random spots of the lane.",
+  "ou": "unit Artist",
+  "partie": 1
+ },
+ {
+  "id": "k0021",
+  "en": "Clay Mine:",
+  "ou": "unit Artist",
+  "partie": 1
+ },
+ {
+  "id": "k0022",
+  "en": "- Detonates when walked over, dealing 70% DMG in a small AOE",
+  "ou": "unit Artist",
+  "partie": 1
+ },
+ {
+  "id": "k0023",
+  "en": "- Each detonation increases the DMG of every other Clay Mine by +1%",
+  "ou": "unit Artist",
+  "partie": 1
+ },
+ {
+  "id": "k0024",
+  "en": "- Mines detonate once, then disperse",
+  "ou": "unit Artist",
+  "partie": 1
+ },
+ {
+  "id": "k0025",
+  "en": "- Mines automatically disperse after 20s",
+  "ou": "unit Artist",
+  "partie": 1
+ },
+ {
+  "id": "k0026",
+  "en": "Synergy | Red Clouds (Requires 3 Akatsuki units placed)",
+  "ou": "unit Artist",
+  "partie": 1
+ },
+ {
+  "id": "k0027",
+  "en": "Enemies hit by Clay Mines become Exposed, taking 5% more Magical Damage for 15s.",
+  "ou": "unit Artist",
+  "partie": 1
+ },
+ {
+  "id": "k0028",
+  "en": "Asura Fixates on the enemy with the most HP for 20s, gaining +10% DMG during this time. If the Fixated enemy dies, the needle points to the next enemy with the most HP.",
+  "ou": "unit Asura",
+  "partie": 1
+ },
+ {
+  "id": "k0029",
+  "en": "Fixation:",
+  "ou": "unit Asura",
+  "partie": 1
+ },
+ {
+  "id": "k0030",
+  "en": "- Locks onto the target until it dies",
+  "ou": "unit Asura",
+  "partie": 1
+ },
+ {
+  "id": "k0031",
+  "en": "- Ends if Asura is interrupted (e.g. stunned) or the timer runs out",
+  "ou": "unit Asura",
+  "partie": 1
+ },
+ {
+  "id": "k0032",
+  "en": "Asura deals an Annihilation Strike every 3rd attack against his Fixated target.",
+  "ou": "unit Asura",
+  "partie": 1
+ },
+ {
+  "id": "k0033",
+  "en": "Annihilation Strike:",
+  "ou": "unit Asura",
+  "partie": 1
+ },
+ {
+  "id": "k0034",
+  "en": "- Guaranteed Crit",
+  "ou": "unit Asura",
+  "partie": 1
+ },
+ {
+  "id": "k0035",
+  "en": "Every takedown Asura confirms while Compass Needle is active adds 1 to his Afterglow counter, which carries over between Compass Needles. When it reaches 5 during Compass Needle, he unleashes Afterglow, a devastating barrage of punches that rains down over the whole zone, and the counter resets.",
+  "ou": "unit Asura",
+  "partie": 1
+ },
+ {
+  "id": "k0036",
+  "en": "Afterglow:",
+  "ou": "unit Asura",
+  "partie": 1
+ },
+ {
+  "id": "k0037",
+  "en": "- Full map AOE",
+  "ou": "unit Asura",
+  "partie": 1
+ },
+ {
+  "id": "k0038",
+  "en": "- 200% DMG",
+  "ou": "unit Asura",
+  "partie": 1
+ },
+ {
+  "id": "k0039",
+  "en": "Atomic starts channeling his mana, not attacking in the process, eventually releasing his nuclear magic.",
+  "ou": "unit Atomic",
+  "partie": 1
+ },
+ {
+  "id": "k0040",
+  "en": "Atomic:",
+  "ou": "unit Atomic",
+  "partie": 1
+ },
+ {
+  "id": "k0041",
+  "en": "- Channels for 10s",
+  "ou": "unit Atomic",
+  "partie": 1
+ },
+ {
+  "id": "k0042",
+  "en": "- Deals x3 DMG to the entire map",
+  "ou": "unit Atomic",
+  "partie": 1
+ },
+ {
+  "id": "k0043",
+  "en": "- Deals 15 ticks of Burn to each enemy hit, dealing 25% DMG each",
+  "ou": "unit Atomic",
+  "partie": 1
+ },
+ {
+  "id": "k0044",
+  "en": "- After the Burn is finished, enemies are left Cauterized permanently (they take 1.5x Burn DMG)",
+  "ou": "unit Atomic",
+  "partie": 1
+ },
+ {
+  "id": "k0045",
+  "en": "If both allies adjacent to Atomic are Magical, Atomic gains +15% Magical DMG.",
+  "ou": "unit Atomic",
+  "partie": 1
+ },
+ {
+  "id": "k0046",
+  "en": "If Atomic's basic attack is negated in any way - shields, dodging, nullifying or interrupting - he instantly follows up with another basic attack that deals 150% DMG.",
+  "ou": "unit Atomic",
+  "partie": 1
+ },
+ {
+  "id": "k0047",
+  "en": "Atomic always blocks the first incoming attack / debuff from a unique enemy.",
+  "ou": "unit Atomic",
+  "partie": 1
+ },
+ {
+  "id": "k0048",
+  "en": "Light up the whole battlefield, damaging every enemy for 5 seconds.",
+  "ou": "unit Badi",
+  "partie": 1
+ },
+ {
+  "id": "k0049",
+  "en": "Every attack also ignites the ground under the target, splitting the hit's damage among every enemy caught in the area.",
+  "ou": "unit Badi",
+  "partie": 1
+ },
+ {
+  "id": "k0050",
+  "en": "Bald targets the strongest enemy on the field and strikes them multiple times, dealing 200% DMG total to them.",
+  "ou": "unit Bald",
+  "partie": 1
+ },
+ {
+  "id": "k0051",
+  "en": "Synergy | C-Class Hero (Requires 3 Hero Association units placed)",
+  "ou": "unit Bald",
+  "partie": 1
+ },
+ {
+  "id": "k0052",
+  "en": "Bald deals +20% DMG to enemies above 50% HP.",
+  "ou": "unit Bald",
+  "partie": 1
+ },
+ {
+  "id": "k0053",
+  "en": "Bald (Serious) chooses a move from his Serious Series based on the situation:",
+  "ou": "unit Bald (Serious)",
+  "partie": 1
+ },
+ {
+  "id": "k0054",
+  "en": "Omnidirectional Serious Punch",
+  "ou": "unit Bald (Serious)",
+  "partie": 1
+ },
+ {
+  "id": "k0055",
+  "en": "If a Boss-Class enemy is in front of all other enemies, or there are only Boss-Class enemies on the field:",
+  "ou": "unit Bald (Serious)",
+  "partie": 1
+ },
+ {
+  "id": "k0056",
+  "en": "- Single target (Boss-Class only)",
+  "ou": "unit Bald (Serious)",
+  "partie": 1
+ },
+ {
+  "id": "k0057",
+  "en": "- 600% DMG",
+  "ou": "unit Bald (Serious)",
+  "partie": 1
+ },
+ {
+  "id": "k0058",
+  "en": "Serious Sneeze",
+  "ou": "unit Bald (Serious)",
+  "partie": 1
+ },
+ {
+  "id": "k0059",
+  "en": "If an enemy is within 30 studs of the base:",
+  "ou": "unit Bald (Serious)",
+  "partie": 1
+ },
+ {
+  "id": "k0060",
+  "en": "- Giant cone AOE",
+  "ou": "unit Bald (Serious)",
+  "partie": 1
+ },
+ {
+  "id": "k0061",
+  "en": "- 2s of Walking Backwards to every enemy hit",
+  "ou": "unit Bald (Serious)",
+  "partie": 1
+ },
+ {
+  "id": "k0062",
+  "en": "Serious Table Flip",
+  "ou": "unit Bald (Serious)",
+  "partie": 1
+ },
+ {
+  "id": "k0063",
+  "en": "If there are 15+ enemies on the field:",
+  "ou": "unit Bald (Serious)",
+  "partie": 1
+ },
+ {
+  "id": "k0064",
+  "en": "- 150% DMG to every enemy hit",
+  "ou": "unit Bald (Serious)",
+  "partie": 1
+ },
+ {
+  "id": "k0065",
+  "en": "Serious Side Hops",
+  "ou": "unit Bald (Serious)",
+  "partie": 1
+ },
+ {
+  "id": "k0066",
+  "en": "If no other requirement is met:",
+  "ou": "unit Bald (Serious)",
+  "partie": 1
+ },
+ {
+  "id": "k0067",
+  "en": "- Self buff (not stackable)",
+  "ou": "unit Bald (Serious)",
+  "partie": 1
+ },
+ {
+  "id": "k0068",
+  "en": "- +25% ATK Speed and +25% DMG for 15s",
+  "ou": "unit Bald (Serious)",
+  "partie": 1
+ },
+ {
+  "id": "k0069",
+  "en": "(Priority when requirements overlap: Omnidirectional Serious Punch, then Serious Sneeze, then Serious Table Flip)",
+  "ou": "unit Bald (Serious)",
+  "partie": 1
+ },
+ {
+  "id": "k0070",
+  "en": "Bald (Serious) has an innate 50% Crit Chance that cannot be raised higher. After landing 10 Crits, Bald (Serious) performs a random move from Killer Move: Serious Series at half strength.",
+  "ou": "unit Bald (Serious)",
+  "partie": 1
+ },
+ {
+  "id": "k0071",
+  "en": "(Doesn't affect the ability's cooldown. Doesn't include Serious Chop.)",
+  "ou": "unit Bald (Serious)",
+  "partie": 1
+ },
+ {
+  "id": "k0072",
+  "en": "Whenever Bald (Serious) or a Hero Association ally is attacked by an enemy, Bald (Serious) counters with a Serious Chop.",
+  "ou": "unit Bald (Serious)",
+  "partie": 1
+ },
+ {
+  "id": "k0073",
+  "en": "Serious Chop:",
+  "ou": "unit Bald (Serious)",
+  "partie": 1
+ },
+ {
+  "id": "k0074",
+  "en": "- Single target",
+  "ou": "unit Bald (Serious)",
+  "partie": 1
+ },
+ {
+  "id": "k0075",
+  "en": "- Stuns the enemy for 3s",
+  "ou": "unit Bald (Serious)",
+  "partie": 1
+ },
+ {
+  "id": "k0076",
+  "en": "(20s CD)",
+  "ou": "unit Bald (Serious)",
+  "partie": 1
+ },
+ {
+  "id": "k0077",
+  "en": "Synergy | Z-Class Hero (Requires 3 Hero Association units placed)",
+  "ou": "unit Bald (Serious)",
+  "partie": 1
+ },
+ {
+  "id": "k0078",
+  "en": "Every 20 takedowns Bald (Serious) confirms, he performs a random move from Killer Move: Serious Series at half strength.",
+  "ou": "unit Bald (Serious)",
+  "partie": 1
+ },
+ {
+  "id": "k0079",
+  "en": "Rains reishi bombs, splitting 100% of her Damage stat evenly across every enemy in the base (one bomb each).",
+  "ou": "unit Bambie",
+  "partie": 1
+ },
+ {
+  "id": "k0080",
+  "en": "Every 5th attack also hits 3 extra random enemies for full damage, on top of her normal target.",
+  "ou": "unit Bambie",
+  "partie": 1
+ },
+ {
+  "id": "k0081",
+  "en": "Synergy | Sternritter (Requires 3 Quincy Blood units placed)",
+  "ou": "unit Bambie",
+  "partie": 1
+ },
+ {
+  "id": "k0082",
+  "en": "Bombardment now applies Reverb to the 3 extra targets.",
+  "ou": "unit Bambie",
+  "partie": 1
+ },
+ {
+  "id": "k0083",
+  "en": "Reverb:",
+  "ou": "unit Bambie",
+  "partie": 1
+ },
+ {
+  "id": "k0084",
+  "en": "- The next attack on the enemy deals +25% DMG (allies' included)",
+  "ou": "unit Bambie",
+  "partie": 1
+ },
+ {
+  "id": "k0085",
+  "en": "Beast transforms into the Beast Titan and hurls a rock at the highest HP enemy on the field, dealing +30% damage in a medium AOE.",
+  "ou": "unit Beast",
+  "partie": 1
+ },
+ {
+  "id": "k0086",
+  "en": "Bond | Yeagers (Requires Ereh placed)",
+  "ou": "unit Beast",
+  "partie": 1
+ },
+ {
+  "id": "k0087",
+  "en": "Enemies struck by Beast take 25% more damage from Ereh's summons permanently.",
+  "ou": "unit Beast",
+  "partie": 1
+ },
+ {
+  "id": "k0088",
+  "en": "On Bera's next reload, she loads her gun with Explosive Bullets. Bera cannot proc Rounds Expert while the gun is loaded with this ammo.",
+  "ou": "unit Bera",
+  "partie": 1
+ },
+ {
+  "id": "k0089",
+  "en": "Explosive Bullets:",
+  "ou": "unit Bera",
+  "partie": 1
+ },
+ {
+  "id": "k0090",
+  "en": "- Medium AOE on hit",
+  "ou": "unit Bera",
+  "partie": 1
+ },
+ {
+  "id": "k0091",
+  "en": "- 85% DMG",
+  "ou": "unit Bera",
+  "partie": 1
+ },
+ {
+  "id": "k0092",
+  "en": "Bera has a Bullets Meter and shoots a constant stream of ammunition with her basic attack (3 bullets a second, 60 bullets). Once her Bullets run out, she takes time to reload her gun, which is based off her current ATK Speed.",
+  "ou": "unit Bera",
+  "partie": 1
+ },
+ {
+  "id": "k0093",
+  "en": "Each Bullet Bera shoots has a chance to have a different effect.",
+  "ou": "unit Bera",
+  "partie": 1
+ },
+ {
+  "id": "k0094",
+  "en": "Slowing Bullet (5% Chance)",
+  "ou": "unit Bera",
+  "partie": 1
+ },
+ {
+  "id": "k0095",
+  "en": "- Applies a 15% Slow for 5s",
+  "ou": "unit Bera",
+  "partie": 1
+ },
+ {
+  "id": "k0096",
+  "en": "- 50% DMG",
+  "ou": "unit Bera",
+  "partie": 1
+ },
+ {
+  "id": "k0097",
+  "en": "Flaming Bullet (10% Chance)",
+  "ou": "unit Bera",
+  "partie": 1
+ },
+ {
+  "id": "k0098",
+  "en": "- Applies Burn for 8 Ticks that deal 10% DMG each",
+  "ou": "unit Bera",
+  "partie": 1
+ },
+ {
+  "id": "k0099",
+  "en": "- 60% DMG",
+  "ou": "unit Bera",
+  "partie": 1
+ },
+ {
+  "id": "k0100",
+  "en": "Bleeding Bullet (10% Chance)",
+  "ou": "unit Bera",
+  "partie": 1
+ },
+ {
+  "id": "k0101",
+  "en": "- Applies Bleed for 8 Ticks that deal 10% DMG each",
+  "ou": "unit Bera",
+  "partie": 1
+ },
+ {
+  "id": "k0102",
+  "en": "Piercing Bullet (15% Chance)",
+  "ou": "unit Bera",
+  "partie": 1
+ },
+ {
+  "id": "k0103",
+  "en": "- Pierces through 3 enemies and ignores shields",
+  "ou": "unit Bera",
+  "partie": 1
+ },
+ {
+  "id": "k0104",
+  "en": "- 75% DMG",
+  "ou": "unit Bera",
+  "partie": 1
+ },
+ {
+  "id": "k0105",
+  "en": "Synergy | Edgerunner (Requires 3 Choom units placed)",
+  "ou": "unit Bera",
+  "partie": 1
+ },
+ {
+  "id": "k0106",
+  "en": "When Bera loads her gun with Explosive Bullets via Exploding Ammunition, the last bullet she shoots out has new effects.",
+  "ou": "unit Bera",
+  "partie": 1
+ },
+ {
+  "id": "k0107",
+  "en": "Enhanced Explosive Bullet",
+  "ou": "unit Bera",
+  "partie": 1
+ },
+ {
+  "id": "k0108",
+  "en": "- Huge AOE",
+  "ou": "unit Bera",
+  "partie": 1
+ },
+ {
+  "id": "k0109",
+  "en": "- 150% DMG",
+  "ou": "unit 4A",
+  "partie": 1
+ },
+ {
+  "id": "k0110",
+  "en": "- Leaves enemies Cauterized",
+  "ou": "unit Bera",
+  "partie": 1
+ },
+ {
+  "id": "k0111",
+  "en": "Synergy | Blood Frenzy (Requires 3 Devils placed)",
+  "ou": "unit Blood",
+  "partie": 1
+ },
+ {
+  "id": "k0112",
+  "en": "Killing an enemy boosts DMG by 5% for 10 seconds, up to 35%.",
+  "ou": "unit Blood",
+  "partie": 1
+ },
+ {
+  "id": "k0113",
+  "en": "Activates her Bankai for 60 seconds - her attacks apply Bleed (25% of the hit dealt over 3s), any damage she deals (attack or bleed) heals all summons for 50%, but her own attack speed is reduced by 20%.",
+  "ou": "unit Blood Captain",
+  "partie": 1
+ },
+ {
+  "id": "k0114",
+  "en": "Synergy | True Bankai (Requires 3 Soul Reapers placed)",
+  "ou": "unit Blood Captain",
+  "partie": 1
+ },
+ {
+  "id": "k0115",
+  "en": "Heal all summons for 50% of damage done whilst Blood Bankai is active.",
+  "ou": "unit Blood Captain",
+  "partie": 1
+ },
+ {
+  "id": "k0116",
+  "en": "Damaging a bleeding enemy deals extra damage.",
+  "ou": "unit Blood Captain",
+  "partie": 1
+ },
+ {
+  "id": "k0117",
+  "en": "Launch 25 bombs across all enemies!",
+  "ou": "unit Bomb (Hybrid)",
+  "partie": 1
+ },
+ {
+  "id": "k0118",
+  "en": "Each attack throws 5 explosive cards, each hitting a different random enemy for 1/5 of the damage.",
+  "ou": "unit Bomb (Hybrid)",
+  "partie": 1
+ },
+ {
+  "id": "k0119",
+  "en": "Turns his laser into a piercing beam, dealing 100% of his Damage stat to every enemy in its path instead of just one.",
+  "ou": "unit Brawler",
+  "partie": 1
+ },
+ {
+  "id": "k0120",
+  "en": "Synergy | Limit Break (Requires 3 Super Warriors placed)",
+  "ou": "unit Brawler",
+  "partie": 1
+ },
+ {
+  "id": "k0121",
+  "en": "If at least 3 Super Warriors are active, every 25 seconds a random Super Warrior enters Limit Break for 10 seconds, gaining 50% DMG and 15% Attack Speed.",
+  "ou": "unit Brawler",
+  "partie": 1
+ },
+ {
+  "id": "k0122",
+  "en": "CATEGORY: PHYSICAL",
+  "ou": "unit Buffy",
+  "partie": 1
+ },
+ {
+  "id": "k0123",
+  "en": "Evolve into:",
+  "ou": "unit Buffy",
+  "partie": 1
+ },
+ {
+  "id": "k0124",
+  "en": "Grows giant and stomps every enemy on the map for 2x damage.",
+  "ou": "unit Buffy (Joy)",
+  "partie": 1
+ },
+ {
+  "id": "k0125",
+  "en": "CATEGORY: MAGICAL",
+  "ou": "unit Busan",
+  "partie": 1
+ },
+ {
+  "id": "k0126",
+  "en": "Captain latches onto the enemy with the most HP on the field and performs a rapid Spin Slash.",
+  "ou": "unit Captain",
+  "partie": 1
+ },
+ {
+  "id": "k0127",
+  "en": "Spin Slash:",
+  "ou": "unit Captain",
+  "partie": 1
+ },
+ {
+  "id": "k0128",
+  "en": "- Hits 10 times for 30% DMG each",
+  "ou": "unit Captain",
+  "partie": 1
+ },
+ {
+  "id": "k0129",
+  "en": "- Instantly activates Titan Killer (if already active, extends its current duration by 10s)",
+  "ou": "unit Captain",
+  "partie": 1
+ },
+ {
+  "id": "k0130",
+  "en": "- Applies Deteriorate to the targeted enemy for 10s",
+  "ou": "unit Captain",
+  "partie": 1
+ },
+ {
+  "id": "k0131",
+  "en": "Deteriorate: the enemy stops regenerating",
+  "ou": "unit Captain",
+  "partie": 1
+ },
+ {
+  "id": "k0132",
+  "en": "After securing a Takedown on a boss-class enemy, Captain enters a bloodlusted state, Titan Killer. This state lasts 30s.",
+  "ou": "unit Captain",
+  "partie": 1
+ },
+ {
+  "id": "k0133",
+  "en": "Titan Killer:",
+  "ou": "unit Captain",
+  "partie": 1
+ },
+ {
+  "id": "k0134",
+  "en": "- +30% Boss DMG to boss-class enemies under 50% HP",
+  "ou": "unit Captain",
+  "partie": 1
+ },
+ {
+  "id": "k0135",
+  "en": "- Every boss-class enemy kill extends the duration of Titan Killer by 10s (cap 60s at once)",
+  "ou": "unit Captain",
+  "partie": 1
+ },
+ {
+  "id": "k0136",
+  "en": "- Fixates on boss-class enemies",
+  "ou": "unit Captain",
+  "partie": 1
+ },
+ {
+  "id": "k0137",
+  "en": "Fixation: locks onto a boss-class enemy until it dies, only targeting boss-class enemies. Ends if Captain is interrupted (e.g. stunned) or Titan Killer runs out.",
+  "ou": "unit Captain",
+  "partie": 1
+ },
+ {
+  "id": "k0138",
+  "en": "Unrivaled Titan Killer gains an additional effect.",
+  "ou": "unit Captain",
+  "partie": 1
+ },
+ {
+  "id": "k0139",
+  "en": "- An additional +70% Boss DMG to boss-class enemies under 10% HP",
+  "ou": "unit Captain",
+  "partie": 1
+ },
+ {
+  "id": "k0140",
+  "en": "Bond | Ackermans (Requires Kami placed)",
+  "ou": "unit Captain",
+  "partie": 1
+ },
+ {
+  "id": "k0141",
+  "en": "Captain gains +50% Boss DMG.",
+  "ou": "unit Captain",
+  "partie": 1
+ },
+ {
+  "id": "k0142",
+  "en": "Synergy | Black Flash (Requires 3 Jujutsu Sorcerers placed)",
+  "ou": "unit Choco",
+  "partie": 1
+ },
+ {
+  "id": "k0143",
+  "en": "Have a 30% chance to follow your attack up with a Black Flash, dealing 50% of your damage.",
+  "ou": "unit Choco",
+  "partie": 1
+ },
+ {
+  "id": "k0144",
+  "en": "Summons a giant flame spear, dealing 100% of his Damage stat to every enemy on the map.",
+  "ou": "unit Choi",
+  "partie": 1
+ },
+ {
+  "id": "k0145",
+  "en": "Synergy | Dungeon Experts (Requires 3 Leveling units placed)",
+  "ou": "unit Choi",
+  "partie": 1
+ },
+ {
+  "id": "k0146",
+  "en": "Flame Annihilation sets the whole zone on fire for 10 seconds. Every enemy in it takes 3 ticks of Burn, each dealing 60% of his damage (once per enemy).",
+  "ou": "unit Choi",
+  "partie": 1
+ },
+ {
+  "id": "k0147",
+  "en": "Latch onto all enemies, stunning them for 3 seconds and making them take 20% more damage from all sources while stunned.",
+  "ou": "unit Control",
+  "partie": 1
+ },
+ {
+  "id": "k0148",
+  "en": "Crimson leaps into the middle of the map and brings down a huge slash, dealing 100% DMG to all enemies.",
+  "ou": "unit Crimson",
+  "partie": 1
+ },
+ {
+  "id": "k0149",
+  "en": "- Applies +20% Broken to all enemies for 10s",
+  "ou": "unit Crimson",
+  "partie": 1
+ },
+ {
+  "id": "k0150",
+  "en": "Whenever Crimson attacks an enemy that is Slowed, the duration of that Slow increases by 1s (cap of +10s per instance / enemy).",
+  "ou": "unit Crimson",
+  "partie": 1
+ },
+ {
+  "id": "k0151",
+  "en": "When Crimson damages an enemy inflicted by any type of DOT, apply 20% Slow for 5s.",
+  "ou": "unit Crimson",
+  "partie": 1
+ },
+ {
+  "id": "k0152",
+  "en": "Physical allies deal +10% DMG to enemies that are Slowed or Broken, +20% if both",
+  "ou": "unit Crimson",
+  "partie": 1
+ },
+ {
+  "id": "k0153",
+  "en": "Crusher sends out a wave of rockets, hitting the entire map, dealing 150% DMG and leaves enemies Burning for 4 ticks that deal 25% DMG each.",
+  "ou": "unit Crusher",
+  "partie": 1
+ },
+ {
+  "id": "k0154",
+  "en": "Crusher has an innate +50% DMG and +50% Crit DMG, but is unable to be affected by any ally buffs and or debuffs.",
+  "ou": "unit Crusher",
+  "partie": 1
+ },
+ {
+  "id": "k0155",
+  "en": "(Crusher is still affected by trait buffs, star buffs, and any self inflicted buffs.)",
+  "ou": "unit Crusher",
+  "partie": 1
+ },
+ {
+  "id": "k0156",
+  "en": "Crusher has a 33% Chance to Follow-Up with another basic attack after hitting a Critical Strike. This Follow-Up also applies Bleed for 4 ticks that deal 50% DMG each.",
+  "ou": "unit Crusher",
+  "partie": 1
+ },
+ {
+  "id": "k0157",
+  "en": "Bond | Sandevistan (Requires Streetkid (Ts) placed)",
+  "ou": "unit Crusher",
+  "partie": 1
+ },
+ {
+  "id": "k0158",
+  "en": "After Crusher or Streetkid (Ts) confirm a Boss-Class Enemy Takedown, both units activate their Sandevistans for 8s. This timer refreshes if a Boss-Class Enemy is defeated while their Sandevistans are active.",
+  "ou": "unit Crusher",
+  "partie": 1
+ },
+ {
+  "id": "k0159",
+  "en": "Crusher's Sandevistan",
+  "ou": "unit Crusher",
+  "partie": 1
+ },
+ {
+  "id": "k0160",
+  "en": "- +35% DOT DMG",
+  "ou": "unit Crusher",
+  "partie": 1
+ },
+ {
+  "id": "k0161",
+  "en": "- +50% Crit Chance",
+  "ou": "unit Crusher",
+  "partie": 1
+ },
+ {
+  "id": "k0162",
+  "en": "- +50% Dodge Chance",
+  "ou": "unit Crusher",
+  "partie": 1
+ },
+ {
+  "id": "k0163",
+  "en": "- Relentless Merc Follow-Up Chance increased to 66%",
+  "ou": "unit Crusher",
+  "partie": 1
+ },
+ {
+  "id": "k0164",
+  "en": "CATEGORY: MAGICAL / Hero Association",
+  "ou": "unit Cyborg",
+  "partie": 1
+ },
+ {
+  "id": "k0165",
+  "en": "Evolves into:",
+  "ou": "unit Cyborg",
+  "partie": 1
+ },
+ {
+  "id": "k0166",
+  "en": "Cyborg (Tanktop) charges electricity in his arms and fires bolts and small rockets at every enemy on the field.",
+  "ou": "unit Cyborg (Tanktop)",
+  "partie": 1
+ },
+ {
+  "id": "k0167",
+  "en": "- 100% DMG to every enemy",
+  "ou": "unit Cyborg (Tanktop)",
+  "partie": 1
+ },
+ {
+  "id": "k0168",
+  "en": "- 0.5s Stun",
+  "ou": "unit Cyborg (Tanktop)",
+  "partie": 1
+ },
+ {
+  "id": "k0169",
+  "en": "Synergy | S-Class Hero (Requires 3 Hero Association units placed)",
+  "ou": "unit Cyborg (Tanktop)",
+  "partie": 1
+ },
+ {
+  "id": "k0170",
+  "en": "Cyborg (Tanktop) deals +30% DMG to enemies that are Stunned, Slowed, Suspended, Walking Backwards, or afflicted by any other type of CC.",
+  "ou": "unit Cyborg (Tanktop)",
+  "partie": 1
+ },
+ {
+  "id": "k0171",
+  "en": "Demon creates Temptation World, trapping the 5 enemies closest to the base in his domain.",
+  "ou": "unit Demon",
+  "partie": 1
+ },
+ {
+  "id": "k0172",
+  "en": "Temptation World:",
+  "ou": "unit Demon",
+  "partie": 1
+ },
+ {
+  "id": "k0173",
+  "en": "- Traps 5 enemies",
+  "ou": "unit Demon",
+  "partie": 1
+ },
+ {
+  "id": "k0174",
+  "en": "- Stuns enemies for 2.5s",
+  "ou": "unit Demon",
+  "partie": 1
+ },
+ {
+  "id": "k0175",
+  "en": "- Silences normal and elite enemies for 2.5s",
+  "ou": "unit Demon",
+  "partie": 1
+ },
+ {
+  "id": "k0176",
+  "en": "- Once they fall out of the stun, trapped enemies take 50% DMG",
+  "ou": "unit Demon",
+  "partie": 1
+ },
+ {
+  "id": "k0177",
+  "en": "Bond | Absolute Loyalty (Requires Mirumu placed)",
+  "ou": "unit Demon",
+  "partie": 1
+ },
+ {
+  "id": "k0178",
+  "en": "If Demon uses Despair Time while Mirumu's Torrential Domination is active, Temptation World becomes empowered.",
+  "ou": "unit Demon",
+  "partie": 1
+ },
+ {
+  "id": "k0179",
+  "en": "Empowered Temptation World:",
+  "ou": "unit Demon",
+  "partie": 1
+ },
+ {
+  "id": "k0180",
+  "en": "- Traps 10 enemies",
+  "ou": "unit Demon",
+  "partie": 1
+ },
+ {
+  "id": "k0181",
+  "en": "- Affected enemies take 5% more Magical Damage permanently",
+  "ou": "unit Demon",
+  "partie": 1
+ },
+ {
+  "id": "k0182",
+  "en": "- Once enemies fall out of stun, instantly deals 125% damage to them",
+  "ou": "unit Demon",
+  "partie": 1
+ },
+ {
+  "id": "k0183",
+  "en": "Dino's stand stops time for 3 seconds.",
+  "ou": "unit Dino",
+  "partie": 1
+ },
+ {
+  "id": "k0184",
+  "en": "The World throws 3 separate barrages of knives at the 3 closest enemies, each hitting 5 times for 100% DMG total per barrage, and applying Dino's Pursuit to each of them.",
+  "ou": "unit Dino",
+  "partie": 1
+ },
+ {
+  "id": "k0185",
+  "en": "Each consecutive attack against the same enemy grants +3% DMG, stacking up to 5 times. Switching targets resets all stacks.",
+  "ou": "unit Dino",
+  "partie": 1
+ },
+ {
+  "id": "k0186",
+  "en": "At 5 stacks, on the next hit The World stuns the target for 2.5s and throws a knife at them, dealing 60% DMG on impact and leaving the target Bleeding for 5 ticks, each dealing 20% DMG.",
+  "ou": "unit Dino",
+  "partie": 1
+ },
+ {
+  "id": "k0187",
+  "en": "If an enemy dies from Dino's Bleed, The World's cooldown is brought down by 5 seconds.",
+  "ou": "unit Dino",
+  "partie": 1
+ },
+ {
+  "id": "k0188",
+  "en": "Synergy | Horse Race Participant (Requires 3 Ball Race units placed)",
+  "ou": "unit Dino",
+  "partie": 1
+ },
+ {
+  "id": "k0189",
+  "en": "Dino does +50% DMG to any bleeding enemy.",
+  "ou": "unit Dino",
+  "partie": 1
+ },
+ {
+  "id": "k0190",
+  "en": "Dominator charges up his energy before rushing down an enemy, dealing 100% DMG to the target and applying 10 ticks of Burn for 20% DMG each. The attack also pierces enemies behind the target for 10 ticks of Burn, each dealing 10% DMG.",
+  "ou": "unit Dominator",
+  "partie": 1
+ },
+ {
+  "id": "k0191",
+  "en": "After activating this ability, Dominator transforms into Dominator (White).",
+  "ou": "unit Dominator",
+  "partie": 1
+ },
+ {
+  "id": "k0192",
+  "en": "(Usable with 60 True Power)",
+  "ou": "unit Dominator",
+  "partie": 1
+ },
+ {
+  "id": "k0193",
+  "en": "Whenever Dominator secures a takedown, 1 Charge gets added to True Power (cap 60). At 60 True Power, Dominator can activate Meteoric Burst.",
+  "ou": "unit Dominator",
+  "partie": 1
+ },
+ {
+  "id": "k0194",
+  "en": "Dominator's basic attacks apply 3 ticks of Burn for 10% DMG each. Each time Dominator's Burn confirms a takedown, his basic attack's Burn ticks get 1% stronger (cap 50% DMG per tick). Resets if Dominator transforms, is re-placed, or you leave the game / switch servers.",
+  "ou": "unit Dominator",
+  "partie": 1
+ },
+ {
+  "id": "k0195",
+  "en": "Synergy | God Level Threat (Requires 3 Villain Association units placed)",
+  "ou": "unit Dominator",
+  "partie": 1
+ },
+ {
+  "id": "k0196",
+  "en": "Whenever Dominator secures a takedown on an enemy with his own Burn applied, that Burn spreads to the closest enemy, which takes the exact amount of Burn left over.",
+  "ou": "unit Dominator",
+  "partie": 1
+ },
+ {
+  "id": "k0197",
+  "en": "Dracula releases his restraints: a blood explosion hits every enemy on the field for 100% of his DMG, inflicts Fear on all of them for 10s and makes them Bleed for 10 ticks of 10% of his DMG each.",
+  "ou": "unit Dracula",
+  "partie": 1
+ },
+ {
+  "id": "k0198",
+  "en": "Fear:",
+  "ou": "unit Dracula",
+  "partie": 1
+ },
+ {
+  "id": "k0199",
+  "en": "- 5% Slow",
+  "ou": "unit Dracula",
+  "partie": 1
+ },
+ {
+  "id": "k0200",
+  "en": "- +15% DMG taken from all sources when within 50 studs of the base",
+  "ou": "unit Dracula",
+  "partie": 1
+ },
+ {
+  "id": "k0201",
+  "en": "- Does not stack",
+  "ou": "unit Dracula",
+  "partie": 1
+ },
+ {
+  "id": "k0202",
+  "en": "Takedowns / Assists against Bleeding enemies grant Dracula 1 Soul. When Dracula has 5 Souls, his next basic attack applies Fear onto the enemy (see his ability for what Fear does).",
+  "ou": "unit Dracula",
+  "partie": 1
+ },
+ {
+  "id": "k0203",
+  "en": "Takedowns / Assists against Feared enemies grant Dracula 1 Blood Drop. When Dracula has 5 Blood Drops, his next basic attack applies Bleed for 6 ticks, each dealing 6% DMG.",
+  "ou": "unit Dracula",
+  "partie": 1
+ },
+ {
+  "id": "k0204",
+  "en": "Dracula deals +10% DMG to Feared enemies, and +10% DMG to Bleeding enemies.",
+  "ou": "unit Dracula",
+  "partie": 1
+ },
+ {
+  "id": "k0205",
+  "en": "Elf Mage's attacks always pierce through enemies.",
+  "ou": "unit Elf Mage",
+  "partie": 1
+ },
+ {
+  "id": "k0206",
+  "en": "Synergy | 10 Year Journey (Requires 3 Elf Journey units placed)",
+  "ou": "unit Elf Mage",
+  "partie": 1
+ },
+ {
+  "id": "k0207",
+  "en": "Elf Mage also casts two bolts of Judradjim alongside her basic attack, each dealing 33% of her damage and ignoring shields.",
+  "ou": "unit Elf Mage",
+  "partie": 1
+ },
+ {
+  "id": "k0208",
+  "en": "Bond | The Hero Party (Requires Hero placed)",
+  "ou": "unit Elf Mage",
+  "partie": 1
+ },
+ {
+  "id": "k0209",
+  "en": "Whenever Hero casts Hero's Strike, instantly cast Zoltraak for 400% damage at the closest enemy (doesn't pierce).",
+  "ou": "unit Elf Mage",
+  "partie": 1
+ },
+ {
+  "id": "k0210",
+  "en": "Periodically summons a Titan that converts its own HP into damage against enemies.",
+  "ou": "unit Ereh",
+  "partie": 1
+ },
+ {
+  "id": "k0211",
+  "en": "Bond | Yeagers (Requires Beast placed)",
+  "ou": "unit Ereh",
+  "partie": 1
+ },
+ {
+  "id": "k0212",
+  "en": "If Ereh confirms a takedown on an enemy who was struck by Beast within the last 5s, follow up with a basic attack instantly (summon).",
+  "ou": "unit Ereh",
+  "partie": 1
+ },
+ {
+  "id": "k0213",
+  "en": "Every attack slows the target's movement speed.",
+  "ou": "unit Euno",
+  "partie": 1
+ },
+ {
+  "id": "k0214",
+  "en": "Channels, then detonates a massive explosion hitting every enemy in the base for 5x normal damage.",
+  "ou": "unit Explosion",
+  "partie": 1
+ },
+ {
+  "id": "k0215",
+  "en": "Your magical units get 10% DMG boost.",
+  "ou": "unit Explosion",
+  "partie": 1
+ },
+ {
+  "id": "k0216",
+  "en": "Boost Explosive Boost to 20%.",
+  "ou": "unit Explosion",
+  "partie": 1
+ },
+ {
+  "id": "k0217",
+  "en": "Decrease SPA by 50% for 10 seconds.",
+  "ou": "unit Fan",
+  "partie": 1
+ },
+ {
+  "id": "k0218",
+  "en": "Each basic attack performs 2 additional bonus attacks. Bonus attack damage is lowered by 33%.",
+  "ou": "unit Fan",
+  "partie": 1
+ },
+ {
+  "id": "k0219",
+  "en": "Engulfs your sword in flames for 60 seconds - attacks apply Burn, dealing 10% damage per tick, but your own attack speed is reduced by 20%.",
+  "ou": "unit Fire Captain",
+  "partie": 1
+ },
+ {
+  "id": "k0220",
+  "en": "Assisting in killing enemies whilst Fire Bankai is active revives enemies at 50% HP.",
+  "ou": "unit Fire Captain",
+  "partie": 1
+ },
+ {
+  "id": "k0221",
+  "en": "Deal +50% DMG to burning enemies.",
+  "ou": "unit Fire Captain",
+  "partie": 1
+ },
+ {
+  "id": "k0222",
+  "en": "Revived enemies apply 3 stacks of burn.",
+  "ou": "unit Fire Captain",
+  "partie": 1
+ },
+ {
+  "id": "k0223",
+  "en": "Engulfs the battlefield in flame, dealing 100% of his Damage stat to every enemy on the map.",
+  "ou": "unit Gab",
+  "partie": 1
+ },
+ {
+  "id": "k0224",
+  "en": "Attacks apply 3 stacks of Bleed, each tick dealing 10% of his DMG.",
+  "ou": "unit Gab",
+  "partie": 1
+ },
+ {
+  "id": "k0225",
+  "en": "Ability applies 5 stacks of Burn, each tick dealing 15% of his DMG.",
+  "ou": "unit Gab",
+  "partie": 1
+ },
+ {
+  "id": "k0226",
+  "en": "Opens 10 gates in sequence, each firing a spear at the same target.",
+  "ou": "unit Gigamash",
+  "partie": 1
+ },
+ {
+  "id": "k0227",
+  "en": "Boosts his damage and attack speed by 1.5x for 20 seconds.",
+  "ou": "unit Gometa",
+  "partie": 1
+ },
+ {
+  "id": "k0228",
+  "en": "Every attack stuns the target, stopping them in place.",
+  "ou": "unit Gowo",
+  "partie": 1
+ },
+ {
+  "id": "k0229",
+  "en": "Freezes every enemy in the lane for 5 seconds - pure crowd control, no bonus damage.",
+  "ou": "unit Gowo (Awakened)",
+  "partie": 1
+ },
+ {
+  "id": "k0230",
+  "en": "Synergy | Tail Guild (Requires 3 Fairy Tail units placed)",
+  "ou": "unit Grey",
+  "partie": 1
+ },
+ {
+  "id": "k0231",
+  "en": "Every third attack Grey lands on an enemy Freezes it for 2s.",
+  "ou": "unit Grey",
+  "partie": 1
+ },
+ {
+  "id": "k0232",
+  "en": "Griffon marks 3 random enemies with Brand of Sacrifice. The enemies take 15% more damage.",
+  "ou": "unit Griffon",
+  "partie": 1
+ },
+ {
+  "id": "k0233",
+  "en": "Griffon is unable to attack in his current state. An evolution is required to unlock his full potential.",
+  "ou": "unit Griffon",
+  "partie": 1
+ },
+ {
+  "id": "k0234",
+  "en": "Removes every numbered buff (Damage, SPA, Crit Chance, Crit Damage) from all allies and places them on himself for 25 seconds (up to +150% each). During this time allies have 50% longer attack cooldowns and their active abilities are silenced. Once it ends, Griffon (Dark) has a 2x longer attack cooldown for 25 seconds.",
+  "ou": "unit Griffon (Dark)",
+  "partie": 1
+ },
+ {
+  "id": "k0235",
+  "en": "Whenever an enemy is within 35 studs of the base, summons Zodd with HP equal to 2x Griffon (Dark)'s current Damage. When Zodd dies attacking an enemy, that enemy is Vulnerable (takes 10% more damage) for 25s. Only 1 Zodd can exist at a time. (25s CD)",
+  "ou": "unit Griffon (Dark)",
+  "partie": 1
+ },
+ {
+  "id": "k0236",
+  "en": "Any enemy Griffon (Dark) attacks is marked with God's Brand of Sacrifice. If he kills a marked enemy with a Critical Strike, it is resurrected as an ally at 25% HP. Works on Boss enemies.",
+  "ou": "unit Griffon (Dark)",
+  "partie": 1
+ },
+ {
+  "id": "k0237",
+  "en": "When God's Hand is used, enemies within 50 studs of the base are Slowed by 75% for 2.5s.",
+  "ou": "unit Griffon (Dark)",
+  "partie": 1
+ },
+ {
+  "id": "k0238",
+  "en": "Reaches his hand out and closes it, pulling every enemy on the map to the center and holding them there for 7.5 seconds. Each enemy can only be pulled once - Boss-class enemies and enemies that were already pulled are slowed by 30% for 7.5 seconds instead. Affected enemies take 20% of his Damage per second. Once it ends, enemies start walking forward again.",
+  "ou": "unit Griffon (Light)",
+  "partie": 1
+ },
+ {
+  "id": "k0239",
+  "en": "Allies placed adjacent to Griffon (Light) receive a 35% Critical Damage buff and a 5% Critical Chance buff.",
+  "ou": "unit Griffon (Light)",
+  "partie": 1
+ },
+ {
+  "id": "k0240",
+  "en": "When an enemy is about to reach the base, negate all HP lost and debuffs applied from the hit, and push it back to the middle of the map. Works once per enemy, across all players. (500s Global CD)",
+  "ou": "unit Griffon (Light)",
+  "partie": 1
+ },
+ {
+  "id": "k0241",
+  "en": "Summons 5 floating rifles that fire continuously at the target for 10 seconds, each shot dealing reduced damage.",
+  "ou": "unit Gummy",
+  "partie": 1
+ },
+ {
+  "id": "k0242",
+  "en": "Hero strikes the leading enemy for 250% DMG and inflicts 5 stacks of Bleed. Ignores Shields/Evasion.",
+  "ou": "unit Hero",
+  "partie": 1
+ },
+ {
+  "id": "k0243",
+  "en": "Securing a takedown lowers Hero's Strike's cooldown by 2s (1s cooldown). Doesn't work on Hero's Strike.",
+  "ou": "unit Hero",
+  "partie": 1
+ },
+ {
+  "id": "k0244",
+  "en": "Bond | The Hero Party (Requires Elf Mage placed)",
+  "ou": "unit Hero",
+  "partie": 1
+ },
+ {
+  "id": "k0245",
+  "en": "Every 10 takedowns Elf Mage confirms, instantly cast Hero's Strike ignoring its cooldown (20s cooldown). Hero's Strike's current cooldown doesn't reset and keeps ticking.",
+  "ou": "unit Hero",
+  "partie": 1
+ },
+ {
+  "id": "k0246",
+  "en": "Place him in Infinite Tower: his takedowns and assists on waves 100-199 evolve him into Hunter (Monster) (Secret), right where he stands.",
+  "ou": "unit Hunter",
+  "partie": 1
+ },
+ {
+  "id": "k0247",
+  "en": "Hunter (Cosmic) copies the ability of the unit directly to his right, inheriting its effects, cooldowns, and any restrictions or requirements that may apply (such as not being stackable, or downsides like self stun).",
+  "ou": "unit Hunter (Cosmic)",
+  "partie": 1
+ },
+ {
+  "id": "k0248",
+  "en": "If the ability's effectiveness depends on a resource, charge count, or other variable, Hunter (Cosmic) uses the unit's current value when copying the ability. The copied ability's cooldown matches that of the original unit +20s, including the current cooldown state.",
+  "ou": "unit Hunter (Cosmic)",
+  "partie": 1
+ },
+ {
+  "id": "k0249",
+  "en": "(CD = the copied ability's CD + 20s)",
+  "ou": "unit Hunter (Cosmic)",
+  "partie": 1
+ },
+ {
+  "id": "k0250",
+  "en": "Hunter (Cosmic) marks an enemy with a Subspace Portal that follows under them. If Hunter (Cosmic) attacks this enemy, he immediately follows up with Roaring Aura Sky Ripple.",
+  "ou": "unit Hunter (Cosmic)",
+  "partie": 1
+ },
+ {
+  "id": "k0251",
+  "en": "Roaring Aura Sky Ripple:",
+  "ou": "unit Hunter (Cosmic)",
+  "partie": 1
+ },
+ {
+  "id": "k0252",
+  "en": "- +100% Crit DMG",
+  "ou": "unit Hunter (Cosmic)",
+  "partie": 1
+ },
+ {
+  "id": "k0253",
+  "en": "- Leaves the enemy 20% Broken for 10s",
+  "ou": "unit Hunter (Cosmic)",
+  "partie": 1
+ },
+ {
+  "id": "k0254",
+  "en": "If Hunter (Cosmic) is afflicted by a Status Effect, he becomes Immune to that Status Effect until a new one is procced onto him.",
+  "ou": "unit Hunter (Cosmic)",
+  "partie": 1
+ },
+ {
+  "id": "k0255",
+  "en": "Whenever Hunter (Cosmic) copies an ability, he gains 1 Cosmic Knowledge (cap 5). At max stacks his next attack has additional effects.",
+  "ou": "unit Hunter (Cosmic)",
+  "partie": 1
+ },
+ {
+  "id": "k0256",
+  "en": "5 Cosmic Knowledge:",
+  "ou": "unit Hunter (Cosmic)",
+  "partie": 1
+ },
+ {
+  "id": "k0257",
+  "en": "- Consume all stacks",
+  "ou": "unit Hunter (Cosmic)",
+  "partie": 1
+ },
+ {
+  "id": "k0258",
+  "en": "2 enemies now get marked with Subspace Portals.",
+  "ou": "unit Hunter (Cosmic)",
+  "partie": 1
+ },
+ {
+  "id": "k0259",
+  "en": "Additionally, if an ally is to hit an enemy marked with a Subspace Portal, Hunter (Cosmic) will instantly follow-up on that enemy with Roaring Aura Sky Ripple.",
+  "ou": "unit Hunter (Cosmic)",
+  "partie": 1
+ },
+ {
+  "id": "k0260",
+  "en": "Against a lone enemy, the Subspace Portal stays open and this follow-up can trigger once every 9s.",
+  "ou": "unit Hunter (Cosmic)",
+  "partie": 1
+ },
+ {
+  "id": "k0261",
+  "en": "Hunter (Monster) rushes down the weakest enemy (that has taken damage) on the field and performs a barrage of 6 blows, each dealing 25% DMG, and leaving the enemy 10% Broken if they're under 10% HP.",
+  "ou": "unit Hunter (Monster)",
+  "partie": 1
+ },
+ {
+  "id": "k0262",
+  "en": "Place him in Infinite Tower: his takedowns and assists on waves 200-300 evolve him into Hunter (Cosmic) (Cosmic), right where he stands.",
+  "ou": "unit Hunter (Monster)",
+  "partie": 1
+ },
+ {
+  "id": "k0263",
+  "en": "Synergy | Dragon Level Threat (Requires 3 Villain Association units placed)",
+  "ou": "unit Hunter (Monster)",
+  "partie": 1
+ },
+ {
+  "id": "k0264",
+  "en": "Hunter (Monster) has a 50% chance to Follow-Up with a basic attack after Water Stream Rock Smashing Fist.",
+  "ou": "unit Hunter (Monster)",
+  "partie": 1
+ },
+ {
+  "id": "k0265",
+  "en": "CATEGORY: PHYSICAL / Soul Reaper",
+  "ou": "unit Ibiko",
+  "partie": 1
+ },
+ {
+  "id": "k0266",
+  "en": "Evolves into",
+  "ou": "unit Ibiko",
+  "partie": 1
+ },
+ {
+  "id": "k0267",
+  "en": "Unleashes a devastating slash, hitting every enemy on the map - 4x his normal attack damage against his current target, 2x against every other enemy.",
+  "ou": "unit Ibiko (Chains)",
+  "partie": 1
+ },
+ {
+  "id": "k0268",
+  "en": "Gain 25% DMG and -10% SPA.",
+  "ou": "unit Ibiko (Chains)",
+  "partie": 1
+ },
+ {
+  "id": "k0269",
+  "en": "CATEGORY: PHYSICAL / Soul Reaper / Hollow",
+  "ou": "unit Ibiko (Hollow)",
+  "partie": 1
+ },
+ {
+  "id": "k0270",
+  "en": "Fires a 213-stud piercing beam, dealing 500% of his Damage stat to every enemy in its path.",
+  "ou": "unit Ibiko (Mugen)",
+  "partie": 1
+ },
+ {
+  "id": "k0271",
+  "en": "Synergy | Egoist (Requires 3 Egoists placed)",
+  "ou": "unit Ikabi",
+  "partie": 1
+ },
+ {
+  "id": "k0272",
+  "en": "Attacks against the same enemy increase all Egoist character's DMG by 10% for 10 seconds, up to 50%.",
+  "ou": "unit Ikabi",
+  "partie": 1
+ },
+ {
+  "id": "k0273",
+  "en": "For 30 seconds, allied critical strikes deal an extra 50% damage and Ikabi has halved attack speed.",
+  "ou": "unit Ikabi (Ego)",
+  "partie": 1
+ },
+ {
+  "id": "k0274",
+  "en": "Forces every enemy in the base to walk backward for 5 seconds before resuming their advance.",
+  "ou": "unit Ipachi",
+  "partie": 1
+ },
+ {
+  "id": "k0275",
+  "en": "Ipachi's Amaterasu deals 4% of his Damage stat per tick (up from 2%).",
+  "ou": "unit Ipachi",
+  "partie": 1
+ },
+ {
+  "id": "k0276",
+  "en": "Synergy | Tsukuyomi (Requires 3 Cursed Clan units placed)",
+  "ou": "unit Ipachi",
+  "partie": 1
+ },
+ {
+  "id": "k0277",
+  "en": "Attacking an enemy 5 times applies Tsukuyomi, freezing it for 2 seconds and causing it to take +25% damage for the duration (25s cooldown per enemy - every placed Ipachi shares the same 5-hit counter on a given enemy).",
+  "ou": "unit Ipachi",
+  "partie": 1
+ },
+ {
+  "id": "k0278",
+  "en": "-15% SPA.",
+  "ou": "unit Isel",
+  "partie": 1
+ },
+ {
+  "id": "k0279",
+  "en": "Basic attacks bounce up to 5 times, dealing 50% reduced damage with each bounce.",
+  "ou": "unit Jaji",
+  "partie": 1
+ },
+ {
+  "id": "k0280",
+  "en": "Only usable in Resurreccion. Jaw's claws glow and extend as he slashes at the enemy closest to the base, dealing +50% DMG as a guaranteed Critical Hit.",
+  "ou": "unit Jaw",
+  "partie": 1
+ },
+ {
+  "id": "k0281",
+  "en": "Whenever Jaw confirms a Takedown, he gains 1 Resurreccion Energy. At 15 Resurreccion Energy, he unveils his Resurreccion form for 45s. He does not gain Resurreccion Energy while in this form.",
+  "ou": "unit Jaw",
+  "partie": 1
+ },
+ {
+  "id": "k0282",
+  "en": "Resurreccion:",
+  "ou": "unit Jaw",
+  "partie": 1
+ },
+ {
+  "id": "k0283",
+  "en": "- +10% Crit Chance",
+  "ou": "unit Jaw",
+  "partie": 1
+ },
+ {
+  "id": "k0284",
+  "en": "- +15% Crit DMG",
+  "ou": "unit Jaw",
+  "partie": 1
+ },
+ {
+  "id": "k0285",
+  "en": "- +10% ATK Speed",
+  "ou": "unit Jaw",
+  "partie": 1
+ },
+ {
+  "id": "k0286",
+  "en": "For every enemy Jaw confirms a Takedown on, his Crit DMG increases by 5% (up to 50%) while in Resurreccion. Never resets unless he is replaced or the game is left.",
+  "ou": "unit Jaw",
+  "partie": 1
+ },
+ {
+  "id": "k0287",
+  "en": "Synergy | Hollow's Instinct (Requires 3 Hollow units placed)",
+  "ou": "unit Jaw",
+  "partie": 1
+ },
+ {
+  "id": "k0288",
+  "en": "Each Takedown gives 2 Resurreccion Energy instead of 1.",
+  "ou": "unit Jaw",
+  "partie": 1
+ },
+ {
+  "id": "k0289",
+  "en": "If Jazz's hit leaves an enemy at or under 10% HP, follow up with a Scorpion Knife. On a takedown, the knife goes to the closest enemy instead.",
+  "ou": "unit Jazz",
+  "partie": 1
+ },
+ {
+  "id": "k0290",
+  "en": "Scorpion Knife:",
+  "ou": "unit Jazz",
+  "partie": 1
+ },
+ {
+  "id": "k0291",
+  "en": "- Applies 5 ticks of Bleed for 5% Damage each",
+  "ou": "unit Jazz",
+  "partie": 1
+ },
+ {
+  "id": "k0292",
+  "en": "- Applies 5% Slow for 5s",
+  "ou": "unit Jazz",
+  "partie": 1
+ },
+ {
+  "id": "k0293",
+  "en": "Synergy | The Doves (Requires 3 Ghoul Investigator units placed)",
+  "ou": "unit Jazz",
+  "partie": 1
+ },
+ {
+  "id": "k0294",
+  "en": "When following up with Scorpion Knives, throw out 4 extra knives that target random enemies, applying the same effects.",
+  "ou": "unit Jazz",
+  "partie": 1
+ },
+ {
+  "id": "k0295",
+  "en": "Joe drinks Herbal Tea, granting himself and allies within 1 tile of him on both sides +3% ATK Speed and +5% Crit Chance for 10s. Herbal Tea Regeneration cannot stack.",
+  "ou": "unit Joe (Act 1)",
+  "partie": 1
+ },
+ {
+  "id": "k0296",
+  "en": "While Joe (Act 1) is active: for every 30 minutes he is placed, a random zone you have unlocked becomes Golden for 5 minutes. While you are in that zone, every 10s Joe (Act 1) rolls a 5% chance to dig up 1 Corpse Part (Act 2) - the evolution material for Joe (Act 2). Once he digs one up, that zone stops being Golden.",
+  "ou": "unit Joe (Act 1)",
+  "partie": 1
+ },
+ {
+  "id": "k0297",
+  "en": "Joe shoots nails that deal 100% DMG each. Each Nail Shot has a 25% chance to follow up with another Nail Shot dealing 25% DMG.",
+  "ou": "unit Joe (Act 1)",
+  "partie": 1
+ },
+ {
+  "id": "k0298",
+  "en": "Joe drinks Herbal Tea, granting himself and allies within 2 tiles of him on both sides +5% ATK Speed and +10% Crit Chance for 10s. Herbal Tea Regeneration cannot stack.",
+  "ou": "unit Joe (Act 2)",
+  "partie": 1
+ },
+ {
+  "id": "k0299",
+  "en": "While Joe (Act 2) is active: for every 30 minutes he is placed, a random zone you have unlocked becomes Golden for 5 minutes. While you are in that zone, every 10s Joe (Act 2) rolls a 1% chance to dig up 1 Corpse Part (Act 3) - the evolution material for Joe (Act 3). Once he digs one up, that zone stops being Golden.",
+  "ou": "unit Joe (Act 2)",
+  "partie": 1
+ },
+ {
+  "id": "k0300",
+  "en": "Joe shoots nails that deal 100% DMG each. Every third attack, Tusk Act 2 shoots a Golden Nail at the same enemy, dealing 100% DMG, which splits on contact to hit three more enemies for 50% DMG each.",
+  "ou": "unit Joe (Act 2)",
+  "partie": 1
+ },
+ {
+  "id": "k0301",
+  "en": "Joe drinks Herbal Tea, granting himself and allies within 3 tiles of him on both sides +10% ATK Speed and +15% Crit Chance for 10s. Herbal Tea Regeneration cannot stack.",
+  "ou": "unit Joe (Act 3)",
+  "partie": 1
+ },
+ {
+  "id": "k0302",
+  "en": "While Joe (Act 3) is active: for every 30 minutes he is placed, a random zone you have unlocked becomes Golden for 5 minutes. While you are in that zone, every 10s Joe (Act 3) rolls a 0.5% chance to dig up 1 Corpse Part (Act 4) - the evolution material for Joe (Act 4). Once he digs one up, that zone stops being Golden.",
+  "ou": "unit Joe (Act 3)",
+  "partie": 1
+ },
+ {
+  "id": "k0303",
+  "en": "Joe shoots nails that deal 100% DMG each. Attacking a Boss grants 1 Dark Determination (cap 10); each stack grants +4% DMG to Bosses.",
+  "ou": "unit Joe (Act 3)",
+  "partie": 1
+ },
+ {
+  "id": "k0304",
+  "en": "At 10 Dark Determination, Joe's next Boss-targeted attack consumes all stacks and Tusk Act 3 shoots 4 extra Wormhole Nails.",
+  "ou": "unit Joe (Act 3)",
+  "partie": 1
+ },
+ {
+  "id": "k0305",
+  "en": "Wormhole Nails:",
+  "ou": "unit Joe (Act 3)",
+  "partie": 1
+ },
+ {
+  "id": "k0306",
+  "en": "- Deal 50% DMG each",
+  "ou": "unit Joe (Act 3)",
+  "partie": 1
+ },
+ {
+  "id": "k0307",
+  "en": "- Leave the enemy 3% Critically Vulnerable per shot for 30s (not stackable via more Wormhole Nails)",
+  "ou": "unit Joe (Act 3)",
+  "partie": 1
+ },
+ {
+  "id": "k0308",
+  "en": "Synergy | Birthmark (Requires 3 Birthmark units placed)",
+  "ou": "unit Joe (Act 3)",
+  "partie": 1
+ },
+ {
+  "id": "k0309",
+  "en": "Tusk's Wormhole becomes Empowered.",
+  "ou": "unit Joe (Act 3)",
+  "partie": 1
+ },
+ {
+  "id": "k0310",
+  "en": "- Deal 75% DMG each",
+  "ou": "unit Joe (Act 3)",
+  "partie": 1
+ },
+ {
+  "id": "k0311",
+  "en": "- Leave the enemy 5% Critically Vulnerable per shot permanently (not stackable via more Wormhole Nails)",
+  "ou": "unit Joe (Act 3)",
+  "partie": 1
+ },
+ {
+  "id": "k0312",
+  "en": "Joe sends out Tusk Act 4 to perform a Tusk Beatdown on the enemy with the most Infinite Spin procs (at least 20).",
+  "ou": "unit Joe (Act 4)",
+  "partie": 1
+ },
+ {
+  "id": "k0313",
+  "en": "Tusk Beatdown:",
+  "ou": "unit Joe (Act 4)",
+  "partie": 1
+ },
+ {
+  "id": "k0314",
+  "en": "- The enemy is stunned in place and its Infinite Spin is paused during the beatdown",
+  "ou": "unit Joe (Act 4)",
+  "partie": 1
+ },
+ {
+  "id": "k0315",
+  "en": "- Hits once per Infinite Spin proc on the enemy, each hit dealing 5% DMG",
+  "ou": "unit Joe (Act 4)",
+  "partie": 1
+ },
+ {
+  "id": "k0316",
+  "en": "- The final hit deals 1% DMG per proc (60 procs = 60% DMG)",
+  "ou": "unit Joe (Act 4)",
+  "partie": 1
+ },
+ {
+  "id": "k0317",
+  "en": "- The enemy keeps its Infinite Spin count afterwards",
+  "ou": "unit Joe (Act 4)",
+  "partie": 1
+ },
+ {
+  "id": "k0318",
+  "en": "- An enemy can only be Tusk Beatdowned once",
+  "ou": "unit Joe (Act 4)",
+  "partie": 1
+ },
+ {
+  "id": "k0319",
+  "en": "Joe's basic attacks apply Infinite Spin: a DOT that procs once every second, cannot be dispelled (only paused), and gains new effects the more it has procced. Each enemy has its own counter, and it is applied only once - later attacks don't add to it.",
+  "ou": "unit Joe (Act 4)",
+  "partie": 1
+ },
+ {
+  "id": "k0320",
+  "en": "0-8 procs: deals 5% DMG per tick",
+  "ou": "unit Joe (Act 4)",
+  "partie": 1
+ },
+ {
+  "id": "k0321",
+  "en": "9-19 procs: +5% DMG per tick, each tick applies 1% Slow (cap 10%)",
+  "ou": "unit Joe (Act 4)",
+  "partie": 1
+ },
+ {
+  "id": "k0322",
+  "en": "20-54 procs: +5% DMG per tick, each tick applies 1% Vulnerable (cap 10%), and the enemy can be hit by Arigato, Mozzarella",
+  "ou": "unit Joe (Act 4)",
+  "partie": 1
+ },
+ {
+  "id": "k0323",
+  "en": "Perfect Spin gains a new effect.",
+  "ou": "unit Joe (Act 4)",
+  "partie": 1
+ },
+ {
+  "id": "k0324",
+  "en": "55+ procs: +5% DMG per tick, and the Slow and Vulnerable caps increase to 20%.",
+  "ou": "unit Joe (Act 4)",
+  "partie": 1
+ },
+ {
+  "id": "k0325",
+  "en": "Each tick of Infinite Spin makes the enemy take 1% more DMG from \"Ball Race\" units (cap 20%).",
+  "ou": "unit Joe (Act 4)",
+  "partie": 1
+ },
+ {
+  "id": "k0326",
+  "en": "Johi casts a spell which grants all allies ATK Speed for 25s.",
+  "ou": "unit Johi",
+  "partie": 1
+ },
+ {
+  "id": "k0327",
+  "en": "Johi grants +2% ATK Speed to the entire team for each ally of the element that is the most represented on the team.",
+  "ou": "unit Johi",
+  "partie": 1
+ },
+ {
+  "id": "k0328",
+  "en": "(e.g. 7 Earth, 2 Fire and 1 Light allies = +14% ATK Speed for every ally)",
+  "ou": "unit Johi",
+  "partie": 1
+ },
+ {
+  "id": "k0329",
+  "en": "Synergy | Dungeon Expert (Requires 3 Leveling units placed)",
+  "ou": "unit Johi",
+  "partie": 1
+ },
+ {
+  "id": "k0330",
+  "en": "Booster grants +3% ATK Speed per ally instead of +2%.",
+  "ou": "unit Johi",
+  "partie": 1
+ },
+ {
+  "id": "k0331",
+  "en": "Killed enemies have a chance to rise as a free bonus ally soldier.",
+  "ou": "unit Junwo",
+  "partie": 1
+ },
+ {
+  "id": "k0332",
+  "en": "Summons Ant and Crimson, each carrying HP equal to 100% of his Damage stat, converted into damage on their next hit.",
+  "ou": "unit Junwo (Monarch)",
+  "partie": 1
+ },
+ {
+  "id": "k0333",
+  "en": "Killed enemies have a chance to rise as a free bonus ally soldier. Attacks deal damage to all enemies near the attack zone.",
+  "ou": "unit Junwo (Monarch)",
+  "partie": 1
+ },
+ {
+  "id": "k0335",
+  "en": "Bond | Crimson's Loyalty (Requires Crimson placed)",
+  "ou": "unit Junwo (Monarch)",
+  "partie": 1
+ },
+ {
+  "id": "k0336",
+  "en": "Junwo gains +10% DMG.",
+  "ou": "unit Junwo (Monarch)",
+  "partie": 1
+ },
+ {
+  "id": "k0337",
+  "en": "Bond | Ant's Loyalty (Requires Ant placed)",
+  "ou": "unit Junwo (Monarch)",
+  "partie": 1
+ },
+ {
+  "id": "k0338",
+  "en": "Junwo gains +30% Crit DMG.",
+  "ou": "unit Junwo (Monarch)",
+  "partie": 1
+ },
+ {
+  "id": "k0339",
+  "en": "Bond | Shaman's Loyalty (Requires Shaman placed)",
+  "ou": "unit Junwo (Monarch)",
+  "partie": 1
+ },
+ {
+  "id": "k0340",
+  "en": "Junwo gains -5% Ability Cooldown.",
+  "ou": "unit Junwo (Monarch)",
+  "partie": 1
+ },
+ {
+  "id": "k0341",
+  "en": "Bond | Ackermans (Requires Captain placed)",
+  "ou": "unit Kami",
+  "partie": 1
+ },
+ {
+  "id": "k0342",
+  "en": "- +5% ATK Speed after landing an attack (cap 50%)",
+  "ou": "unit Kami",
+  "partie": 1
+ },
+ {
+  "id": "k0343",
+  "en": "- Resets if debuffed or attacked by an enemy",
+  "ou": "unit Kami",
+  "partie": 1
+ },
+ {
+  "id": "k0344",
+  "en": "Synergy | Destined Team (Requires 3 Team 7 units placed)",
+  "ou": "unit Karusa",
+  "partie": 1
+ },
+ {
+  "id": "k0345",
+  "en": "+2.5% Damage, +2.5% Attack Speed. Exposes the enemy's weak point, increasing the Critical Strike Damage of all Team 7 units by +25%.",
+  "ou": "unit Karusa",
+  "partie": 1
+ },
+ {
+  "id": "k0346",
+  "en": "50% chance to steal a Trait Shard from an enemy.",
+  "ou": "unit Kazuma",
+  "partie": 1
+ },
+ {
+  "id": "k0347",
+  "en": "Your team gains 5% critical strike chance.",
+  "ou": "unit Kazuma",
+  "partie": 1
+ },
+ {
+  "id": "k0348",
+  "en": "Boost Lucky Boost to 10%.",
+  "ou": "unit Kazuma",
+  "partie": 1
+ },
+ {
+  "id": "k0349",
+  "en": "Ken's Kagune has a 50% chance on impact to ricochet to the closest enemy, dealing 50% less damage.",
+  "ou": "unit Ken",
+  "partie": 1
+ },
+ {
+  "id": "k0350",
+  "en": "Synergy | Tokyo's Hunger (Requires 3 Ghoul units placed)",
+  "ou": "unit Ken",
+  "partie": 1
+ },
+ {
+  "id": "k0351",
+  "en": "Redirected attacks apply Bleed for 3 ticks for 15% Damage each.",
+  "ou": "unit Ken",
+  "partie": 1
+ },
+ {
+  "id": "k0352",
+  "en": "Instantly gains 30 Hunger. Deals no damage.",
+  "ou": "unit Ken (Centipede)",
+  "partie": 1
+ },
+ {
+  "id": "k0353",
+  "en": "His attacks slam the ground: enemies within 10 studs of the target take 40% of the hit's damage.",
+  "ou": "unit Ken (Centipede)",
+  "partie": 1
+ },
+ {
+  "id": "k0354",
+  "en": "Every 1s that passes builds 1 Hunger (max 120); each enemy he damaged that dies removes 10 Hunger.",
+  "ou": "unit Ken (Centipede)",
+  "partie": 1
+ },
+ {
+  "id": "k0355",
+  "en": "30+ Hunger: +15% Damage, +10% Crit Chance.",
+  "ou": "unit Ken (Centipede)",
+  "partie": 1
+ },
+ {
+  "id": "k0356",
+  "en": "60+ Hunger: +50% Damage, +25% Crit Chance, +25% Crit Damage.",
+  "ou": "unit Ken (Centipede)",
+  "partie": 1
+ },
+ {
+  "id": "k0357",
+  "en": "100+ Hunger: +100% Damage, +100% Crit Chance, +50% Crit Damage.",
+  "ou": "unit Ken (Centipede)",
+  "partie": 1
+ },
+ {
+  "id": "k0358",
+  "en": "Tiers do not stack.",
+  "ou": "unit Ken (Centipede)",
+  "partie": 2
+ },
+ {
+  "id": "k0359",
+  "en": "When Hunger is 10 or above, his attacks apply Bleed for 2 ticks. Each tick deals Hunger% of the hit's damage (20 Hunger = 20%).",
+  "ou": "unit Ken (Centipede)",
+  "partie": 2
+ },
+ {
+  "id": "k0360",
+  "en": "Bloodlusted Frenzy instantly gains 50 Hunger instead of 30, plus +10% Damage for 10s.",
+  "ou": "unit Ken (Centipede)",
+  "partie": 2
+ },
+ {
+  "id": "k0361",
+  "en": "Whenever attacking an enemy who is Slowed, Stunned or Walking Backwards, follows up with his Kagune: hits 2 times on the targeted enemy for 100% Damage (total).",
+  "ou": "unit Ken (Investigator)",
+  "partie": 2
+ },
+ {
+  "id": "k0362",
+  "en": "If One-Eyed Investigator confirms a takedown, follows up with a basic attack on the closest enemy. One-Eyed Investigator can proc on this follow-up attack if its conditions are met (chains up to 3 follow-up attacks, so One-Eyed Investigator can proc up to 4 times from a single attack).",
+  "ou": "unit Ken (Investigator)",
+  "partie": 2
+ },
+ {
+  "id": "k0363",
+  "en": "One-Eyed Investigator is empowered: the Kagune hits 3 times for 125% Damage (total), and all of his hits execute enemies that are Hemorrhaged or Bleeding and under 5% HP (bosses included).",
+  "ou": "unit Ken (Investigator)",
+  "partie": 2
+ },
+ {
+  "id": "k0364",
+  "en": "Levitate lifts all enemies into the air with her psychic powers and leaves them Suspended for 2s. Once finished, Levitate slams them into the ground for 125% DMG.",
+  "ou": "unit Levitate",
+  "partie": 2
+ },
+ {
+  "id": "k0365",
+  "en": "Suspended:",
+  "ou": "unit Levitate",
+  "partie": 2
+ },
+ {
+  "id": "k0366",
+  "en": "- Enemies are lifted into the air (Stunned)",
+  "ou": "unit Levitate",
+  "partie": 2
+ },
+ {
+  "id": "k0367",
+  "en": "- When dropped they are Silenced for as long as they were Suspended",
+  "ou": "unit Levitate",
+  "partie": 2
+ },
+ {
+  "id": "k0368",
+  "en": "Every enemy Suspended via Psychic Suspension takes +5% DMG per enemy affected by Psychic Suspension (cap 50% DMG). This effect fades when enemies are dropped from Suspension.",
+  "ou": "unit Levitate",
+  "partie": 2
+ },
+ {
+  "id": "k0369",
+  "en": "While Psychic Suspension is active, Levitate creates a Psychic Barrier around herself. If she is attacked while this barrier is up, the attack gets deflected to an enemy in the form of a 2s Stun.",
+  "ou": "unit Levitate",
+  "partie": 2
+ },
+ {
+  "id": "k0370",
+  "en": "Psychic Suspension's Slam now does 150% DMG.",
+  "ou": "unit Levitate",
+  "partie": 2
+ },
+ {
+  "id": "k0371",
+  "en": "Light transforms her blade into a Sword of Light for 15s.",
+  "ou": "unit Light",
+  "partie": 2
+ },
+ {
+  "id": "k0372",
+  "en": "Sword of Light:",
+  "ou": "unit Light",
+  "partie": 2
+ },
+ {
+  "id": "k0373",
+  "en": "- +50% Crit DMG against Boss-Class enemies",
+  "ou": "unit Light",
+  "partie": 2
+ },
+ {
+  "id": "k0374",
+  "en": "- +30% ATK Speed",
+  "ou": "unit Light",
+  "partie": 2
+ },
+ {
+  "id": "k0375",
+  "en": "Each takedown Light confirms while Sword of Light is active increases its duration by 3s (cap 30s at once).",
+  "ou": "unit Light",
+  "partie": 2
+ },
+ {
+  "id": "k0376",
+  "en": "If Light confirms a takedown while Sword of Light is active, she instantly follows up on the nearest Boss-Class enemy with a basic attack.",
+  "ou": "unit Light",
+  "partie": 2
+ },
+ {
+  "id": "k0377",
+  "en": "When using Sword of Light:",
+  "ou": "unit Light",
+  "partie": 2
+ },
+ {
+  "id": "k0378",
+  "en": "- +15% DMG",
+  "ou": "unit Light",
+  "partie": 2
+ },
+ {
+  "id": "k0379",
+  "en": "- Basic attack multi-hits increase from 8 -> 15",
+  "ou": "unit Light",
+  "partie": 2
+ },
+ {
+  "id": "k0380",
+  "en": "(Level 5) Lord raises Undead summons from the ground, their stats and numbers depending on his level.",
+  "ou": "unit Lord",
+  "partie": 2
+ },
+ {
+  "id": "k0381",
+  "en": "Level 5-40: 1 Death Knight - small AOE, attacks the closest enemy, HP = 50% of Lord's Damage",
+  "ou": "unit Lord",
+  "partie": 2
+ },
+ {
+  "id": "k0382",
+  "en": "Level 41-90: 5 Death Knights - small AOE, attack the closest enemy, HP = 50% of Lord's Damage each",
+  "ou": "unit Lord",
+  "partie": 2
+ },
+ {
+  "id": "k0383",
+  "en": "Level 91-100: 1 Doom Lord - single target, attacks the last enemy Lord attacked (and follows his new target), afflicts attacked enemies with Fear. Stays for 45s and attacks every 5s for 500% of Lord's DMG",
+  "ou": "unit Lord",
+  "partie": 2
+ },
+ {
+  "id": "k0384",
+  "en": "Each Lord has his own permanent EXP bar and gains 1 EXP per takedown he gets. The first level up takes 10 EXP, then each level needs 3.5% more. The bar saves across gamemodes and rejoins. At certain levels Lord unlocks new spells or upgrades them.",
+  "ou": "unit Lord",
+  "partie": 2
+ },
+ {
+  "id": "k0385",
+  "en": "Each time you lose a Raid with Lord in the party, Lord loses 5 levels.",
+  "ou": "unit Lord",
+  "partie": 2
+ },
+ {
+  "id": "k0386",
+  "en": "Lord gains +1% DMG per level (cap +100% DMG).",
+  "ou": "unit Lord",
+  "partie": 2
+ },
+ {
+  "id": "k0387",
+  "en": "Activating this spell rolls one effect (120s cooldown). A rolled tier Lord hasn't unlocked yet fails and nothing happens.",
+  "ou": "unit Lord",
+  "partie": 2
+ },
+ {
+  "id": "k0388",
+  "en": "Despair Aura I (55%): Fear on a random enemy",
+  "ou": "unit Lord",
+  "partie": 2
+ },
+ {
+  "id": "k0389",
+  "en": "Despair Aura II (25%, Lv40): Fear on every Normal enemy",
+  "ou": "unit Lord",
+  "partie": 2
+ },
+ {
+  "id": "k0390",
+  "en": "Despair Aura III (15%, Lv60): Fear on every Normal and Elite enemy",
+  "ou": "unit Lord",
+  "partie": 2
+ },
+ {
+  "id": "k0391",
+  "en": "Despair Aura IV (4%, Lv80): Fear on every enemy, Bosses included",
+  "ou": "unit Lord",
+  "partie": 2
+ },
+ {
+  "id": "k0392",
+  "en": "Despair Aura V (1%, Lv100): Despair on every enemy",
+  "ou": "unit Lord",
+  "partie": 2
+ },
+ {
+  "id": "k0393",
+  "en": "Fear: permanent 5% Slow, and the enemy takes 15% more damage from all sources while within 50 studs of the base (does not stack)",
+  "ou": "unit Lord",
+  "partie": 2
+ },
+ {
+  "id": "k0394",
+  "en": "Despair: Fear that works at any range",
+  "ou": "unit Lord",
+  "partie": 2
+ },
+ {
+  "id": "k0395",
+  "en": "Fear and Despair are Unique Amplifiers - an enemy can only have one unique amplifier at a time",
+  "ou": "unit Lord",
+  "partie": 2
+ },
+ {
+  "id": "k0396",
+  "en": "Lord switches his typing to the other one (Magical / Physical). Typing-specific buffs he had stop applying when he switches (50s cooldown).",
+  "ou": "unit Lord",
+  "partie": 2
+ },
+ {
+  "id": "k0397",
+  "en": "Lord channels for 10s, then deals 300% DMG to every enemy and executes every Normal and Elite enemy left under 20% HP and every Boss enemy under 3% HP (1 hour cooldown, kept across servers and gamemodes).",
+  "ou": "unit Lord",
+  "partie": 2
+ },
+ {
+  "id": "k0398",
+  "en": "\"Rage builds with each blow.\"",
+  "ou": "unit Mab",
+  "partie": 2
+ },
+ {
+  "id": "k0399",
+  "en": "\"Not every fight needs to be won.\"",
+  "ou": "unit Mab",
+  "partie": 2
+ },
+ {
+  "id": "k0400",
+  "en": "\"Some grudges don't go away easily.\"",
+  "ou": "unit Mab",
+  "partie": 2
+ },
+ {
+  "id": "k0401",
+  "en": "\"Freedom is felt with each ending.\"",
+  "ou": "unit Mab",
+  "partie": 2
+ },
+ {
+  "id": "k0402",
+  "en": "\"The city holds only the most threatening foes.\"",
+  "ou": "unit Mab",
+  "partie": 2
+ },
+ {
+  "id": "k0403",
+  "en": "Mab must be in tune with his esper powers to reach 100%.",
+  "ou": "unit Mab",
+  "partie": 2
+ },
+ {
+  "id": "k0404",
+  "en": "When Mab fills up all 5 of his Emotion Bars to 100%, Mab (100%)'s Emotion Bars drain to 0% and he automatically transforms into Mab (???%) for a limited amount of time.",
+  "ou": "unit Mab (100%)",
+  "partie": 2
+ },
+ {
+  "id": "k0405",
+  "en": "Each Basic Attack Mab (100%) performs grants him 2% Anger (cap 100%).",
+  "ou": "unit Mab (100%)",
+  "partie": 2
+ },
+ {
+  "id": "k0406",
+  "en": "Each Assist Mab (100%) performs grants him 5% Rejection (cap 100%).",
+  "ou": "unit Mab (100%)",
+  "partie": 2
+ },
+ {
+  "id": "k0407",
+  "en": "Each Basic Attack Mab (100%) performs on the same enemy grants him 10% Animosity (cap 100%).",
+  "ou": "unit Mab (100%)",
+  "partie": 2
+ },
+ {
+  "id": "k0408",
+  "en": "Each Takedown Mab (100%) performs grants him 10% Ecstasy (cap 100%).",
+  "ou": "unit Mab (100%)",
+  "partie": 2
+ },
+ {
+  "id": "k0409",
+  "en": "Each Basic Attack Mab (100%) performs against a Boss class enemy grants him 10% Courage (cap 100%).",
+  "ou": "unit Mab (100%)",
+  "partie": 2
+ },
+ {
+  "id": "k0410",
+  "en": "Mab (100%) gains buffs when reaching 100% of an Emotion Bar.",
+  "ou": "unit Mab (100%)",
+  "partie": 2
+ },
+ {
+  "id": "k0411",
+  "en": "At 100% Anger:",
+  "ou": "unit Mab (100%)",
+  "partie": 2
+ },
+ {
+  "id": "k0412",
+  "en": "- Each time he strikes an enemy, gain +1% DMG (cap 25%)",
+  "ou": "unit Mab (100%)",
+  "partie": 2
+ },
+ {
+  "id": "k0413",
+  "en": "At 100% Rejection:",
+  "ou": "unit Mab (100%)",
+  "partie": 2
+ },
+ {
+  "id": "k0414",
+  "en": "- Each time he strikes an enemy, they become +1% Vulnerable (cap 25%)",
+  "ou": "unit Mab (100%)",
+  "partie": 2
+ },
+ {
+  "id": "k0415",
+  "en": "At 100% Animosity:",
+  "ou": "unit Mab (100%)",
+  "partie": 2
+ },
+ {
+  "id": "k0416",
+  "en": "- Each time he strikes an enemy, gain +1% Crit DMG (cap 25%)",
+  "ou": "unit Mab (100%)",
+  "partie": 2
+ },
+ {
+  "id": "k0417",
+  "en": "At 100% Ecstasy:",
+  "ou": "unit Mab (100%)",
+  "partie": 2
+ },
+ {
+  "id": "k0418",
+  "en": "- Each time he strikes an enemy, gain +1% ATK Speed (cap 25%)",
+  "ou": "unit Mab (100%)",
+  "partie": 2
+ },
+ {
+  "id": "k0419",
+  "en": "At 100% Courage:",
+  "ou": "unit Mab (100%)",
+  "partie": 2
+ },
+ {
+  "id": "k0420",
+  "en": "- Each time he strikes an enemy, gain +1% Boss DMG (cap 25%)",
+  "ou": "unit Mab (100%)",
+  "partie": 2
+ },
+ {
+  "id": "k0421",
+  "en": "+5% Attack Speed. Summons 2 shadow clones instead of 1.",
+  "ou": "unit Maturo",
+  "partie": 2
+ },
+ {
+  "id": "k0422",
+  "en": "Massive AOE - deals 150% of his Damage stat to the target and 100% to everyone within 40 studs of it, stunning all of them for 2 seconds.",
+  "ou": "unit Maturo (Fox)",
+  "partie": 2
+ },
+ {
+  "id": "k0423",
+  "en": "Enemies hit by his truthseeker orbs are Exposed. Exposed enemies take 10% more magic damage.",
+  "ou": "unit Maturo (Fox)",
+  "partie": 2
+ },
+ {
+  "id": "k0424",
+  "en": "Fox Shuriken transforms into Destructive Shuriken, dealing 25% more damage and stunning enemies for 3 seconds instead of 2.",
+  "ou": "unit Maturo (Fox)",
+  "partie": 2
+ },
+ {
+  "id": "k0425",
+  "en": "Synergy | Team 7 (Requires 3 Team 7 units placed)",
+  "ou": "unit Maturo (Fox)",
+  "partie": 2
+ },
+ {
+  "id": "k0426",
+  "en": "Truthseeker orbs also apply Slow for 2 seconds.",
+  "ou": "unit Maturo (Fox)",
+  "partie": 2
+ },
+ {
+  "id": "k0427",
+  "en": "Bond | Indra & Asura (Requires Tasuke (Susan) placed)",
+  "ou": "unit Maturo (Fox)",
+  "partie": 2
+ },
+ {
+  "id": "k0428",
+  "en": "If Tasuke (Susan) is also placed, gain 10% Damage.",
+  "ou": "unit Maturo (Fox)",
+  "partie": 2
+ },
+ {
+  "id": "k0429",
+  "en": "Summons 5 clones, each converting 50% of his damage into HP against enemies.",
+  "ou": "unit Maturo (Sage)",
+  "partie": 2
+ },
+ {
+  "id": "k0430",
+  "en": "Maturo (Sage) starts building up Chakra after deployment. After 500 seconds have passed, enters Sage Mode for 120 seconds (-10% Attack Speed, +10% Crit Chance), then Chakra drops back to 0.",
+  "ou": "unit Maturo (Sage)",
+  "partie": 2
+ },
+ {
+  "id": "k0431",
+  "en": "Summons a wave of shadow, dealing 100% of his Damage stat to every enemy on the map.",
+  "ou": "unit Medallion",
+  "partie": 2
+ },
+ {
+  "id": "k0432",
+  "en": "Only 1 Placement. Increase the attack of allies by 10%. Extra stars increase the buff by 2%.",
+  "ou": "unit Meeku",
+  "partie": 2
+ },
+ {
+  "id": "k0433",
+  "en": "Summon rain for 10 seconds, slowing enemies and leaving them vulnerable, taking 20% more damage.",
+  "ou": "unit Mirumu",
+  "partie": 2
+ },
+ {
+  "id": "k0434",
+  "en": "Bond | Absolute Loyalty (Requires Demon placed)",
+  "ou": "unit Mirumu",
+  "partie": 2
+ },
+ {
+  "id": "k0435",
+  "en": "If Mirumu uses Torrential Domination while Demon's Despair Time is active, Torrential Domination becomes empowered.",
+  "ou": "unit Mirumu",
+  "partie": 2
+ },
+ {
+  "id": "k0436",
+  "en": "Empowered Torrential Domination:",
+  "ou": "unit Mirumu",
+  "partie": 2
+ },
+ {
+  "id": "k0437",
+  "en": "- Summon Rain for 20s",
+  "ou": "unit Mirumu",
+  "partie": 2
+ },
+ {
+  "id": "k0438",
+  "en": "- Leaves enemies Vulnerable, taking 35% more damage",
+  "ou": "unit Mirumu",
+  "partie": 2
+ },
+ {
+  "id": "k0439",
+  "en": "- Crit Chance is increased by 20% for Slime Reincarnation units while this ability is active",
+  "ou": "unit Mirumu",
+  "partie": 2
+ },
+ {
+  "id": "k0440",
+  "en": "Moon stops attacking and starts a Quickhack on all enemies she currently is tethered to. The Quickhack takes 1s per enemy tethered (cap 20s). Once it is finished, Moon applies her last stored status effect from Download onto all of them.",
+  "ou": "unit Moon",
+  "partie": 2
+ },
+ {
+  "id": "k0441",
+  "en": "Moon Downloads the last status effect applied to an enemy and stores it in her database.",
+  "ou": "unit Moon",
+  "partie": 2
+ },
+ {
+  "id": "k0442",
+  "en": "Moon's basic attack lashes her target with her Monowire, Tethering it. Tethers never fade on their own - they last until her Quickhack (or until the enemy dies).",
+  "ou": "unit Moon",
+  "partie": 2
+ },
+ {
+  "id": "k0443",
+  "en": "When target priority is set to First, Moon will always target untethered enemies.",
+  "ou": "unit Moon",
+  "partie": 2
+ },
+ {
+  "id": "k0444",
+  "en": "Synergy | Netrunner (Requires 3 Choom units placed)",
+  "ou": "unit Moon",
+  "partie": 2
+ },
+ {
+  "id": "k0445",
+  "en": "Moon now has a button to lock in the current status effect for Download.",
+  "ou": "unit Moon",
+  "partie": 2
+ },
+ {
+  "id": "k0446",
+  "en": "Bond | The Moon (Requires Streetkid (Ts) placed)",
+  "ou": "unit Moon",
+  "partie": 2
+ },
+ {
+  "id": "k0447",
+  "en": "While Streetkid (Ts) is in Cyberpsycho, if he attacks an ally, Moon intervenes and brings him back to his senses.",
+  "ou": "unit Moon",
+  "partie": 2
+ },
+ {
+  "id": "k0448",
+  "en": "The Moon",
+  "ou": "unit Moon",
+  "partie": 2
+ },
+ {
+  "id": "k0449",
+  "en": "- Removes Streetkid (Ts)'s Cyberpsycho",
+  "ou": "unit Moon",
+  "partie": 2
+ },
+ {
+  "id": "k0450",
+  "en": "- Restores his Cyberpsychosis timer to 5 Minutes",
+  "ou": "unit Moon",
+  "partie": 2
+ },
+ {
+  "id": "k0451",
+  "en": "- Can only be activated Once per match",
+  "ou": "unit Moon",
+  "partie": 2
+ },
+ {
+  "id": "k0452",
+  "en": "Mozzarella activates his corpse eye and detects the enemies' weaknesses for 40 seconds. During Scan, his attacks ricochet between 3 enemies.",
+  "ou": "unit Mozzarella",
+  "partie": 2
+ },
+ {
+  "id": "k0453",
+  "en": "Each takedown / assist during Scan builds 1 Rotation (cap 7). Each Rotation adds 1 extra ricochet (max 10). Rotation resets when Scan ends.",
+  "ou": "unit Mozzarella",
+  "partie": 2
+ },
+ {
+  "id": "k0454",
+  "en": "Each ricochet deals 20% less damage than the hit before it, and the same enemy can't be hit twice by the same ricochet line.",
+  "ou": "unit Mozzarella",
+  "partie": 2
+ },
+ {
+  "id": "k0455",
+  "en": "At 7 Rotation stacks, Mozzarella's normal attacks become empowered with Golden Spin.",
+  "ou": "unit Mozzarella",
+  "partie": 2
+ },
+ {
+  "id": "k0456",
+  "en": "Golden Spin:",
+  "ou": "unit Mozzarella",
+  "partie": 2
+ },
+ {
+  "id": "k0457",
+  "en": "- Ignores enemies' resistances / shields",
+  "ou": "unit Mozzarella",
+  "partie": 2
+ },
+ {
+  "id": "k0458",
+  "en": "- Attacks apply 1s of Walking Backwards (5s cooldown)",
+  "ou": "unit Mozzarella",
+  "partie": 2
+ },
+ {
+  "id": "k0459",
+  "en": "- Hit enemies take 10% more Physical damage from Mozzarella until Scan ends",
+  "ou": "unit Mozzarella",
+  "partie": 2
+ },
+ {
+  "id": "k0460",
+  "en": "Each Rotation stack grants +3% Attack Speed and +2% Crit Chance during Scan.",
+  "ou": "unit Mozzarella",
+  "partie": 2
+ },
+ {
+  "id": "k0461",
+  "en": "Bond | Japan's Hope (Requires Prodigy placed)",
+  "ou": "unit Myukei",
+  "partie": 2
+ },
+ {
+  "id": "k0462",
+  "en": "+30% Crit Chance. When landing a Crit, enemies become Broken, taking +30% Physical DMG for 10s.",
+  "ou": "unit Myukei",
+  "partie": 2
+ },
+ {
+  "id": "k0463",
+  "en": "Assisting in a kill grants your team 3% critical strike chance for 20 seconds, up to a max of 15%.",
+  "ou": "unit Niss",
+  "partie": 2
+ },
+ {
+  "id": "k0464",
+  "en": "After Nomad procs Neural Overload 10 times, Nomad lends Capri his body and transforms into Nomad (Capri) for a limited amount of time.",
+  "ou": "unit Nomad",
+  "partie": 2
+ },
+ {
+  "id": "k0465",
+  "en": "Every third attack Nomad performs on the same enemy stuns them for 0.25s (a third attack that defeats the enemy still counts as a proc). Every time Nomad procs this Stun, increase the duration by 0.25s (cap 1.5s).",
+  "ou": "unit Nomad",
+  "partie": 2
+ },
+ {
+  "id": "k0466",
+  "en": "Whenever Nomad applies Stun via Neural Overload, he also leaves that enemy 15% Exposed for the duration of the Stun.",
+  "ou": "unit Nomad",
+  "partie": 2
+ },
+ {
+  "id": "k0467",
+  "en": "Synergy | Snake Nation Survivor (Requires 3 Choom units placed)",
+  "ou": "unit Nomad",
+  "partie": 2
+ },
+ {
+  "id": "k0468",
+  "en": "Each time Nomad applies Stun via Neural Overload, he has a 2% Chance to apply Confusion to that enemy.",
+  "ou": "unit Nomad",
+  "partie": 2
+ },
+ {
+  "id": "k0469",
+  "en": "Every attack summons a paper clone of Paper that converts its own HP into damage against enemies.",
+  "ou": "unit Paper",
+  "partie": 2
+ },
+ {
+  "id": "k0470",
+  "en": "Enemies that Paper's clones hit explode on impact in a medium AOE.",
+  "ou": "unit Paper",
+  "partie": 2
+ },
+ {
+  "id": "k0471",
+  "en": "Critical strikes boost Parizel's damage by 10% for 25 seconds, up to a max of 100%.",
+  "ou": "unit Parizel",
+  "partie": 2
+ },
+ {
+  "id": "k0472",
+  "en": "Evolves into -",
+  "ou": "unit Pasta",
+  "partie": 2
+ },
+ {
+  "id": "k0473",
+  "en": "Pemiel charges up and releases a massive Doble that explodes in an AOE on impact. Its effects depend on how many Doble Charge stacks Pemiel has.",
+  "ou": "unit Pemiel",
+  "partie": 2
+ },
+ {
+  "id": "k0474",
+  "en": "0 Doble Charge:",
+  "ou": "unit Pemiel",
+  "partie": 2
+ },
+ {
+  "id": "k0475",
+  "en": "- x0.75 DMG",
+  "ou": "unit Pemiel",
+  "partie": 2
+ },
+ {
+  "id": "k0476",
+  "en": "- Small AOE",
+  "ou": "unit Pemiel",
+  "partie": 2
+ },
+ {
+  "id": "k0477",
+  "en": "1-3 Doble Charge:",
+  "ou": "unit Pemiel",
+  "partie": 2
+ },
+ {
+  "id": "k0478",
+  "en": "- x1.25 DMG",
+  "ou": "unit Pemiel",
+  "partie": 2
+ },
+ {
+  "id": "k0479",
+  "en": "4-6 Doble Charge:",
+  "ou": "unit Pemiel",
+  "partie": 2
+ },
+ {
+  "id": "k0480",
+  "en": "- x1.5 DMG",
+  "ou": "unit Pemiel",
+  "partie": 2
+ },
+ {
+  "id": "k0481",
+  "en": "- Medium AOE",
+  "ou": "unit 4A",
+  "partie": 2
+ },
+ {
+  "id": "k0482",
+  "en": "7+ Doble Charge:",
+  "ou": "unit Pemiel",
+  "partie": 2
+ },
+ {
+  "id": "k0483",
+  "en": "- x2 DMG",
+  "ou": "unit Pemiel",
+  "partie": 2
+ },
+ {
+  "id": "k0484",
+  "en": "- Applies Reverb onto hit enemies",
+  "ou": "unit Pemiel",
+  "partie": 2
+ },
+ {
+  "id": "k0485",
+  "en": "- Large AOE",
+  "ou": "unit Pemiel",
+  "partie": 2
+ },
+ {
+  "id": "k0486",
+  "en": "Pemiel absorbs and stores debuffs / attacks before they hit allies and turns them into 1 Doble Charge (3 cap) (3s cd).",
+  "ou": "unit Pemiel",
+  "partie": 2
+ },
+ {
+  "id": "k0487",
+  "en": "The max amount of Doble Charge Pemiel can have stored at once is increased from 3 to 10.",
+  "ou": "unit Pemiel",
+  "partie": 2
+ },
+ {
+  "id": "k0488",
+  "en": "Using Cero Doble with 7+ Doble Charge refunds 2 Doble Charge instantly.",
+  "ou": "unit Pemiel",
+  "partie": 2
+ },
+ {
+  "id": "k0489",
+  "en": "Petal releases a Petal Cascade on the enemy he's targeting, latching onto every enemy within 50 studs of it.",
+  "ou": "unit Petal",
+  "partie": 2
+ },
+ {
+  "id": "k0490",
+  "en": "Petal Cascade:",
+  "ou": "unit Petal",
+  "partie": 2
+ },
+ {
+  "id": "k0491",
+  "en": "- Ticks 40 times for 2% DMG each, over 20s",
+  "ou": "unit Petal",
+  "partie": 2
+ },
+ {
+  "id": "k0492",
+  "en": "- Stays latched onto the enemy unless dispelled or it runs out",
+  "ou": "unit Petal",
+  "partie": 2
+ },
+ {
+  "id": "k0493",
+  "en": "If Petal's basic attack hits an enemy afflicted by Petal Cascade, a giant sphere of petals explodes around it, ending its Petal Cascade and hitting it and every enemy around it for 100% DMG. (Scatter can set off other Petal Cascade explosions.)",
+  "ou": "unit Petal",
+  "partie": 2
+ },
+ {
+  "id": "k0494",
+  "en": "Synergy | Shikai Mastery (Requires 3 Soul Reapers placed)",
+  "ou": "unit Petal",
+  "partie": 2
+ },
+ {
+  "id": "k0495",
+  "en": "Petal Cascade becomes Empowered.",
+  "ou": "unit Petal",
+  "partie": 2
+ },
+ {
+  "id": "k0496",
+  "en": "Empowered Petal Cascade:",
+  "ou": "unit Petal",
+  "partie": 2
+ },
+ {
+  "id": "k0497",
+  "en": "- Ticks 40 times for 5% DMG each, over 20s",
+  "ou": "unit Petal",
+  "partie": 2
+ },
+ {
+  "id": "k0498",
+  "en": "- If the enemy falls under 10% HP, instantly cast Rikujokoro, Stunning it for 1.5s",
+  "ou": "unit Petal",
+  "partie": 2
+ },
+ {
+  "id": "k0499",
+  "en": "Periodically summons Big Raga that converts its own HP into damage against enemies.",
+  "ou": "unit Potential",
+  "partie": 2
+ },
+ {
+  "id": "k0500",
+  "en": "Powder fires a huge rocket at the strongest enemy, dealing 250% DMG to it and every enemy within 25 studs. The rocket deals +1% DMG for every 1% HP an enemy is missing (up to +100%).",
+  "ou": "unit Powder",
+  "partie": 2
+ },
+ {
+  "id": "k0501",
+  "en": "Each attack Powder makes with her minigun grants +5% ATK Speed, stacking up to 6 times (+30%). The stacks are lost if Powder goes 3s without attacking.",
+  "ou": "unit Powder",
+  "partie": 2
+ },
+ {
+  "id": "k0502",
+  "en": "Whenever Powder confirms an Elite or Boss-Class Enemy Takedown, she gains +40% ATK Speed for 6s. This timer refreshes on every new Elite or Boss-Class takedown.",
+  "ou": "unit Powder",
+  "partie": 2
+ },
+ {
+  "id": "k0503",
+  "en": "President becomes intangible for 15s, activating Misfortune Redirection.",
+  "ou": "unit President",
+  "partie": 2
+ },
+ {
+  "id": "k0504",
+  "en": "Misfortune Redirection:",
+  "ou": "unit President",
+  "partie": 2
+ },
+ {
+  "id": "k0505",
+  "en": "- Enemy attacks / debuffs targeted on President are redirected onto an enemy as a 2s Stun",
+  "ou": "unit President",
+  "partie": 2
+ },
+ {
+  "id": "k0506",
+  "en": "President's attack summons 3 clones. His attack's damage is split among them as HP, and each one goes after a different enemy.",
+  "ou": "unit President",
+  "partie": 2
+ },
+ {
+  "id": "k0507",
+  "en": "Whenever President attacks, he has a 1% chance to send an enemy to an Alternate Dimension.",
+  "ou": "unit President",
+  "partie": 2
+ },
+ {
+  "id": "k0508",
+  "en": "Alternate Dimension:",
+  "ou": "unit President",
+  "partie": 2
+ },
+ {
+  "id": "k0509",
+  "en": "- Untargetable and gone from the fight for 5s",
+  "ou": "unit President",
+  "partie": 2
+ },
+ {
+  "id": "k0510",
+  "en": "- On return, Normal and Elite enemies lose 5% Max HP",
+  "ou": "unit President",
+  "partie": 2
+ },
+ {
+  "id": "k0511",
+  "en": "- On return, Boss enemies lose 3% Max HP and become permanently Deteriorated (no regeneration)",
+  "ou": "unit President",
+  "partie": 2
+ },
+ {
+  "id": "k0512",
+  "en": "- An enemy can only be sent once",
+  "ou": "unit President",
+  "partie": 2
+ },
+ {
+  "id": "k0513",
+  "en": "President's clones explode on impact in a medium AOE. (The AOE doesn't roll Dirty Deeds on each enemy - still 1% per attack.)",
+  "ou": "unit President",
+  "partie": 2
+ },
+ {
+  "id": "k0514",
+  "en": "Synergy | Filthy Acts at a Reasonable Price (Requires 3 Ball Race units placed)",
+  "ou": "unit President",
+  "partie": 2
+ },
+ {
+  "id": "k0515",
+  "en": "While Love Train is active allies within 1 tile of President on both sides gain +50% Dodge Chance and +20% ATK Speed.",
+  "ou": "unit President",
+  "partie": 2
+ },
+ {
+  "id": "k0516",
+  "en": "Prodigy enters his Flow State for 20s. During this time, World-Class Midfielder gains additional effects.",
+  "ou": "unit Prodigy",
+  "partie": 2
+ },
+ {
+  "id": "k0517",
+  "en": "World-Class Assist:",
+  "ou": "unit Prodigy",
+  "partie": 2
+ },
+ {
+  "id": "k0518",
+  "en": "- Any ally marked with World-Class Assist gains 25% Dodge Chance while the mark is active",
+  "ou": "unit Prodigy",
+  "partie": 2
+ },
+ {
+  "id": "k0519",
+  "en": "- For every 50% Crit Chance Prodigy has, pass +1 Ball",
+  "ou": "unit Prodigy",
+  "partie": 2
+ },
+ {
+  "id": "k0520",
+  "en": "- For every 25% Crit Chance Prodigy has, Prodigy gains +10% ATK Speed",
+  "ou": "unit Prodigy",
+  "partie": 2
+ },
+ {
+  "id": "k0521",
+  "en": "Allies who receive a pass during this time keep their Dodge Chance until they perform a basic attack or dodge, even after Flow State ends.",
+  "ou": "unit Prodigy",
+  "partie": 2
+ },
+ {
+  "id": "k0522",
+  "en": "Prodigy doesn't attack enemies. Instead, he chooses a random ally to pass to and marks them with World-Class Assist. The distance between Prodigy and the ally he passes to determines its effects.",
+  "ou": "unit Prodigy",
+  "partie": 2
+ },
+ {
+  "id": "k0523",
+  "en": "(World-Class Assist only works on basic attacks, and fades once a basic attack is performed. It cannot stack.)",
+  "ou": "unit Prodigy",
+  "partie": 2
+ },
+ {
+  "id": "k0524",
+  "en": "- 1-3 tiles away: +30% DMG to bosses, +30% DOT DMG",
+  "ou": "unit Prodigy",
+  "partie": 2
+ },
+ {
+  "id": "k0525",
+  "en": "- 4-6 tiles away: +5% Crit Chance, +25% Crit DMG",
+  "ou": "unit Prodigy",
+  "partie": 2
+ },
+ {
+  "id": "k0526",
+  "en": "- 7-8 tiles away: +25% DMG, +5% ATK Speed for 10s",
+  "ou": "unit Prodigy",
+  "partie": 2
+ },
+ {
+  "id": "k0527",
+  "en": "Prodigy analyzes the field and perfects his passes. World-Class Midfielder unlocks a new effect.",
+  "ou": "unit Prodigy",
+  "partie": 2
+ },
+ {
+  "id": "k0528",
+  "en": "- 9+ tiles away: +50% DMG, +50% Crit Chance, +10% ATK Speed for 10s, +50% DOT DMG",
+  "ou": "unit Prodigy",
+  "partie": 2
+ },
+ {
+  "id": "k0529",
+  "en": "Bond | Toxic Brotherhood (Requires Run placed)",
+  "ou": "unit Prodigy",
+  "partie": 2
+ },
+ {
+  "id": "k0530",
+  "en": "When marking Run with World-Class Assist, it gains a unique effect instead.",
+  "ou": "unit Prodigy",
+  "partie": 2
+ },
+ {
+  "id": "k0531",
+  "en": "World-Class Assist (Run):",
+  "ou": "unit Prodigy",
+  "partie": 2
+ },
+ {
+  "id": "k0532",
+  "en": "- +40% DMG",
+  "ou": "unit Prodigy",
+  "partie": 2
+ },
+ {
+  "id": "k0533",
+  "en": "- Run's basic attack pierces through all enemies",
+  "ou": "unit Prodigy",
+  "partie": 2
+ },
+ {
+  "id": "k0534",
+  "en": "- Run's basic attack applies 30% Slow for 10s",
+  "ou": "unit Prodigy",
+  "partie": 2
+ },
+ {
+  "id": "k0535",
+  "en": "Bond | Japan's Hope (Requires Myukei placed)",
+  "ou": "unit Prodigy",
+  "partie": 2
+ },
+ {
+  "id": "k0536",
+  "en": "When marking Myukei with World-Class Assist, it gains a unique effect instead.",
+  "ou": "unit Prodigy",
+  "partie": 2
+ },
+ {
+  "id": "k0537",
+  "en": "World-Class Assist (Myukei):",
+  "ou": "unit Prodigy",
+  "partie": 2
+ },
+ {
+  "id": "k0538",
+  "en": "- +70,000% DMG",
+  "ou": "unit Prodigy",
+  "partie": 2
+ },
+ {
+  "id": "k0539",
+  "en": "- +125,000% DMG against bosses",
+  "ou": "unit Prodigy",
+  "partie": 2
+ },
+ {
+  "id": "k0540",
+  "en": "Transforms for 30 seconds: this throw and every normal attack land for 125% of his usual damage.",
+  "ou": "unit Qiora",
+  "partie": 2
+ },
+ {
+  "id": "k0541",
+  "en": "Queen's attacks apply 2 ticks of Bleed, dealing 10% DMG each.",
+  "ou": "unit Queen",
+  "partie": 2
+ },
+ {
+  "id": "k0542",
+  "en": "Rabbit's kagune fires twice as many shards.",
+  "ou": "unit Rabbit",
+  "partie": 2
+ },
+ {
+  "id": "k0543",
+  "en": "Calls down a massive meteor on the middle of the lane, hitting every enemy in the base for 2x his normal attack damage and applying Burn for 3 ticks, each dealing 30% of his Damage stat.",
+  "ou": "unit Radama",
+  "partie": 2
+ },
+ {
+  "id": "k0544",
+  "en": "Whenever Radama secures a takedown, gain 3 Bloodlust (cap 50, resets if he goes 10s without a takedown). At 25 Bloodlust: +10% Damage, +10% Crit Rate. At 50 Bloodlust: basic attacks apply Burn for 2 ticks dealing 30% of his Damage stat; he can no longer gain Bloodlust until it resets to 0 after 60 seconds.",
+  "ou": "unit Radama",
+  "partie": 2
+ },
+ {
+  "id": "k0545",
+  "en": "Battle Lust now grants 5 Bloodlust per takedown, and its no-takedown reset window is extended to 15 seconds.",
+  "ou": "unit Radama",
+  "partie": 2
+ },
+ {
+  "id": "k0546",
+  "en": "Synergy | Catastrophe (Requires 3 Cursed Clan units placed)",
+  "ou": "unit Radama",
+  "partie": 2
+ },
+ {
+  "id": "k0547",
+  "en": "Radama's ability is casted again after a 1 second delay.",
+  "ou": "unit Radama",
+  "partie": 2
+ },
+ {
+  "id": "k0548",
+  "en": "Whenever an enemy is within 50 studs, Susanoo slams it for 200% of his Damage stat (5 second cooldown).",
+  "ou": "unit Radama",
+  "partie": 2
+ },
+ {
+  "id": "k0549",
+  "en": "For 15 seconds, gain +40% Attack Speed and +40% Damage.",
+  "ou": "unit Raijin",
+  "partie": 2
+ },
+ {
+  "id": "k0550",
+  "en": "Can only be activated while a Time Stop is active. Switches Rio to Stand Form until the current Time Stop is over.",
+  "ou": "unit Rio",
+  "partie": 2
+ },
+ {
+  "id": "k0551",
+  "en": "Stand Form:",
+  "ou": "unit Rio",
+  "partie": 2
+ },
+ {
+  "id": "k0552",
+  "en": "- Basic attacks have a 90% chance to be a Kick Barrage, dealing +10% DMG over 3 hits.",
+  "ou": "unit Rio",
+  "partie": 2
+ },
+ {
+  "id": "k0553",
+  "en": "- Basic attacks have a 10% chance to be Road Roller, dealing 200% DMG within a massive AOE in the center of the map (once per Za Warudo).",
+  "ou": "unit Rio",
+  "partie": 2
+ },
+ {
+  "id": "k0554",
+  "en": "Basic attacks have a 25% chance to leave Vampiric Blood on the enemy for 10s. Enemies marked with Vampiric Blood have their regen cut by 33%, and re-summon as a Vampire if they die with it applied.",
+  "ou": "unit Rio",
+  "partie": 2
+ },
+ {
+  "id": "k0555",
+  "en": "Vampires:",
+  "ou": "unit Rio",
+  "partie": 2
+ },
+ {
+  "id": "k0556",
+  "en": "- 1 HP",
+  "ou": "unit Rio",
+  "partie": 2
+ },
+ {
+  "id": "k0557",
+  "en": "- Attacking a non-Bleeding enemy Freezes it for 1s",
+  "ou": "unit Rio",
+  "partie": 2
+ },
+ {
+  "id": "k0558",
+  "en": "- Attacking a Bleeding enemy Freezes it for 3s and marks it with Vampiric Blood",
+  "ou": "unit Rio",
+  "partie": 2
+ },
+ {
+  "id": "k0559",
+  "en": "When activating Za Warudo, extend the current Time Stop by 5s.",
+  "ou": "unit Rio",
+  "partie": 2
+ },
+ {
+  "id": "k0560",
+  "en": "Synergy | Joestar Hater (Requires 3 Brando units placed)",
+  "ou": "unit Rio",
+  "partie": 2
+ },
+ {
+  "id": "k0561",
+  "en": "Za Warudo becomes Empowered (10s cooldown).",
+  "ou": "unit Rio",
+  "partie": 2
+ },
+ {
+  "id": "k0562",
+  "en": "- Basic attacks have a 75% chance to be a Kick Barrage, dealing +25% DMG over 6 hits.",
+  "ou": "unit Rio",
+  "partie": 2
+ },
+ {
+  "id": "k0563",
+  "en": "- Basic attacks have a 25% chance to be Road Roller, dealing 400% DMG within a map wide AOE (twice per Za Warudo).",
+  "ou": "unit Rio",
+  "partie": 2
+ },
+ {
+  "id": "k0564",
+  "en": "- Basic attacks follow up with a barrage of knives, leaving the enemy Bleeding for 10 ticks, each dealing 5% DMG.",
+  "ou": "unit Rio",
+  "partie": 2
+ },
+ {
+  "id": "k0565",
+  "en": "Rio (Heaven) stops time for 3.6 seconds, applying Heaven's Time Stop to the battlefield.",
+  "ou": "unit Rio (Heaven)",
+  "partie": 2
+ },
+ {
+  "id": "k0566",
+  "en": "Heaven's Time Stop (14.36 seconds):",
+  "ou": "unit Rio (Heaven)",
+  "partie": 2
+ },
+ {
+  "id": "k0567",
+  "en": "- All enemies have Overwrite applied onto them (enemies that already have it are unaffected)",
+  "ou": "unit Rio (Heaven)",
+  "partie": 2
+ },
+ {
+  "id": "k0568",
+  "en": "- All allies gain +14% ATK Speed, +14% Crit Chance and +14% Crit Damage",
+  "ou": "unit Rio (Heaven)",
+  "partie": 2
+ },
+ {
+  "id": "k0569",
+  "en": "- All allies gain +36% DMG",
+  "ou": "unit Rio (Heaven)",
+  "partie": 2
+ },
+ {
+  "id": "k0570",
+  "en": "- All enemies are 14% Vulnerable",
+  "ou": "unit Rio (Heaven)",
+  "partie": 2
+ },
+ {
+  "id": "k0571",
+  "en": "- All boss enemies walk backwards for 3.6s once Heaven's Time Stop is finished",
+  "ou": "unit Rio (Heaven)",
+  "partie": 2
+ },
+ {
+  "id": "k0572",
+  "en": "Overwrite applied by this ability that never transforms is lost when Heaven's Time Stop ends.",
+  "ou": "unit Rio (Heaven)",
+  "partie": 2
+ },
+ {
+  "id": "k0573",
+  "en": "Attacking an enemy applies Overwrite onto them.",
+  "ou": "unit Rio (Heaven)",
+  "partie": 2
+ },
+ {
+  "id": "k0574",
+  "en": "When a Magical ally hits an enemy with Overwrite, it randomly turns into 1 of 2 effects:",
+  "ou": "unit Rio (Heaven)",
+  "partie": 2
+ },
+ {
+  "id": "k0575",
+  "en": "- 14 ticks of Burn for 14% DMG each",
+  "ou": "unit Rio (Heaven)",
+  "partie": 2
+ },
+ {
+  "id": "k0576",
+  "en": "- 14 ticks of Bleed for 14% DMG each",
+  "ou": "unit Rio (Heaven)",
+  "partie": 2
+ },
+ {
+  "id": "k0577",
+  "en": "When a Physical ally hits an enemy with Overwrite, it randomly turns into 1 of 2 effects:",
+  "ou": "unit Rio (Heaven)",
+  "partie": 2
+ },
+ {
+  "id": "k0578",
+  "en": "- Critically Vulnerable: takes +36% Crit DMG for 36s",
+  "ou": "unit Rio (Heaven)",
+  "partie": 2
+ },
+ {
+  "id": "k0579",
+  "en": "- 3.6s of Stun",
+  "ou": "unit Rio (Heaven)",
+  "partie": 2
+ },
+ {
+  "id": "k0580",
+  "en": "Overwrite can only be applied again once the previous effect is fully done, and the same effect is never applied twice in a row. Rio (Heaven) himself cannot transform Overwrite.",
+  "ou": "unit Rio (Heaven)",
+  "partie": 2
+ },
+ {
+  "id": "k0581",
+  "en": "Whenever an enemy's Overwrite turns into an effect, Rio (Heaven) gains 1 Rewrite stack (cap 10). At 10 stacks, his next attack on a boss applies Heavenly Cripple.",
+  "ou": "unit Rio (Heaven)",
+  "partie": 2
+ },
+ {
+  "id": "k0582",
+  "en": "Heavenly Cripple:",
+  "ou": "unit Rio (Heaven)",
+  "partie": 2
+ },
+ {
+  "id": "k0583",
+  "en": "- The next Physical ally's hit is a guaranteed Crit",
+  "ou": "unit Rio (Heaven)",
+  "partie": 2
+ },
+ {
+  "id": "k0584",
+  "en": "- The next Magical ally's hit makes the enemy take 1.4x DOT DMG for 3.6s",
+  "ou": "unit Rio (Heaven)",
+  "partie": 2
+ },
+ {
+  "id": "k0585",
+  "en": "Overwrite applies another effect on top of the one it already applies.",
+  "ou": "unit Rio (Heaven)",
+  "partie": 2
+ },
+ {
+  "id": "k0586",
+  "en": "Magical ally - 1 of 3:",
+  "ou": "unit Rio (Heaven)",
+  "partie": 2
+ },
+ {
+  "id": "k0587",
+  "en": "- +14% DMG & +14% ATK Speed to all Magical allies for 14s",
+  "ou": "unit Rio (Heaven)",
+  "partie": 2
+ },
+ {
+  "id": "k0588",
+  "en": "- Hemorrhage, permanently (1.5x Bleed DMG)",
+  "ou": "unit Rio (Heaven)",
+  "partie": 2
+ },
+ {
+  "id": "k0589",
+  "en": "- Cauterize, permanently (1.5x Burn DMG)",
+  "ou": "unit Rio (Heaven)",
+  "partie": 2
+ },
+ {
+  "id": "k0590",
+  "en": "Physical ally - 1 of 3:",
+  "ou": "unit Rio (Heaven)",
+  "partie": 2
+ },
+ {
+  "id": "k0591",
+  "en": "- +14% DMG & +14% ATK Speed to all Physical allies for 14s",
+  "ou": "unit Rio (Heaven)",
+  "partie": 2
+ },
+ {
+  "id": "k0592",
+  "en": "- +36% Crit Chance & +36% Crit DMG for 36s",
+  "ou": "unit Rio (Heaven)",
+  "partie": 2
+ },
+ {
+  "id": "k0593",
+  "en": "- 36% Slow for 36s",
+  "ou": "unit Rio (Heaven)",
+  "partie": 2
+ },
+ {
+  "id": "k0594",
+  "en": "Synergy | Manipulator of Fate (Requires 3 Time Stand User units placed)",
+  "ou": "unit Rio (Heaven)",
+  "partie": 2
+ },
+ {
+  "id": "k0595",
+  "en": "When an enemy comes closer than 36 studs to Rio (Heaven), instantly Time Stop the battlefield for 3.6s and deal 140% DMG to that enemy. (1436s global cooldown)",
+  "ou": "unit Rio (Heaven)",
+  "partie": 2
+ },
+ {
+  "id": "k0596",
+  "en": "Run activates his Predator Eye for 10s.",
+  "ou": "unit Run",
+  "partie": 2
+ },
+ {
+  "id": "k0597",
+  "en": "Predator Eye:",
+  "ou": "unit Run",
+  "partie": 2
+ },
+ {
+  "id": "k0598",
+  "en": "- +50% Crit Chance against Slowed, Stunned, Walking Backwards or Time Stopped enemies",
+  "ou": "unit Run",
+  "partie": 2
+ },
+ {
+  "id": "k0599",
+  "en": "- +100% Crit DMG against Slowed, Stunned, Walking Backwards or Time Stopped enemies",
+  "ou": "unit Run",
+  "partie": 2
+ },
+ {
+  "id": "k0600",
+  "en": "When Run has Egoist allies within 1 tile of him on both sides, Run awakens Destroyer Mode.",
+  "ou": "unit Run",
+  "partie": 2
+ },
+ {
+  "id": "k0601",
+  "en": "Destroyer Mode:",
+  "ou": "unit Run",
+  "partie": 2
+ },
+ {
+  "id": "k0602",
+  "en": "- +20% DMG",
+  "ou": "unit Run",
+  "partie": 2
+ },
+ {
+  "id": "k0603",
+  "en": "- +10% Crit DMG",
+  "ou": "unit Run",
+  "partie": 2
+ },
+ {
+  "id": "k0604",
+  "en": "Run's Predator Eye lasts until he secures a Takedown.",
+  "ou": "unit Run",
+  "partie": 2
+ },
+ {
+  "id": "k0605",
+  "en": "For every Egoist on the field Run gains +5% DMG and +10% Crit DMG.",
+  "ou": "unit Run",
+  "partie": 2
+ },
+ {
+  "id": "k0606",
+  "en": "Bond | Toxic Brotherhood (Requires Prodigy placed)",
+  "ou": "unit Run",
+  "partie": 2
+ },
+ {
+  "id": "k0607",
+  "en": "Whenever Prodigy performs an Assist with an Egoist ally, Run gains +1% DMG permanently (cap 15%).",
+  "ou": "unit Run",
+  "partie": 2
+ },
+ {
+  "id": "k0608",
+  "en": "Salamander's attacks apply 2 ticks of Burn, dealing 33% DMG each.",
+  "ou": "unit Salamander",
+  "partie": 2
+ },
+ {
+  "id": "k0609",
+  "en": "-20% SPA.",
+  "ou": "unit Sensei",
+  "partie": 2
+ },
+ {
+  "id": "k0610",
+  "en": "Shaman rises up and channels a spell, casting Shadow Empowerment on all summons currently on the field.",
+  "ou": "unit Shaman",
+  "partie": 2
+ },
+ {
+  "id": "k0611",
+  "en": "Summons a High Orc for 45s with 300% of Shaman's DPS (it is not counted as a Shadow).",
+  "ou": "unit Shaman",
+  "partie": 2
+ },
+ {
+  "id": "k0612",
+  "en": "Shadow Empowerment:",
+  "ou": "unit Shaman",
+  "partie": 2
+ },
+ {
+  "id": "k0613",
+  "en": "- All allied summons gain +20% ATK Speed",
+  "ou": "unit Shaman",
+  "partie": 2
+ },
+ {
+  "id": "k0614",
+  "en": "- All allied summons gain +25% Movement Speed",
+  "ou": "unit Shaman",
+  "partie": 2
+ },
+ {
+  "id": "k0615",
+  "en": "Every third attack Shaman performs leaves hit enemies 10% Vulnerable for 10s.",
+  "ou": "unit Shaman",
+  "partie": 2
+ },
+ {
+  "id": "k0616",
+  "en": "Shaman's attacks apply 3 stacks of Spirit Burn to hit enemies, each dealing 10% DMG.",
+  "ou": "unit Shaman",
+  "partie": 2
+ },
+ {
+  "id": "k0617",
+  "en": "Spirit Burn is a damage over time effect - Burn buffs apply to it.",
+  "ou": "unit Shaman",
+  "partie": 2
+ },
+ {
+  "id": "k0618",
+  "en": "Junwo's Shadows gain +25% HP.",
+  "ou": "unit Shaman",
+  "partie": 2
+ },
+ {
+  "id": "k0619",
+  "en": "Shark closes up all of the Water Jutsu Pools and forms them into Water Prisons for 5s.",
+  "ou": "unit Shark",
+  "partie": 2
+ },
+ {
+  "id": "k0620",
+  "en": "While trapped in Water Prison:",
+  "ou": "unit Shark",
+  "partie": 2
+ },
+ {
+  "id": "k0621",
+  "en": "- 100% Slowed",
+  "ou": "unit Shark",
+  "partie": 2
+ },
+ {
+  "id": "k0622",
+  "en": "- +50% Critically Vulnerable",
+  "ou": "unit Shark",
+  "partie": 2
+ },
+ {
+  "id": "k0623",
+  "en": "Every 15s, Shark spawns 2 Water Jutsu Pools around the battlefield in random locations. Once the 15s are up, Shark disperses the previous Water Jutsu Pools and spawns 2 new ones in random locations.",
+  "ou": "unit Shark",
+  "partie": 2
+ },
+ {
+  "id": "k0624",
+  "en": "While standing in Water Jutsu Pool:",
+  "ou": "unit Shark",
+  "partie": 2
+ },
+ {
+  "id": "k0625",
+  "en": "- 25% Slow",
+  "ou": "unit Shark",
+  "partie": 2
+ },
+ {
+  "id": "k0626",
+  "en": "- 10% Critically Vulnerable",
+  "ou": "unit Shark",
+  "partie": 2
+ },
+ {
+  "id": "k0627",
+  "en": "Shark now spawns 3 Water Jutsu Pools instead of 2.",
+  "ou": "unit Shark",
+  "partie": 2
+ },
+ {
+  "id": "k0628",
+  "en": "All Akatsuki units, including Shark, are granted +30% Crit Chance when attacking an enemy currently standing in a Water Jutsu Pool, or trapped in a Water Prison.",
+  "ou": "unit Shark",
+  "partie": 2
+ },
+ {
+  "id": "k0629",
+  "en": "Slayer's basic attack has a 50% chance to be a flamethrower. This attack doesn't do impact damage. Instead, deal 3 ticks of Burn for 33% DMG each.",
+  "ou": "unit Slayer",
+  "partie": 2
+ },
+ {
+  "id": "k0630",
+  "en": "Slayer's basic attack has a 50% chance to be a crossbow shot. This attack does impact damage, pierces through 1 enemy, and deals 3 ticks of Bleed for 10% DMG each to enemies.",
+  "ou": "unit Slayer",
+  "partie": 2
+ },
+ {
+  "id": "k0631",
+  "en": "Unleashes all of his Rage and attacks the entire map with his sword and arm cannon, then resets Rage to 0. Stronger the more Rage he has.",
+  "ou": "unit Slayer (Berserk)",
+  "partie": 2
+ },
+ {
+  "id": "k0632",
+  "en": "At 0 Rage: 100% DMG to all enemies.",
+  "ou": "unit Slayer (Berserk)",
+  "partie": 2
+ },
+ {
+  "id": "k0633",
+  "en": "At 50 Rage: 150% DMG to all enemies, 3 ticks of Burn and 3 ticks of Bleed for 25% DMG each.",
+  "ou": "unit Slayer (Berserk)",
+  "partie": 2
+ },
+ {
+  "id": "k0634",
+  "en": "At 100 Rage: 200% DMG to all enemies, 4 ticks of Burn and 4 ticks of Bleed for 50% DMG each, and Hemorrhage on all Boss enemies.",
+  "ou": "unit Slayer (Berserk)",
+  "partie": 2
+ },
+ {
+  "id": "k0635",
+  "en": "His attacks slam the ground: the hit's damage is split among the target and every enemy within 15 studs of it.",
+  "ou": "unit Slayer (Berserk)",
+  "partie": 2
+ },
+ {
+  "id": "k0636",
+  "en": "Performing an attack, assisting in a takedown, or confirming a takedown adds 1 Rage to Slayer (Berserk)'s meter (cap 100).",
+  "ou": "unit Slayer (Berserk)",
+  "partie": 2
+ },
+ {
+  "id": "k0637",
+  "en": "Enemies within 50 studs of Slayer (Berserk) take 10% more Physical damage.",
+  "ou": "unit Slayer (Berserk)",
+  "partie": 2
+ },
+ {
+  "id": "k0638",
+  "en": "Speed readies his blade and creates afterimages all around the battlefield. Speed hits every targetable enemy on the field for a divided amount of 100% DMG.",
+  "ou": "unit Speed",
+  "partie": 2
+ },
+ {
+  "id": "k0639",
+  "en": "(e.g. hits 10 enemies for 10% each, or 20 enemies for 5% each)",
+  "ou": "unit Speed",
+  "partie": 2
+ },
+ {
+  "id": "k0640",
+  "en": "Synergy | Demon Level Threat (Requires 3 Villain Association units placed)",
+  "ou": "unit Speed",
+  "partie": 2
+ },
+ {
+  "id": "k0641",
+  "en": "Speed gains +25% Dodge Chance as well as +20% Crit Chance.",
+  "ou": "unit Speed",
+  "partie": 2
+ },
+ {
+  "id": "k0642",
+  "en": "Fires a massive laser blast, dealing 100% of his Damage stat to every enemy on the map.",
+  "ou": "unit Stack",
+  "partie": 2
+ },
+ {
+  "id": "k0643",
+  "en": "Stack's basic attacks now Pierce through 3 enemies, dealing 50% DMG past the first hit enemy.",
+  "ou": "unit Stack",
+  "partie": 2
+ },
+ {
+  "id": "k0644",
+  "en": "Basic attacks stun for 1 second (3s cooldown).",
+  "ou": "unit Star",
+  "partie": 2
+ },
+ {
+  "id": "k0645",
+  "en": "Synergy | Rookie Edgerunner (Requires 3 Choom units placed)",
+  "ou": "unit Streetkid",
+  "partie": 2
+ },
+ {
+  "id": "k0646",
+  "en": "Streetkid will Follow-Up with another basic attack after every third basic attack. This Follow-Up has +30% Crit Chance.",
+  "ou": "unit Streetkid",
+  "partie": 2
+ },
+ {
+  "id": "k0647",
+  "en": "Streetkid (Ts) administers an Immunoblocker to suppress his Cyberpsychosis.",
+  "ou": "unit Streetkid (Ts)",
+  "partie": 2
+ },
+ {
+  "id": "k0648",
+  "en": "Immunoblocker:",
+  "ou": "unit Streetkid (Ts)",
+  "partie": 2
+ },
+ {
+  "id": "k0649",
+  "en": "- Extends Streetkid (Ts)'s remaining Cyberpsychosis timer by 12s",
+  "ou": "unit Streetkid (Ts)",
+  "partie": 2
+ },
+ {
+  "id": "k0650",
+  "en": "- +10% DMG, +20% Crit DMG, and +25% ATK Speed for 8s",
+  "ou": "unit Streetkid (Ts)",
+  "partie": 2
+ },
+ {
+  "id": "k0651",
+  "en": "- Cooldown on this ability is Unaffected by Ability Cooldown Reduction",
+  "ou": "unit Streetkid (Ts)",
+  "partie": 2
+ },
+ {
+  "id": "k0652",
+  "en": "Streetkid (Ts) has a Cyberpsychosis timer that will tick down as soon as he is deployed or a new match is started, starting from 12 Minutes. Once the timer reaches 0, Streetkid (Ts) will permanently enter Cyberpsycho Edgerunner.",
+  "ou": "unit Streetkid (Ts)",
+  "partie": 2
+ },
+ {
+  "id": "k0653",
+  "en": "Once Streetkid (Ts)'s timer via Cyberpsychosis reaches 0, Streetkid (Ts) Permanently activates Cyberpsycho.",
+  "ou": "unit Streetkid (Ts)",
+  "partie": 2
+ },
+ {
+  "id": "k0654",
+  "en": "Cyberpsycho",
+  "ou": "unit Streetkid (Ts)",
+  "partie": 2
+ },
+ {
+  "id": "k0655",
+  "en": "- +40% Crit DMG",
+  "ou": "unit Streetkid (Ts)",
+  "partie": 2
+ },
+ {
+  "id": "k0656",
+  "en": "- Streetkid (Ts) can no longer use Immunoblockers",
+  "ou": "unit Streetkid (Ts)",
+  "partie": 2
+ },
+ {
+  "id": "k0657",
+  "en": "- Streetkid (Ts)'s targeting settings aren't able to be switched / changed in this form",
+  "ou": "unit Streetkid (Ts)",
+  "partie": 2
+ },
+ {
+  "id": "k0658",
+  "en": "- Streetkid (Ts) has a 40% Chance to target allied units with his attacks, Stunning them for 5s each attack",
+  "ou": "unit Streetkid (Ts)",
+  "partie": 2
+ },
+ {
+  "id": "k0659",
+  "en": "Each time Streetkid (Ts) uses an Immunoblocker, permanently gain +2% Crit Chance and +5% Crit DMG, stacking up to 10 times (+20% Crit Chance, +50% Crit DMG). This fades when Streetkid (Ts) turns Cyberpsycho.",
+  "ou": "unit Streetkid (Ts)",
+  "partie": 2
+ },
+ {
+  "id": "k0660",
+  "en": "When Streetkid (Ts)'s Cyberpsychosis timer is under 1m, gain +50% Crit DMG. This fades when Streetkid (Ts) turns Cyberpsycho.",
+  "ou": "unit Streetkid (Ts)",
+  "partie": 2
+ },
+ {
+  "id": "k0661",
+  "en": "Each consecutive Critical Strike that Streetkid (Ts) lands grants +1% Crit DMG (cap 100%). This resets if Streetkid (Ts) fails to land a Critical Strike.",
+  "ou": "unit Streetkid (Ts)",
+  "partie": 2
+ },
+ {
+  "id": "k0662",
+  "en": "Bond | Sandevistan (Requires Crusher placed)",
+  "ou": "unit Streetkid (Ts)",
+  "partie": 2
+ },
+ {
+  "id": "k0663",
+  "en": "Streetkid's Sandevistan",
+  "ou": "unit Streetkid (Ts)",
+  "partie": 2
+ },
+ {
+  "id": "k0664",
+  "en": "- +20% ATK Speed",
+  "ou": "unit Streetkid (Ts)",
+  "partie": 2
+ },
+ {
+  "id": "k0665",
+  "en": "- +30% Crit DMG",
+  "ou": "unit Streetkid (Ts)",
+  "partie": 2
+ },
+ {
+  "id": "k0666",
+  "en": "Bond | The Moon (Requires Moon placed)",
+  "ou": "unit Streetkid (Ts)",
+  "partie": 2
+ },
+ {
+  "id": "k0667",
+  "en": "Traps every enemy in his domain for 15 seconds, dealing 1000% of his Damage stat total, spread across 30 ticks.",
+  "ou": "unit Subuna",
+  "partie": 2
+ },
+ {
+  "id": "k0668",
+  "en": "After every takedown, James gives \"Mask\" 1 Hype. For every 5 Hype stacks, gain 5% Damage that never resets (cap 35%).",
+  "ou": "unit Superstar",
+  "partie": 2
+ },
+ {
+  "id": "k0669",
+  "en": "Every 5 Hype stacks also gain 5% Crit Damage (cap 35%).",
+  "ou": "unit Superstar",
+  "partie": 2
+ },
+ {
+  "id": "k0670",
+  "en": "+5% Damage. Basic attacks apply 2 ticks of Burn, each dealing 20% of his total Damage stat.",
+  "ou": "unit Tasuke",
+  "partie": 2
+ },
+ {
+  "id": "k0671",
+  "en": "Summons Susanoo and fires an arrow, dealing 300% of his Damage to every enemy in the area.",
+  "ou": "unit Tasuke (Susan)",
+  "partie": 2
+ },
+ {
+  "id": "k0672",
+  "en": "After using his ability, activates the Rinnegan for 30 seconds: +10% Crit Rate, +20% Crit Damage, +15% Damage.",
+  "ou": "unit Tasuke (Susan)",
+  "partie": 2
+ },
+ {
+  "id": "k0673",
+  "en": "Activates the 6 Tomoe Rinnegan - Rinnegan's own bonuses become +20% Crit Rate, +30% Crit Damage, +25% Damage.",
+  "ou": "unit Tasuke (Susan)",
+  "partie": 2
+ },
+ {
+  "id": "k0674",
+  "en": "Synergy | Will of Power (Requires 3 Cursed Clan units placed)",
+  "ou": "unit Tasuke (Susan)",
+  "partie": 2
+ },
+ {
+  "id": "k0675",
+  "en": "His basic attacks apply Amaterasu if Rinnegan is active (3% of his Damage stat per tick, permanent).",
+  "ou": "unit Tasuke (Susan)",
+  "partie": 2
+ },
+ {
+  "id": "k0676",
+  "en": "Gain 10% Crit Rate.",
+  "ou": "unit Tasuke (Susan)",
+  "partie": 2
+ },
+ {
+  "id": "k0677",
+  "en": "Bond | Indra & Asura (Requires Maturo (Fox) placed)",
+  "ou": "unit Tasuke (Susan)",
+  "partie": 2
+ },
+ {
+  "id": "k0678",
+  "en": "If Maturo (Fox) is also placed, gain 10% Damage.",
+  "ou": "unit Tasuke (Susan)",
+  "partie": 2
+ },
+ {
+  "id": "k0679",
+  "en": "Attacks burn enemies with black flames that never extinguish, dealing 2% of his damage every 1 second.",
+  "ou": "unit Tasuke (Ts)",
+  "partie": 2
+ },
+ {
+  "id": "k0680",
+  "en": "Synergy | Rogue Shinobi (Requires 3 Cursed Clan units placed)",
+  "ou": "unit Tasuke (Ts)",
+  "partie": 2
+ },
+ {
+  "id": "k0681",
+  "en": "Tasuke (Ts) builds Chakra per takedown. After 50 takedowns, activates Curse Mark for 120 seconds (+15% Damage, +15% Crit Damage), then resets Chakra back to 0.",
+  "ou": "unit Tasuke (Ts)",
+  "partie": 2
+ },
+ {
+  "id": "k0682",
+  "en": "Periodically summons a clone of himself that converts its own HP into damage against enemies.",
+  "ou": "unit Tezu",
+  "partie": 2
+ },
+ {
+  "id": "k0683",
+  "en": "Basic attacks apply 5% Slow for 5s.",
+  "ou": "unit Tiger",
+  "partie": 2
+ },
+ {
+  "id": "k0684",
+  "en": "Tiger (Beast) screams out and gains a short burst of power.",
+  "ou": "unit Tiger (Beast)",
+  "partie": 2
+ },
+ {
+  "id": "k0685",
+  "en": "Beast Rage:",
+  "ou": "unit Tiger (Beast)",
+  "partie": 2
+ },
+ {
+  "id": "k0686",
+  "en": "- Lasts for 3 attacks",
+  "ou": "unit Tiger (Beast)",
+  "partie": 2
+ },
+ {
+  "id": "k0687",
+  "en": "- Attacks apply 5 ticks of Bleed, each dealing 20% DMG",
+  "ou": "unit Tiger (Beast)",
+  "partie": 2
+ },
+ {
+  "id": "k0688",
+  "en": "When Tiger (Beast) secures 2 takedowns, his next attack applies Hemorrhage to the enemy.",
+  "ou": "unit Tiger (Beast)",
+  "partie": 2
+ },
+ {
+  "id": "k0689",
+  "en": "Beast Rage now lasts for 5 attacks.",
+  "ou": "unit Tiger (Beast)",
+  "partie": 2
+ },
+ {
+  "id": "k0690",
+  "en": "On the last attack of Beast Rage, Tiger (Beast) applies 15% Slow for 5s and 5% Broken.",
+  "ou": "unit Tiger (Beast)",
+  "partie": 2
+ },
+ {
+  "id": "k0691",
+  "en": "CATEGORY: PHYSICAL / Joestar /  Time Stand User",
+  "ou": "unit Totako",
+  "partie": 2
+ },
+ {
+  "id": "k0692",
+  "en": "Time stops the entire battlefield for 0.5s (longer with Time Experience). Allies with the Time Stand User category, including Totako (The World), deal +25% DMG during this time.",
+  "ou": "unit Totako (The World)",
+  "partie": 2
+ },
+ {
+  "id": "k0693",
+  "en": "Each attack he lands on an enemy afflicted by Slow, Stun or Time Stop increases his Time Experience by 1 (cap 100).",
+  "ou": "unit Totako (The World)",
+  "partie": 2
+ },
+ {
+  "id": "k0694",
+  "en": "0 Time Experience: unlocks \"Star Platinum, The World!\"",
+  "ou": "unit Totako (The World)",
+  "partie": 2
+ },
+ {
+  "id": "k0695",
+  "en": "25: unlocks Star Platinum's Rage, time stop +0.5s",
+  "ou": "unit Totako (The World)",
+  "partie": 2
+ },
+ {
+  "id": "k0696",
+  "en": "50: unlocks Star Platinum's Precision, time stop +0.5s",
+  "ou": "unit Totako (The World)",
+  "partie": 2
+ },
+ {
+  "id": "k0697",
+  "en": "75: unlocks Star Platinum's Speed, time stop +0.5s",
+  "ou": "unit Totako (The World)",
+  "partie": 2
+ },
+ {
+  "id": "k0698",
+  "en": "100: unlocks Star Platinum's Durability, time stop +0.5s",
+  "ou": "unit Totako (The World)",
+  "partie": 2
+ },
+ {
+  "id": "k0699",
+  "en": "(25 Time Experience) Every third attack, follow up onto the same enemy with a powerful stand punch, dealing 150% DMG.",
+  "ou": "unit Totako (The World)",
+  "partie": 2
+ },
+ {
+  "id": "k0700",
+  "en": "(50 Time Experience) Attacks against enemies afflicted by Slow, Stun or Time Stop deal +25% DMG.",
+  "ou": "unit Totako (The World)",
+  "partie": 2
+ },
+ {
+  "id": "k0701",
+  "en": "(75 Time Experience) Attacking an enemy afflicted by Slow, Stun or Time Stop grants +5% ATK speed for 5 seconds (cap 25%).",
+  "ou": "unit Totako (The World)",
+  "partie": 2
+ },
+ {
+  "id": "k0702",
+  "en": "(100 Time Experience) If an ally adjacent to him is afflicted with a debuff or attacked by an enemy, instantly follow up on that enemy with Star Platinum's Rage (3s cooldown).",
+  "ou": "unit Totako (The World)",
+  "partie": 2
+ },
+ {
+  "id": "k0703",
+  "en": "The cap of Time Experience increases to 150 and another tier is revealed.",
+  "ou": "unit Totako (The World)",
+  "partie": 2
+ },
+ {
+  "id": "k0704",
+  "en": "150 Time Experience: \"Star Platinum, The World!\" time stop duration increases by 2.5s.",
+  "ou": "unit Totako (The World)",
+  "partie": 2
+ },
+ {
+  "id": "k0705",
+  "en": "Only 1 Placement. Increase the attack of allies by 15% and attack speed by 10%.",
+  "ou": "unit Tote",
+  "partie": 2
+ },
+ {
+  "id": "k0706",
+  "en": "Attacks hit and slow every enemy in the area where the arrow rain falls, instead of a single target.",
+  "ou": "unit UwU",
+  "partie": 2
+ },
+ {
+  "id": "k0707",
+  "en": "UwU grants +10% ATK Speed to all Quincy Blood allies, and +5% ATK Speed to himself.",
+  "ou": "unit UwU",
+  "partie": 2
+ },
+ {
+  "id": "k0708",
+  "en": "CATEGORY: PHYSICAL / Brando",
+  "ou": "unit Vampire",
+  "partie": 2
+ },
+ {
+  "id": "k0709",
+  "en": "IXA: hits all Boss enemies for 250% DMG and leaves them permanently Hemorrhaged (+50% Bleed damage taken).",
+  "ou": "unit White Reaper",
+  "partie": 2
+ },
+ {
+  "id": "k0710",
+  "en": "Narukami: hits all non-Boss enemies for 85% DMG and stuns them for 5s.",
+  "ou": "unit White Reaper",
+  "partie": 2
+ },
+ {
+  "id": "k0711",
+  "en": "Can't be cast with no valid target.",
+  "ou": "unit White Reaper",
+  "partie": 2
+ },
+ {
+  "id": "k0712",
+  "en": "Every 30s, passively switches between wielding IXA and Narukami (starts with IXA).",
+  "ou": "unit White Reaper",
+  "partie": 2
+ },
+ {
+  "id": "k0713",
+  "en": "Gains buffs depending on which Quinque he is using: +10% Damage on basic attacks while wielding IXA, +10% Attack Speed while wielding Narukami.",
+  "ou": "unit White Reaper",
+  "partie": 2
+ },
+ {
+  "id": "k0714",
+  "en": "White Reaper uses both IXA and Narukami at the same time (the passive switch still applies to basic attacks and Quinque Mastery).",
+  "ou": "unit White Reaper",
+  "partie": 2
+ },
+ {
+  "id": "k0715",
+  "en": "Blaze readies his stance and channels for 5s. After time is up, Blaze releases Ninth Form: Rengoku.",
+  "ou": "unit Blaze",
+  "partie": 3
+ },
+ {
+  "id": "k0716",
+  "en": "Ninth Form: Rengoku:",
+  "ou": "unit Blaze",
+  "partie": 3
+ },
+ {
+  "id": "k0717",
+  "en": "- 2000% DMG, down to 500% the closer the enemy is to the base",
+  "ou": "unit Blaze",
+  "partie": 3
+ },
+ {
+  "id": "k0718",
+  "en": "- Tiny AOE",
+  "ou": "unit Blaze",
+  "partie": 3
+ },
+ {
+  "id": "k0719",
+  "en": "- Leaves enemies 25% Slowed permanently",
+  "ou": "unit Blaze",
+  "partie": 3
+ },
+ {
+  "id": "k0720",
+  "en": "- Applies Blaze on enemies for 100 ticks, each dealing 2% DMG",
+  "ou": "unit Blaze",
+  "partie": 3
+ },
+ {
+  "id": "k0721",
+  "en": "- Self-Stuns for 999s (undispellable and undodgeable)",
+  "ou": "unit Blaze",
+  "partie": 3
+ },
+ {
+  "id": "k0722",
+  "en": "- All Ablaze stacks fade",
+  "ou": "unit Blaze",
+  "partie": 3
+ },
+ {
+  "id": "k0723",
+  "en": "Blaze: functions the same as Burn, but each tick can crit based off the user's Crit Chance, using the user's Crit DMG.",
+  "ou": "unit Blaze",
+  "partie": 3
+ },
+ {
+  "id": "k0724",
+  "en": "Blaze builds Ablaze stacks when encountering different scenarios (cap 3).",
+  "ou": "unit Blaze",
+  "partie": 3
+ },
+ {
+  "id": "k0725",
+  "en": "If Stunned / Attacked:",
+  "ou": "unit Blaze",
+  "partie": 3
+ },
+ {
+  "id": "k0726",
+  "en": "- Gain 1 Ablaze Stack",
+  "ou": "unit Blaze",
+  "partie": 3
+ },
+ {
+  "id": "k0727",
+  "en": "If an ally adjacent to Blaze is Stunned / Attacked:",
+  "ou": "unit Blaze",
+  "partie": 3
+ },
+ {
+  "id": "k0728",
+  "en": "If an enemy reaches the base:",
+  "ou": "unit Blaze",
+  "partie": 3
+ },
+ {
+  "id": "k0729",
+  "en": "- Gain 2 Ablaze Stacks",
+  "ou": "unit Blaze",
+  "partie": 3
+ },
+ {
+  "id": "k0730",
+  "en": "Blaze gains effects with each Ablaze stack.",
+  "ou": "unit Blaze",
+  "partie": 3
+ },
+ {
+  "id": "k0731",
+  "en": "1 Ablaze:",
+  "ou": "unit Blaze",
+  "partie": 3
+ },
+ {
+  "id": "k0732",
+  "en": "- Basic attacks have a 15% Chance to follow up with Third Form: Blazing Universe",
+  "ou": "unit Blaze",
+  "partie": 3
+ },
+ {
+  "id": "k0733",
+  "en": "2 Ablaze:",
+  "ou": "unit Blaze",
+  "partie": 3
+ },
+ {
+  "id": "k0734",
+  "en": "- Basic attacks have a 25% Chance to follow up with Third Form: Blazing Universe",
+  "ou": "unit Blaze",
+  "partie": 3
+ },
+ {
+  "id": "k0735",
+  "en": "3 Ablaze:",
+  "ou": "unit Blaze",
+  "partie": 3
+ },
+ {
+  "id": "k0736",
+  "en": "- Basic attacks have a 33% Chance to follow up with Third Form: Blazing Universe",
+  "ou": "unit Blaze",
+  "partie": 3
+ },
+ {
+  "id": "k0737",
+  "en": "Third Form: Blazing Universe:",
+  "ou": "unit Blaze",
+  "partie": 3
+ },
+ {
+  "id": "k0738",
+  "en": "- 15% DMG",
+  "ou": "unit Blaze",
+  "partie": 3
+ },
+ {
+  "id": "k0739",
+  "en": "- Applies Blaze for 3 ticks, each dealing 10% DMG",
+  "ou": "unit Blaze",
+  "partie": 3
+ },
+ {
+  "id": "k0740",
+  "en": "- 7s Cooldown",
+  "ou": "unit Blaze",
+  "partie": 3
+ },
+ {
+  "id": "k0741",
+  "en": "Blaze's basic attacks deal +25% DMG to enemies currently Burning, or Blazing.",
+  "ou": "unit Blaze",
+  "partie": 3
+ },
+ {
+  "id": "k0742",
+  "en": "Synergy | The Pillars (Requires 3 Hashira units placed)",
+  "ou": "unit Blaze",
+  "partie": 3
+ },
+ {
+  "id": "k0743",
+  "en": "When Blaze uses Ninth Form: Rengoku, all allied units gain +10% DMG for 60s.",
+  "ou": "unit Blaze",
+  "partie": 3
+ },
+ {
+  "id": "k0744",
+  "en": "Synergy | Rookie Slayers (Requires 3 Kamaboko units placed)",
+  "ou": "unit Boar",
+  "partie": 3
+ },
+ {
+  "id": "k0745",
+  "en": "Boar's attacks leave enemies Bleeding for 3 ticks, each dealing 5% DMG.",
+  "ou": "unit Boar",
+  "partie": 3
+ },
+ {
+  "id": "k0746",
+  "en": "Insect instantly rushes forward and performs Compound Eye Hexagon.",
+  "ou": "unit Insect",
+  "partie": 3
+ },
+ {
+  "id": "k0747",
+  "en": "Compound Eye Hexagon:",
+  "ou": "unit Insect",
+  "partie": 3
+ },
+ {
+  "id": "k0748",
+  "en": "- Hits 7 times",
+  "ou": "unit Insect",
+  "partie": 3
+ },
+ {
+  "id": "k0749",
+  "en": "- Deals 175% DMG",
+  "ou": "unit Insect",
+  "partie": 3
+ },
+ {
+  "id": "k0750",
+  "en": "- Applies 7 stacks of Wisteria",
+  "ou": "unit Insect",
+  "partie": 3
+ },
+ {
+  "id": "k0751",
+  "en": "Each time Insect strikes an enemy she applies 1 Wisteria (cap 11).",
+  "ou": "unit Insect",
+  "partie": 3
+ },
+ {
+  "id": "k0752",
+  "en": "1-10 Wisteria:",
+  "ou": "unit Insect",
+  "partie": 3
+ },
+ {
+  "id": "k0753",
+  "en": "- Each stack increases DMG taken from Insect by 3% per Wisteria",
+  "ou": "unit Insect",
+  "partie": 3
+ },
+ {
+  "id": "k0754",
+  "en": "- The first stack applies 2% Slow",
+  "ou": "unit Insect",
+  "partie": 3
+ },
+ {
+  "id": "k0755",
+  "en": "- Each subsequent stack applies an extra +2% Slow",
+  "ou": "unit Insect",
+  "partie": 3
+ },
+ {
+  "id": "k0756",
+  "en": "11 Wisteria:",
+  "ou": "unit Insect",
+  "partie": 3
+ },
+ {
+  "id": "k0757",
+  "en": "- Consumes all Wisteria, and deals 300% DMG to the target (45s CD - if she reaches 11 stacks before this goes off cooldown, the stacks are still consumed)",
+  "ou": "unit Insect",
+  "partie": 3
+ },
+ {
+  "id": "k0758",
+  "en": "- Consumes all Wisteria, and applies 15% Slow for 15s to the target",
+  "ou": "unit Insect",
+  "partie": 3
+ },
+ {
+  "id": "k0759",
+  "en": "- Consumes all Wisteria, and applies Deteriorate for 20s",
+  "ou": "unit Insect",
+  "partie": 3
+ },
+ {
+  "id": "k0760",
+  "en": "Insect gains +20% Dodge Chance against enemies afflicted by Wisteria.",
+  "ou": "unit Insect",
+  "partie": 3
+ },
+ {
+  "id": "k0761",
+  "en": "Synergy | Demon Corps (Requires 3 Slayer units placed)",
+  "ou": "unit Insect",
+  "partie": 3
+ },
+ {
+  "id": "k0762",
+  "en": "Wisteria's \"Increases DMG taken from Insect by 3% per Wisteria\" effect also applies to all allied Slayer units.",
+  "ou": "unit Insect",
+  "partie": 3
+ },
+ {
+  "id": "k0763",
+  "en": "Each enemy Ant, Crimson, or a Shadow Soldier helps take down (assists count) adds 1 Shadow (cap 10). At 10 Shadows, his next ability use also summons 3 bonus Shadow Soldiers of the weakest enemy in the zone (bosses excluded), each with 1/3 of its HP, then the counter resets. If only bosses are left, the 3 Shadow Soldiers each get HP equal to his DMG.",
+  "ou": "unit Junwo (Monarch)",
+  "partie": 3
+ },
+ {
+  "id": "k0764",
+  "en": "Snake weaves around an enemy and forms a Snake Coil around them.",
+  "ou": "unit Snake",
+  "partie": 3
+ },
+ {
+  "id": "k0765",
+  "en": "Snake Coil:",
+  "ou": "unit Snake",
+  "partie": 3
+ },
+ {
+  "id": "k0766",
+  "en": "- Freezes the enemy for 5s",
+  "ou": "unit Snake",
+  "partie": 3
+ },
+ {
+  "id": "k0767",
+  "en": "- Any damage done to the enemy during this time is applied when the Freeze is lifted",
+  "ou": "unit Snake",
+  "partie": 3
+ },
+ {
+  "id": "k0768",
+  "en": "When Snake has combined for a total of 100 takedowns / assists, transform temporarily into Snake (Marked).",
+  "ou": "unit Snake",
+  "partie": 3
+ },
+ {
+  "id": "k0769",
+  "en": "Each time Snake strikes an enemy, his snake Kaburamaru analyzes them and grants Snake +10% Crit Chance against that enemy. This resets upon attacking a new enemy, or being attacked.",
+  "ou": "unit Snake",
+  "partie": 3
+ },
+ {
+  "id": "k0770",
+  "en": "Snake Coil gains additional effects.",
+  "ou": "unit Snake",
+  "partie": 3
+ },
+ {
+  "id": "k0771",
+  "en": "- Tiny AOE around the target",
+  "ou": "unit Snake",
+  "partie": 3
+ },
+ {
+  "id": "k0772",
+  "en": "Snake (Marked)'s sword glows bright red, gaining new effects for a short period of time.",
+  "ou": "unit Snake (Marked)",
+  "partie": 3
+ },
+ {
+  "id": "k0773",
+  "en": "Bright Red Nichirin:",
+  "ou": "unit Snake (Marked)",
+  "partie": 3
+ },
+ {
+  "id": "k0774",
+  "en": "- Lasts for 50s",
+  "ou": "unit Snake (Marked)",
+  "partie": 3
+ },
+ {
+  "id": "k0775",
+  "en": "- Attacks ignore Resistances, Debuffs, and Shields",
+  "ou": "unit Snake (Marked)",
+  "partie": 3
+ },
+ {
+  "id": "k0776",
+  "en": "- Attacks apply Deteriorate until Bright Red Nichirin fades",
+  "ou": "unit Snake (Marked)",
+  "partie": 3
+ },
+ {
+  "id": "k0777",
+  "en": "Snake (Marked) focuses in and activates his Slayer Mark.",
+  "ou": "unit Snake (Marked)",
+  "partie": 3
+ },
+ {
+  "id": "k0778",
+  "en": "Slayer Mark:",
+  "ou": "unit Snake (Marked)",
+  "partie": 3
+ },
+ {
+  "id": "k0779",
+  "en": "- Lasts for 75s, then reverts back to Snake",
+  "ou": "unit Snake (Marked)",
+  "partie": 3
+ },
+ {
+  "id": "k0780",
+  "en": "- +20% Crit Chance",
+  "ou": "unit Snake (Marked)",
+  "partie": 3
+ },
+ {
+  "id": "k0781",
+  "en": "- +20% Crit DMG",
+  "ou": "unit Snake (Marked)",
+  "partie": 3
+ },
+ {
+  "id": "k0782",
+  "en": "Attacks against enemies under 50% HP guarantee a Follow Up that deals 25% DMG.",
+  "ou": "unit Snake (Marked)",
+  "partie": 3
+ },
+ {
+  "id": "k0783",
+  "en": "If Snake lands a Critical Hit, the ally to his left's next attack is also guaranteed to be a Critical Hit.",
+  "ou": "unit Snake (Marked)",
+  "partie": 3
+ },
+ {
+  "id": "k0784",
+  "en": "Sound rushes between enemies, spinning his blades and causing giant explosions that deal damage and stun enemies along the way.",
+  "ou": "unit Sound",
+  "partie": 3
+ },
+ {
+  "id": "k0785",
+  "en": "String Performance:",
+  "ou": "unit Sound",
+  "partie": 3
+ },
+ {
+  "id": "k0786",
+  "en": "- Targets 10 enemies",
+  "ou": "unit Sound",
+  "partie": 3
+ },
+ {
+  "id": "k0787",
+  "en": "- Each hit is Single Target",
+  "ou": "unit Sound",
+  "partie": 3
+ },
+ {
+  "id": "k0788",
+  "en": "- After the first hit, targets enemies Sound has not hit yet. If there are no unique targets left, continues the performance with existing enemies. If there is only 1 enemy left, ends the performance after hitting them",
+  "ou": "unit Sound",
+  "partie": 3
+ },
+ {
+  "id": "k0789",
+  "en": "- Starts at 50% DMG, and for each enemy hit adds +10% DMG to the next hit",
+  "ou": "unit Sound",
+  "partie": 3
+ },
+ {
+  "id": "k0790",
+  "en": "- Each hit Stuns for 2s",
+  "ou": "unit Sound",
+  "partie": 3
+ },
+ {
+  "id": "k0791",
+  "en": "Every 30s, 5 Music Notes appear above 5 random enemies on the field for 20s. If Sound successfully lands hits on all of them before they die or the notes disappear, gain 1 Score (cap 10). String Performance can't hit these notes.",
+  "ou": "unit Sound",
+  "partie": 3
+ },
+ {
+  "id": "k0792",
+  "en": "For each Score:",
+  "ou": "unit Sound",
+  "partie": 3
+ },
+ {
+  "id": "k0793",
+  "en": "- +1% ATK Speed",
+  "ou": "unit Sound",
+  "partie": 3
+ },
+ {
+  "id": "k0794",
+  "en": "- +1 target to String Performance",
+  "ou": "unit Sound",
+  "partie": 3
+ },
+ {
+  "id": "k0795",
+  "en": "- Chain your basic attack to an extra enemy, dealing 10% less damage each Chained Attack",
+  "ou": "unit Sound",
+  "partie": 3
+ },
+ {
+  "id": "k0796",
+  "en": "Whenever Sound attacks an enemy with a Music Note, apply Reverb onto them.",
+  "ou": "unit Sound",
+  "partie": 3
+ },
+ {
+  "id": "k0797",
+  "en": "Reverb: enemies with this take +25% DMG from the next attack (allies' attacks included).",
+  "ou": "unit Sound",
+  "partie": 3
+ },
+ {
+  "id": "k0798",
+  "en": "Enemies struck by String Performance become 5% Vulnerable until String Performance ends (not stackable).",
+  "ou": "unit Sound",
+  "partie": 3
+ },
+ {
+  "id": "k0799",
+  "en": "After activating this, on Thunder's next usage of Thunderclap and Flash, use Thunderclap and Flash Sixfold instead.",
+  "ou": "unit Thunder",
+  "partie": 3
+ },
+ {
+  "id": "k0800",
+  "en": "Thunderclap and Flash Sixfold:",
+  "ou": "unit Thunder",
+  "partie": 3
+ },
+ {
+  "id": "k0801",
+  "en": "- Targets the 6 closest enemies to the base",
+  "ou": "unit Thunder",
+  "partie": 3
+ },
+ {
+  "id": "k0802",
+  "en": "- 125% DMG to each",
+  "ou": "unit Thunder",
+  "partie": 3
+ },
+ {
+  "id": "k0803",
+  "en": "By default Thunder does not attack on his own. Once an enemy steps within 100 studs of the base, Thunder falls asleep for 7s. At the end of the timer, he awakens and releases Thunderclap and Flash.",
+  "ou": "unit Thunder",
+  "partie": 3
+ },
+ {
+  "id": "k0804",
+  "en": "Thunderclap and Flash:",
+  "ou": "unit Thunder",
+  "partie": 3
+ },
+ {
+  "id": "k0805",
+  "en": "- Targets the strongest enemy who has taken damage",
+  "ou": "unit Thunder",
+  "partie": 3
+ },
+ {
+  "id": "k0806",
+  "en": "- 1000% DMG",
+  "ou": "unit Thunder",
+  "partie": 3
+ },
+ {
+  "id": "k0807",
+  "en": "Thunder stays asleep for 3s instead of 7s.",
+  "ou": "unit Thunder",
+  "partie": 3
+ },
+ {
+  "id": "k0808",
+  "en": "Tonjira (Marked) dances between all enemies, striking each of them.",
+  "ou": "unit Tonjira (Marked)",
+  "partie": 3
+ },
+ {
+  "id": "k0809",
+  "en": "Sun Halo Dragonhead Dance:",
+  "ou": "unit Tonjira (Marked)",
+  "partie": 3
+ },
+ {
+  "id": "k0810",
+  "en": "- Hits each enemy once",
+  "ou": "unit Tonjira (Marked)",
+  "partie": 3
+ },
+ {
+  "id": "k0811",
+  "en": "- 200% DMG to all struck enemies",
+  "ou": "unit Tonjira (Marked)",
+  "partie": 3
+ },
+ {
+  "id": "k0812",
+  "en": "- DMG applies to all enemies on the final hit",
+  "ou": "unit Tonjira (Marked)",
+  "partie": 3
+ },
+ {
+  "id": "k0813",
+  "en": "- All enemies are stunned for the duration of the ability, up until the final hit",
+  "ou": "unit Tonjira (Marked)",
+  "partie": 3
+ },
+ {
+  "id": "k0814",
+  "en": "Tonjira (Marked) focuses in and activates his Slayer Mark.",
+  "ou": "unit Tonjira (Marked)",
+  "partie": 3
+ },
+ {
+  "id": "k0815",
+  "en": "- Lasts for 75s, then reverts back to Tonjira (Sun)",
+  "ou": "unit Tonjira (Marked)",
+  "partie": 3
+ },
+ {
+  "id": "k0816",
+  "en": "If Tonjira (Marked) is attacked in this form, dodge the hit and instantly perform a counter dealing 150% DMG and leaving the enemy Bleeding for 6 ticks, each dealing 20% DMG.",
+  "ou": "unit Tonjira (Marked)",
+  "partie": 3
+ },
+ {
+  "id": "k0817",
+  "en": "If allies adjacent to Tonjira (Marked) are attacked, gain +5% DMG permanently until he reverts back to Tonjira (Sun), where it then resets.",
+  "ou": "unit Tonjira (Marked)",
+  "partie": 3
+ },
+ {
+  "id": "k0818",
+  "en": "Tonjira (Sun) taps into Hinokami Kagura for a short duration.",
+  "ou": "unit Tonjira (Sun)",
+  "partie": 3
+ },
+ {
+  "id": "k0819",
+  "en": "Hinokami Kagura:",
+  "ou": "unit Tonjira (Sun)",
+  "partie": 3
+ },
+ {
+  "id": "k0820",
+  "en": "- Lasts for 45s",
+  "ou": "unit Tonjira (Sun)",
+  "partie": 3
+ },
+ {
+  "id": "k0821",
+  "en": "- Changes basic attack",
+  "ou": "unit Tonjira (Sun)",
+  "partie": 3
+ },
+ {
+  "id": "k0822",
+  "en": "- Basic attacks apply 4 ticks of Burn, each dealing 40% DMG",
+  "ou": "unit Tonjira (Sun)",
+  "partie": 3
+ },
+ {
+  "id": "k0823",
+  "en": "- Confirming a takedown extends Hinokami Kagura by 1s",
+  "ou": "unit Tonjira (Sun)",
+  "partie": 3
+ },
+ {
+  "id": "k0824",
+  "en": "When Tonjira (Sun) has combined for a total of 100 takedowns / assists, transform temporarily into Tonjira (Marked).",
+  "ou": "unit Tonjira (Sun)",
+  "partie": 3
+ },
+ {
+  "id": "k0825",
+  "en": "Burn applied by Tonjira (Sun) Executes enemies under 2% HP.",
+  "ou": "unit Tonjira (Sun)",
+  "partie": 3
+ },
+ {
+  "id": "k0826",
+  "en": "Hinokami Kagura now lasts for 60s, and Tonjira (Sun) gains +5% DMG while in it.",
+  "ou": "unit Tonjira (Sun)",
+  "partie": 3
+ },
+ {
+  "id": "k0827",
+  "en": "Place him in Infinite Tower: 2500 takedowns and assists on waves 150-300 evolve him into Tonjira (Sun) (Cosmic), right where he stands.",
+  "ou": "unit Tonjira (Water)",
+  "partie": 3
+ },
+ {
+  "id": "k0828",
+  "en": "Tonjira (Water)'s attacks do +10% DMG to enemies under 30% HP.",
+  "ou": "unit Tonjira (Water)",
+  "partie": 3
+ },
+ {
+  "id": "k0829",
+  "en": "Wind swings his blade and creates a Dust Storm wherever the most enemies are, and it stays in place. Enemies can walk in and out of the Dust Storm.",
+  "ou": "unit Wind",
+  "partie": 3
+ },
+ {
+  "id": "k0830",
+  "en": "Dust Storm:",
+  "ou": "unit Wind",
+  "partie": 3
+ },
+ {
+  "id": "k0831",
+  "en": "- Big AOE",
+  "ou": "unit Wind",
+  "partie": 3
+ },
+ {
+  "id": "k0832",
+  "en": "- Does 150% DMG over 10 ticks",
+  "ou": "unit Wind",
+  "partie": 3
+ },
+ {
+  "id": "k0833",
+  "en": "- Applies Laceration for 4 ticks, each dealing 15% DMG",
+  "ou": "unit Wind",
+  "partie": 3
+ },
+ {
+  "id": "k0834",
+  "en": "Laceration: functions the same as Bleed, but each tick can crit based off the user's Crit Chance, using the user's Crit DMG.",
+  "ou": "unit Wind",
+  "partie": 3
+ },
+ {
+  "id": "k0835",
+  "en": "When Wind has combined for a total of 100 takedowns / assists, transform temporarily into Wind (Marked).",
+  "ou": "unit Wind",
+  "partie": 3
+ },
+ {
+  "id": "k0836",
+  "en": "Whenever Wind's attacks don't do more than 3% of an enemy's Max HP, gain +1% DMG against that enemy until they are defeated.",
+  "ou": "unit Wind",
+  "partie": 3
+ },
+ {
+  "id": "k0837",
+  "en": "Synergy | Mysterious Marking (Requires 3 Hunter Mark units placed)",
+  "ou": "unit Wind",
+  "partie": 3
+ },
+ {
+  "id": "k0838",
+  "en": "After defeating an enemy, Wind gains 25% ATK Speed for 5s.",
+  "ou": "unit Wind",
+  "partie": 3
+ },
+ {
+  "id": "k0839",
+  "en": "Wind (Marked) focuses in on the closest enemy to the base and performs Cold Mountain Wind on them.",
+  "ou": "unit Wind (Marked)",
+  "partie": 3
+ },
+ {
+  "id": "k0840",
+  "en": "Cold Mountain Wind:",
+  "ou": "unit Wind (Marked)",
+  "partie": 3
+ },
+ {
+  "id": "k0841",
+  "en": "- AOE",
+  "ou": "unit Wind (Marked)",
+  "partie": 3
+ },
+ {
+  "id": "k0842",
+  "en": "- 200% DMG (100% over 5 barrage ticks, 100% on the final slash)",
+  "ou": "unit Wind (Marked)",
+  "partie": 3
+ },
+ {
+  "id": "k0843",
+  "en": "- Applies Laceration for 10 ticks, each dealing 10% DMG",
+  "ou": "unit Wind (Marked)",
+  "partie": 3
+ },
+ {
+  "id": "k0844",
+  "en": "Wind (Marked) focuses in and activates his Slayer Mark.",
+  "ou": "unit Wind (Marked)",
+  "partie": 3
+ },
+ {
+  "id": "k0845",
+  "en": "- Lasts for 75s, then reverts back to Wind",
+  "ou": "unit Wind (Marked)",
+  "partie": 3
+ },
+ {
+  "id": "k0846",
+  "en": "Enemies who attack Wind are deterred by his blood, and are then Stunned for 2s.",
+  "ou": "unit Wind (Marked)",
+  "partie": 3
+ },
+ {
+  "id": "k0847",
+  "en": "While Wind (Marked) has his Slayer Mark active, basic attacks apply 2 ticks of Laceration, each dealing 25% DMG.",
+  "ou": "unit Wind (Marked)",
+  "partie": 3
+ },
+ {
+  "id": "k0848",
+  "en": "+15% Move Speed",
+  "ou": "zone Fire City (rule, short)",
+  "partie": 3
+ },
+ {
+  "id": "k0849",
+  "en": "Enemies move faster!",
+  "ou": "zone Fire City (rule, banner)",
+  "partie": 3
+ },
+ {
+  "id": "k0850",
+  "en": "+1% HP Regen/sec",
+  "ou": "zone Planek (rule, short)",
+  "partie": 3
+ },
+ {
+  "id": "k0851",
+  "en": "Enemies regenerate HP!",
+  "ou": "zone Planek (rule, banner)",
+  "partie": 3
+ },
+ {
+  "id": "k0852",
+  "en": "10% Dodge Chance",
+  "ou": "zone Hollowed World (rule, short)",
+  "partie": 3
+ },
+ {
+  "id": "k0853",
+  "en": "Enemies can dodge attacks!",
+  "ou": "zone Hollowed World (rule, banner)",
+  "partie": 3
+ },
+ {
+  "id": "k0854",
+  "en": "50% Sand Shield Chance",
+  "ou": "zone Sand Island (rule, short)",
+  "partie": 3
+ },
+ {
+  "id": "k0855",
+  "en": "Enemies protected by sand!",
+  "ou": "zone Sand Island (rule, banner)",
+  "partie": 3
+ },
+ {
+  "id": "k0856",
+  "en": "+25% Speed Below 30% HP",
+  "ou": "zone Hage (rule, short)",
+  "partie": 3
+ },
+ {
+  "id": "k0857",
+  "en": "Enemies move faster at lower HP!",
+  "ou": "zone Hage (rule, banner)",
+  "partie": 3
+ },
+ {
+  "id": "k0858",
+  "en": "5% Revive Chance (25% HP)",
+  "ou": "zone Death Castle (rule, short)",
+  "partie": 3
+ },
+ {
+  "id": "k0859",
+  "en": "Enemies can revive!",
+  "ou": "zone Death Castle (rule, banner)",
+  "partie": 3
+ },
+ {
+  "id": "k0860",
+  "en": "+50% Boss HP",
+  "ou": "zone Candy Island (rule, short)",
+  "partie": 3
+ },
+ {
+  "id": "k0861",
+  "en": "Bosses have much more HP!",
+  "ou": "zone Candy Island (rule, banner)",
+  "partie": 3
+ },
+ {
+  "id": "k0862",
+  "en": "+30% Boss Speed",
+  "ou": "zone Stadium (rule, short)",
+  "partie": 3
+ },
+ {
+  "id": "k0863",
+  "en": "Bosses are much faster!",
+  "ou": "zone Stadium (rule, banner)",
+  "partie": 3
+ },
+ {
+  "id": "k0864",
+  "en": "25% Elite Spawn on Boss Death",
+  "ou": "zone Curse College (rule, short)",
+  "partie": 3
+ },
+ {
+  "id": "k0865",
+  "en": "Bosses spawn an elite!",
+  "ou": "zone Curse College (rule, banner)",
+  "partie": 3
+ },
+ {
+  "id": "k0866",
+  "en": "+30% Elite Speed",
+  "ou": "zone Shibuya (rule, short)",
+  "partie": 3
+ },
+ {
+  "id": "k0867",
+  "en": "Elites are much faster!",
+  "ou": "zone Shibuya (rule, banner)",
+  "partie": 3
+ },
+ {
+  "id": "k0868",
+  "en": "-30% Speed, +50% HP",
+  "ou": "zone Wall Kingdom (rule, short)",
+  "partie": 3
+ },
+ {
+  "id": "k0869",
+  "en": "Enemies are slower, but tankier!",
+  "ou": "zone Wall Kingdom (rule, banner)",
+  "partie": 3
+ },
+ {
+  "id": "k0870",
+  "en": "-20% Crit Chance",
+  "ou": "zone Dungeon (rule, short)",
+  "partie": 3
+ },
+ {
+  "id": "k0871",
+  "en": "It's hard to land a critical hit in the dark!",
+  "ou": "zone Dungeon (rule, banner)",
+  "partie": 3
+ },
+ {
+  "id": "k0872",
+  "en": "Silence Every 15s (30s)",
+  "ou": "zone Wamo (rule, short)",
+  "partie": 3
+ },
+ {
+  "id": "k0873",
+  "en": "Your units can be silenced!",
+  "ou": "zone Wamo (rule, banner)",
+  "partie": 3
+ },
+ {
+  "id": "k0874",
+  "en": "Boss Heals to 40% HP at 30% HP (Once)",
+  "ou": "zone Hidden City (rule, short)",
+  "partie": 3
+ },
+ {
+  "id": "k0875",
+  "en": "Bosses won't go down easy!",
+  "ou": "zone Hidden City (rule, banner)",
+  "partie": 3
+ },
+ {
+  "id": "k0876",
+  "en": "Weakens One Unit (-20% Damage for 10s)",
+  "ou": "zone Shrine (rule, short)",
+  "partie": 3
+ },
+ {
+  "id": "k0877",
+  "en": "Enemies can weaken your units!",
+  "ou": "zone Shrine (rule, banner)",
+  "partie": 3
+ },
+ {
+  "id": "k0878",
+  "en": "+20% Ability Cooldown",
+  "ou": "zone Red Gate (rule, short)",
+  "partie": 3
+ },
+ {
+  "id": "k0879",
+  "en": "The gate seals your abilities!",
+  "ou": "zone Red Gate (rule, banner)",
+  "partie": 3
+ },
+ {
+  "id": "k0880",
+  "en": "-20% DMG taken from Magical units",
+  "ou": "zone Invisible Empire (rule, short)",
+  "partie": 3
+ },
+ {
+  "id": "k0881",
+  "en": "This empire resists magical attacks!",
+  "ou": "zone Invisible Empire (rule, banner)",
+  "partie": 3
+ },
+ {
+  "id": "k0882",
+  "en": "5% Dodge Chance",
+  "ou": "zone Destroyed Village (rule, short)",
+  "partie": 3
+ },
+ {
+  "id": "k0883",
+  "en": "Enemies repel some attacks!",
+  "ou": "zone Destroyed Village (rule, banner)",
+  "partie": 3
+ },
+ {
+  "id": "k0884",
+  "en": "+2% HP Regen/sec",
+  "ou": "zone A-City (rule, short)",
+  "partie": 3
+ },
+ {
+  "id": "k0885",
+  "en": "The invaders regenerate fast!",
+  "ou": "zone A-City (rule, banner)",
+  "partie": 3
+ },
+ {
+  "id": "k0886",
+  "en": "-20% DMG taken from Physical units",
+  "ou": "zone Paradise (rule, short)",
+  "partie": 3
+ },
+ {
+  "id": "k0887",
+  "en": "This island shrugs off physical blows!",
+  "ou": "zone Paradise (rule, banner)",
+  "partie": 3
+ },
+ {
+  "id": "k0888",
+  "en": "On death: nearest wounded enemy within 40 studs heals 10% HP",
+  "ou": "zone 11th Ward (rule, short)",
+  "partie": 3
+ },
+ {
+  "id": "k0889",
+  "en": "Ghouls feed on the fallen!",
+  "ou": "zone 11th Ward (rule, banner)",
+  "partie": 3
+ },
+ {
+  "id": "k0890",
+  "en": "The manor's vampires come out at night.",
+  "ou": "raid Hellsing Manor (Medium)",
+  "partie": 3
+ },
+ {
+  "id": "k0891",
+  "en": "Dracula stops holding back.",
+  "ou": "raid Hellsing Manor (Hard)",
+  "partie": 3
+ },
+ {
+  "id": "k0892",
+  "en": "The manor at its worst. Best odds.",
+  "ou": "raid Hellsing Manor (Extreme)",
+  "partie": 3
+ },
+ {
+  "id": "k0893",
+  "en": "A low-rank gate - Crimson's knights stand guard.",
+  "ou": "raid Crimson Gate (C-Rank)",
+  "partie": 3
+ },
+ {
+  "id": "k0894",
+  "en": "Crimson's knights hold the gate.",
+  "ou": "raid Crimson Gate (B-Rank)",
+  "partie": 3
+ },
+ {
+  "id": "k0895",
+  "en": "The Crimson Commander fights back - bring a full party.",
+  "ou": "raid Crimson Gate (A-Rank)",
+  "partie": 3
+ },
+ {
+  "id": "k0896",
+  "en": "The gate at its worst. Best rewards.",
+  "ou": "raid Crimson Gate (S-Rank)",
+  "partie": 3
+ },
+ {
+  "id": "k0897",
+  "en": "Rio's vampires overrun the mansion.",
+  "ou": "raid Rio's Mansion (Medium)",
+  "partie": 3
+ },
+ {
+  "id": "k0898",
+  "en": "Rio himself joins the fight - bring a full party.",
+  "ou": "raid Rio's Mansion (Hard)",
+  "partie": 3
+ },
+ {
+  "id": "k0899",
+  "en": "The mansion at its worst. Best rewards.",
+  "ou": "raid Rio's Mansion (Extreme)",
+  "partie": 3
+ },
+ {
+  "id": "k0900",
+  "en": "Tougher ghouls - more RC Cells.",
+  "ou": "raid Tree Hideout (Medium)",
+  "partie": 3
+ },
+ {
+  "id": "k0901",
+  "en": "A real fight - bring a full party.",
+  "ou": "raid Tree Hideout (Hard)",
+  "partie": 3
+ },
+ {
+  "id": "k0902",
+  "en": "The Tree Hideout at its worst. Best rewards.",
+  "ou": "raid Tree Hideout (Extreme)",
+  "partie": 3
+ },
+ {
+  "id": "k0903",
+  "en": "You have 3 minutes to deal as much damage as you can to Griffith. Your best run this week counts toward your guild's Guild Raid Damage. No drops.",
+  "ou": "raid Guild Raid (Play)",
+  "partie": 3
+ },
+ {
+  "id": "k0904",
+  "en": "Practice on Griffith as long as you like - his HP starts over whenever it runs out. Uses no attempt, saves nothing, no rewards. Press End Early to leave.",
+  "ou": "raid Guild Raid (Practice)",
+  "partie": 3
+ },
+ {
+  "id": "k0905",
+  "en": "Your units and weapon swing 10% slower this attempt.",
+  "ou": "challenge debuff Sluggish Swing",
+  "partie": 3
+ },
+ {
+  "id": "k0906",
+  "en": "All damage dealt is reduced by 10% this attempt.",
+  "ou": "challenge debuff Weakened Strikes",
+  "partie": 3
+ },
+ {
+  "id": "k0907",
+  "en": "Your own critical hit chance is halved this attempt.",
+  "ou": "challenge debuff Unsteady Aim",
+  "partie": 3
+ },
+ {
+  "id": "k0908",
+  "en": "Enemies move 15% slower, but have 15% more health.",
+  "ou": "challenge debuff Sluggish Giants",
+  "partie": 3
+ },
+ {
+  "id": "k0909",
+  "en": "Enemies that reach your base deal 50% more damage.",
+  "ou": "challenge debuff Cracked Wall",
+  "partie": 3
+ },
+ {
+  "id": "k0910",
+  "en": "Unit abilities (ultimates) can't be used this attempt.",
+  "ou": "challenge debuff Sealed Abilities",
+  "partie": 3
+ },
+ {
+  "id": "k0911",
+  "en": "About 30% of enemies spawn as Elite this attempt.",
+  "ou": "challenge debuff Elite Ranks",
+  "partie": 3
+ },
+ {
+  "id": "k0912",
+  "en": "Enemies move 20% faster - less time to kill them before they reach your base.",
+  "ou": "challenge debuff Runners",
+  "partie": 3
+ },
+ {
+  "id": "k0913",
+  "en": "Your units and weapon swing 20% slower this attempt.",
+  "ou": "challenge debuff Battle Fatigue",
+  "partie": 3
+ },
+ {
+  "id": "k0914",
+  "en": "About a quarter of enemies spawn as Bosses this attempt.",
+  "ou": "challenge debuff Boss Surge",
+  "partie": 3
+ },
+ {
+  "id": "k0915",
+  "en": "Enemies move 15% faster and deal 50% more damage at your base.",
+  "ou": "challenge debuff Frenzied Pack",
+  "partie": 3
+ },
+ {
+  "id": "k0916",
+  "en": "About 30% of enemies spawn as Elite, with 25% more health on top.",
+  "ou": "challenge debuff Elite Vanguard",
+  "partie": 3
+ },
+ {
+  "id": "k0917",
+  "en": "Every enemy has 25% more health this attempt.",
+  "ou": "challenge debuff Ironclad",
+  "partie": 3
+ },
+ {
+  "id": "k0918",
+  "en": "Complete 1 Daily Challenge",
+  "ou": "quest",
+  "partie": 3
+ },
+ {
+  "id": "k0919",
+  "en": "Defeat 100 Bosses",
+  "ou": "quest",
+  "partie": 3
+ },
+ {
+  "id": "k0920",
+  "en": "Clear 100 Waves",
+  "ou": "quest",
+  "partie": 3
+ },
+ {
+  "id": "k0921",
+  "en": "Defeat 1000 Enemies",
+  "ou": "quest",
+  "partie": 3
+ },
+ {
+  "id": "k0922",
+  "en": "Complete 1 Regular Challenge",
+  "ou": "quest",
+  "partie": 3
+ },
+ {
+  "id": "k0923",
+  "en": "Buy 5 Units",
+  "ou": "quest",
+  "partie": 3
+ },
+ {
+  "id": "k0924",
+  "en": "Complete 10 Regular Challenges",
+  "ou": "quest",
+  "partie": 3
+ },
+ {
+  "id": "k0925",
+  "en": "Defeat 10 Bosses",
+  "ou": "quest",
+  "partie": 3
+ },
+ {
+  "id": "k0926",
+  "en": "Stay online for 500 Minutes",
+  "ou": "quest",
+  "partie": 3
+ },
+ {
+  "id": "k0927",
+  "en": "Clear 1000 Waves",
+  "ou": "quest",
+  "partie": 3
+ },
+ {
+  "id": "k0928",
+  "en": "Defeat 50,000 Enemies",
+  "ou": "quest",
+  "partie": 3
+ },
+ {
+  "id": "k0929",
+  "en": "Petals drift across the map and the trees turn pink.",
+  "ou": "weather Sakura",
+  "partie": 3
+ },
+ {
+  "id": "k0930",
+  "en": "The leaves turn gold and rust under a sun-halo sky.",
+  "ou": "weather Evangelion",
+  "partie": 3
+ },
+ {
+  "id": "k0931",
+  "en": "The stars align - a starlit sky and blue-violet trees.",
+  "ou": "weather Celestial",
+  "partie": 3
+ },
+ {
+  "id": "k0932",
+  "en": "Every weather at once: all their boosts together, and a chance for any weather mutation.",
+  "ou": "weather Dreamscape",
+  "partie": 3
+ },
+ {
+  "id": "k0933",
+  "en": "Ibiko (Mugen)'s evolution material. Drops from Infinite Tower, waves 50-150.",
+  "ou": "item Abyss Fang",
+  "partie": 3
+ },
+ {
+  "id": "k0934",
+  "en": "Use to permanently unlock Auto Buy+ on your account. Tradeable.",
+  "ou": "item Auto Buy+ Pass",
+  "partie": 3
+ },
+ {
+  "id": "k0935",
+  "en": "Use to permanently unlock Auto Roll on your account. Tradeable.",
+  "ou": "item Auto Roll Pass",
+  "partie": 3
+ },
+ {
+  "id": "k0936",
+  "en": "Griffon (Light)'s evolution material. Drops on Falconia.",
+  "ou": "item Badge",
+  "partie": 3
+ },
+ {
+  "id": "k0937",
+  "en": "Use to unlock Battlepass Premium for the current season. Tradeable - give it to a friend!",
+  "ou": "item Battlepass Premium",
+  "partie": 3
+ },
+ {
+  "id": "k0938",
+  "en": "A Legendary material. Drops from kills on Fire City.",
+  "ou": "item Blaze",
+  "partie": 3
+ },
+ {
+  "id": "k0939",
+  "en": "Raid currency - spend it in the Raid Shop.",
+  "ou": "item Blood Vial",
+  "partie": 3
+ },
+ {
+  "id": "k0940",
+  "en": "Bomb (Hybrid)'s evolution material. Drops on Shrine.",
+  "ou": "item Bomb Pin",
+  "partie": 3
+ },
+ {
+  "id": "k0941",
+  "en": "Ken (Investigator)'s evolution material. Drops on 11th Ward.",
+  "ou": "item Briefcase",
+  "partie": 3
+ },
+ {
+  "id": "k0942",
+  "en": "A Secret material. Drops from kills on Candy Island.",
+  "ou": "item Cake",
+  "partie": 3
+ },
+ {
+  "id": "k0943",
+  "en": "Ken's evolution material. Drops from Extreme raids and is sold in the Raid Shop.",
+  "ou": "item Centipede",
+  "partie": 3
+ },
+ {
+  "id": "k0944",
+  "en": "Chain Coins from a previous event. They can no longer be earned or spent.",
+  "ou": "item Chain Coins",
+  "partie": 3
+ },
+ {
+  "id": "k0945",
+  "en": "Chain Tickets from a previous event. They can no longer be earned or used.",
+  "ou": "item Chain Tickets",
+  "partie": 3
+ },
+ {
+  "id": "k0946",
+  "en": "Tasuke (Ts)'s evolution material. Drops on Hidden City.",
+  "ou": "item Coat",
+  "partie": 3
+ },
+ {
+  "id": "k0947",
+  "en": "A crystallized fragment of Common-tier power. Drops from zone kills.",
+  "ou": "item Common Essence",
+  "partie": 3
+ },
+ {
+  "id": "k0948",
+  "en": "Cyborg (Tanktop)'s evolution material. Drops from Infinite Tower waves 75-150.",
+  "ou": "item Core",
+  "partie": 3
+ },
+ {
+  "id": "k0949",
+  "en": "Joe (Act 2)'s evolution material. Dug up by Joe (Act 1) in a Golden zone.",
+  "ou": "item Corpse Part (Act 2)",
+  "partie": 3
+ },
+ {
+  "id": "k0950",
+  "en": "Joe (Act 3)'s evolution material. Dug up by Joe (Act 2) in a Golden zone.",
+  "ou": "item Corpse Part (Act 3)",
+  "partie": 3
+ },
+ {
+  "id": "k0951",
+  "en": "Joe (Act 4)'s evolution material. Dug up by Joe (Act 3) in a Golden zone.",
+  "ou": "item Corpse Part (Act 4)",
+  "partie": 3
+ },
+ {
+  "id": "k0952",
+  "en": "Use to get a random rollable Cosmic unit. Mutations possible. Untradeable.",
+  "ou": "item Cosmic Crate",
+  "partie": 3
+ },
+ {
+  "id": "k0953",
+  "en": "A crystallized fragment of Cosmic-tier power. Drops from zone kills, Infinite Tower wave clears, or buy from the Merchant.",
+  "ou": "item Cosmic Essence",
+  "partie": 3
+ },
+ {
+  "id": "k0954",
+  "en": "Fuse material - substitutes for a missing Cosmic-tier duplicate. Drops from Infinite Tower, wave 50+.",
+  "ou": "item Cosmic Star Shard",
+  "partie": 3
+ },
+ {
+  "id": "k0959",
+  "en": "A mysterious crimson mold.",
+  "ou": "item Crimson Key Mold",
+  "partie": 3
+ },
+ {
+  "id": "k0960",
+  "en": "A Divine material. No longer obtainable.",
+  "ou": "item Cross",
+  "partie": 3
+ },
+ {
+  "id": "k0961",
+  "en": "A piece of Crusher. Drops from the Night City World Raid (15%).",
+  "ou": "item Crusher's Arms",
+  "partie": 3
+ },
+ {
+  "id": "k0962",
+  "en": "Crusher's rocket launcher. Drops from the Night City World Raid (10%).",
+  "ou": "item Crusher's Artillery",
+  "partie": 3
+ },
+ {
+  "id": "k0963",
+  "en": "What's left of Crusher's mind. Drops from the Night City World Raid (10%).",
+  "ou": "item Crusher's Brain",
+  "partie": 3
+ },
+ {
+  "id": "k0964",
+  "en": "Used to craft the Berserker set. Drops on Falconia.",
+  "ou": "item Cursed Iron",
+  "partie": 3
+ },
+ {
+  "id": "k0965",
+  "en": "A Divine material. Drops from kills on Curse College.",
+  "ou": "item Cursed Orb",
+  "partie": 3
+ },
+ {
+  "id": "k0966",
+  "en": "Cyber Coins from a previous event. They can no longer be earned or spent.",
+  "ou": "item Cyber Coins",
+  "partie": 3
+ },
+ {
+  "id": "k0967",
+  "en": "Cyber Tickets from a previous event. They can no longer be earned or used.",
+  "ou": "item Cyber Tickets",
+  "partie": 3
+ },
+ {
+  "id": "k0968",
+  "en": "Use to get a random rollable Divine unit. Mutations possible. Untradeable.",
+  "ou": "item Divine Crate",
+  "partie": 3
+ },
+ {
+  "id": "k0969",
+  "en": "A crystallized fragment of Divine-tier power. Drops from zone kills, Infinite Tower wave clears, or buy from the Merchant.",
+  "ou": "item Divine Essence",
+  "partie": 3
+ },
+ {
+  "id": "k0970",
+  "en": "Fuse material - substitutes for a missing Divine-tier duplicate. Drops from Infinite Tower, wave 40+.",
+  "ou": "item Divine Star Shard",
+  "partie": 3
+ },
+ {
+  "id": "k0971",
+  "en": "Dove Tickets from a previous event. They can no longer be earned or used.",
+  "ou": "item Dove Tickets",
+  "partie": 3
+ },
+ {
+  "id": "k0972",
+  "en": "Gobu (Super)'s evolution material. Drops from kills on Planek.",
+  "ou": "item Dragon Ball",
+  "partie": 3
+ },
+ {
+  "id": "k0973",
+  "en": "Bald (Serious)'s evolution material. Drops on A-City.",
+  "ou": "item Dumbbell",
+  "partie": 3
+ },
+ {
+  "id": "k0974",
+  "en": "A crystallized fragment of Epic-tier power. Drops from zone kills.",
+  "ou": "item Epic Essence",
+  "partie": 3
+ },
+ {
+  "id": "k0975",
+  "en": "Use to open Exclusive Crate 1 - a random unit from its original pool. No longer sold in the shop. Tradeable.",
+  "ou": "item Exclusive Crate 1",
+  "partie": 3
+ },
+ {
+  "id": "k0976",
+  "en": "Use to open Exclusive Crate 2 - a random Exclusive unit, same as buying one. Tradeable.",
+  "ou": "item Exclusive Crate 2",
+  "partie": 3
+ },
+ {
+  "id": "k0977",
+  "en": "A crystallized fragment of Exclusive-tier power. Buy from Shop, used for fusing Exclusive units.",
+  "ou": "item Exclusive Essence",
+  "partie": 3
+ },
+ {
+  "id": "k0978",
+  "en": "Tiger (Beast)'s evolution material. Drops from the Crimson Gate raid (C, B and A-Rank).",
+  "ou": "item Fang",
+  "partie": 3
+ },
+ {
+  "id": "k0979",
+  "en": "Used to craft Choi's Cape. Drops from kills on Red Gate.",
+  "ou": "item Flaming Soul",
+  "partie": 3
+ },
+ {
+  "id": "k0980",
+  "en": "Maturo (Fox)'s evolution material. Drops in the Destroyed Village zone.",
+  "ou": "item Fox Core",
+  "partie": 3
+ },
+ {
+  "id": "k0981",
+  "en": "Buffy (Joy)'s evolution material. Drops on Wamo.",
+  "ou": "item Fruit",
+  "partie": 3
+ },
+ {
+  "id": "k0982",
+  "en": "Ghoul Coins from a previous event. They can no longer be earned or spent.",
+  "ou": "item Ghoul Coins",
+  "partie": 3
+ },
+ {
+  "id": "k0983",
+  "en": "Grants x2 Gold for 3 minutes. Drops from Infinite Tower wave clears, or buy from the Merchant.",
+  "ou": "item Gold Potion",
+  "partie": 3
+ },
+ {
+  "id": "k0984",
+  "en": "Pasta (Demon)'s evolution material. Drops on Hage.",
+  "ou": "item Grimoire",
+  "partie": 3
+ },
+ {
+  "id": "k0985",
+  "en": "Earned from Guild Raids and the weekly Guild Raid rewards. Spend them in the Guild Shop.",
+  "ou": "item Guild Coin",
+  "partie": 3
+ },
+ {
+  "id": "k0986",
+  "en": "Ibiko (Hollow)'s evolution material. Drops from kills on Hollowed World.",
+  "ou": "item Hollow Mask",
+  "partie": 3
+ },
+ {
+  "id": "k0987",
+  "en": "Consume for a free Infinite Tower Instant Clear. Buy with Robux.",
+  "ou": "item Instant Clear Ticket",
+  "partie": 3
+ },
+ {
+  "id": "k0988",
+  "en": "A crystallized fragment of Legendary-tier power. Drops from zone kills, or buy from the Merchant.",
+  "ou": "item Legendary Essence",
+  "partie": 3
+ },
+ {
+  "id": "k0989",
+  "en": "Fuse material - substitutes for a missing Legendary-tier duplicate. Drops from Infinite Tower, wave 10+.",
+  "ou": "item Legendary Star Shard",
+  "partie": 3
+ },
+ {
+  "id": "k0990",
+  "en": "A crystallized fragment of Limited-tier power. Earned from RollShop's ticket roll.",
+  "ou": "item Limited Essence",
+  "partie": 3
+ },
+ {
+  "id": "k0991",
+  "en": "Grants x2 Luck for 3 minutes. Drops from Infinite Tower wave clears, or buy from the Merchant.",
+  "ou": "item Luck Potion",
+  "partie": 3
+ },
+ {
+  "id": "k0992",
+  "en": "Maine's cyberarm - Streetkid's evolution material. Drops on Neon District.",
+  "ou": "item Maine's Arm",
+  "partie": 3
+ },
+ {
+  "id": "k0993",
+  "en": "A crystallized fragment of Mythic-tier power. Drops from zone kills, or buy from the Merchant.",
+  "ou": "item Mythic Essence",
+  "partie": 3
+ },
+ {
+  "id": "k0994",
+  "en": "Fuse material - substitutes for a missing Mythic-tier duplicate. Drops from Infinite Tower, wave 20+.",
+  "ou": "item Mythic Star Shard",
+  "partie": 3
+ },
+ {
+  "id": "k0995",
+  "en": "Used to craft the Cifer Mask. Drops from kills on Hollowed World.",
+  "ou": "item Portal",
+  "partie": 3
+ },
+ {
+  "id": "k0996",
+  "en": "Ikabi (Ego)'s evolution material. Drops from kills on Stadium.",
+  "ou": "item Puzzle",
+  "partie": 3
+ },
+ {
+  "id": "k0997",
+  "en": "Race Coins from a previous event. They can no longer be earned or spent.",
+  "ou": "item Race Coins",
+  "partie": 3
+ },
+ {
+  "id": "k0998",
+  "en": "Race Tickets from a previous event. They can no longer be earned or used.",
+  "ou": "item Race Tickets",
+  "partie": 3
+ },
+ {
+  "id": "k0999",
+  "en": "A crystallized fragment of Rare-tier power. Drops from zone kills.",
+  "ou": "item Rare Essence",
+  "partie": 3
+ },
+ {
+  "id": "k1000",
+  "en": "Raid currency. Earned by clearing raids - spend it in the Raid Shop.",
+  "ou": "item RC Cells",
+  "partie": 3
+ },
+ {
+  "id": "k1001",
+  "en": "Tasuke (Susan)'s evolution material. Drops in the Destroyed Village zone.",
+  "ou": "item Rebirth Eye",
+  "partie": 3
+ },
+ {
+  "id": "k1002",
+  "en": "Used to craft the Basement Key. Drops from kills on Forest.",
+  "ou": "item Research Note",
+  "partie": 3
+ },
+ {
+  "id": "k1003",
+  "en": "A Secret material. Drops from kills on Sand Island.",
+  "ou": "item Sand Crystal",
+  "partie": 3
+ },
+ {
+  "id": "k1004",
+  "en": "Maturo (Sage)'s evolution material. Drops on Hidden City.",
+  "ou": "item Scroll",
+  "partie": 3
+ },
+ {
+  "id": "k1005",
+  "en": "Use to get a random rollable Secret unit. Mutations possible. Untradeable.",
+  "ou": "item Secret Crate",
+  "partie": 3
+ },
+ {
+  "id": "k1006",
+  "en": "A crystallized fragment of Secret-tier power. Drops from zone kills, Infinite Tower wave clears, or buy from the Merchant.",
+  "ou": "item Secret Essence",
+  "partie": 3
+ },
+ {
+  "id": "k1007",
+  "en": "Fuse material - substitutes for a missing Secret-tier duplicate. Drops from Infinite Tower, wave 30+.",
+  "ou": "item Secret Star Shard",
+  "partie": 3
+ },
+ {
+  "id": "k1008",
+  "en": "Ibiko (Chains)'s evolution material. Drops on Invisible Empire.",
+  "ou": "item Severed Chain",
+  "partie": 3
+ },
+ {
+  "id": "k1009",
+  "en": "Junwo (Monarch)'s evolution material. Drops from kills on Dungeon.",
+  "ou": "item Shadow",
+  "partie": 3
+ },
+ {
+  "id": "k1010",
+  "en": "Raid currency from the Crimson Gate - spend it in the Raid Shop.",
+  "ou": "item Shadow Energy",
+  "partie": 3
+ },
+ {
+  "id": "k1011",
+  "en": "Used to craft Junwo's Daggers. Drops from kills on Red Gate.",
+  "ou": "item Shadow Soul",
+  "partie": 3
+ },
+ {
+  "id": "k1012",
+  "en": "Gowo (Awakened)'s evolution material. Drops from kills on Shibuya.",
+  "ou": "item Six Eyes",
+  "partie": 3
+ },
+ {
+  "id": "k1013",
+  "en": "Slayer Coins are earned from event quests. Spend them in the Event Shop.",
+  "ou": "item Slayer Coins",
+  "partie": 3
+ },
+ {
+  "id": "k1014",
+  "en": "Tonjira (Water)'s evolution material. Drops from kills on Wisteria.",
+  "ou": "item Slayer Mask",
+  "partie": 3
+ },
+ {
+  "id": "k1015",
+  "en": "Slayer Tickets are earned over time while you play. Use them in the Event Roll Shop.",
+  "ou": "item Slayer Tickets",
+  "partie": 3
+ },
+ {
+  "id": "k1016",
+  "en": "A rare shard of condensed power. Earned from The Atomizer when sacrificing a Mythic-tier unit or rarer.",
+  "ou": "item Star Shard",
+  "partie": 3
+ },
+ {
+  "id": "k1017",
+  "en": "A material from the Crimson Gate.",
+  "ou": "item The System",
+  "partie": 3
+ },
+ {
+  "id": "k1018",
+  "en": "Atomizer/Evolution timers tick 2x faster for 15 minutes. Buy from the Merchant, or drops from Infinite Tower wave clears (wave 50+).",
+  "ou": "item Time Potion",
+  "partie": 3
+ },
+ {
+  "id": "k1019",
+  "en": "Totako (The World)'s evolution material. Sold in the Raid Shop.",
+  "ou": "item Totako's Hat",
+  "partie": 3
+ },
+ {
+  "id": "k1020",
+  "en": "Used to roll traits for your units. Common reward - drops from zone kills, and available from the Merchant, Event Shop, and more.",
+  "ou": "item Trait Shard",
+  "partie": 3
+ },
+ {
+  "id": "k1021",
+  "en": "A crystallized fragment of Uncommon-tier power. Drops from zone kills.",
+  "ou": "item Uncommon Essence",
+  "partie": 3
+ },
+ {
+  "id": "k1022",
+  "en": "Use to permanently unlock VIP (chat tag, +20% Gold, +20% XP) on your account. Tradeable.",
+  "ou": "item VIP Pass",
+  "partie": 3
+ },
+ {
+  "id": "k1023",
+  "en": "Use to permanently unlock the x2 Drops gamepass on your account. Tradeable.",
+  "ou": "item x2 Drops Pass",
+  "partie": 3
+ },
+ {
+  "id": "k1024",
+  "en": "Use to permanently unlock the x2 Gold gamepass on your account. Tradeable.",
+  "ou": "item x2 Gold Pass",
+  "partie": 3
+ },
+ {
+  "id": "k1025",
+  "en": "Use to permanently unlock the x2 Infinite Tower (2x game speed) gamepass on your account. Tradeable.",
+  "ou": "item x2 Infinite Tower Pass",
+  "partie": 3
+ },
+ {
+  "id": "k1026",
+  "en": "Use to permanently unlock the x2 Luck gamepass on your account. Tradeable.",
+  "ou": "item x2 Luck Pass",
+  "partie": 3
+ },
+ {
+  "id": "k1027",
+  "en": "Use to permanently unlock the x2 Mutations gamepass on your account. Tradeable.",
+  "ou": "item x2 Mutations Pass",
+  "partie": 3
+ },
+ {
+  "id": "k1028",
+  "en": "Use to permanently unlock the x2 Offline Rewards gamepass on your account. Tradeable.",
+  "ou": "item x2 Offline Rewards Pass",
+  "partie": 3
+ },
+ {
+  "id": "k1029",
+  "en": "Use to permanently unlock the x4 Luck gamepass on your account. Tradeable.",
+  "ou": "item x4 Luck Pass",
+  "partie": 3
+ },
+ {
+  "id": "k1030",
+  "en": "Use to permanently unlock the x8 Luck gamepass on your account. Tradeable.",
+  "ou": "item x8 Luck Pass",
+  "partie": 3
+ },
+ {
+  "id": "k1031",
+  "en": "Grants x2 XP for 3 minutes. Drops from Infinite Tower wave clears.",
+  "ou": "item XP Potion",
+  "partie": 3
+ },
+ {
+  "id": "k1032",
+  "en": "Switch what attack setting your Pod will automatically perform (Laser > Wave > Slow > P Shield).",
+  "ou": "unit 4A",
+  "partie": 3
+ },
+ {
+  "id": "k1033",
+  "en": "Laser:",
+  "ou": "unit 4A",
+  "partie": 3
+ },
+ {
+  "id": "k1034",
+  "en": "- Single Target",
+  "ou": "unit 4A",
+  "partie": 3
+ },
+ {
+  "id": "k1035",
+  "en": "- 10s CD",
+  "ou": "unit 4A",
+  "partie": 3
+ },
+ {
+  "id": "k1036",
+  "en": "Wave:",
+  "ou": "unit 4A",
+  "partie": 3
+ },
+ {
+  "id": "k1037",
+  "en": "- Full Map AOE",
+  "ou": "unit 4A",
+  "partie": 3
+ },
+ {
+  "id": "k1038",
+  "en": "- 20% DMG each hit",
+  "ou": "unit 4A",
+  "partie": 3
+ },
+ {
+  "id": "k1039",
+  "en": "- 14s CD",
+  "ou": "unit 4A",
+  "partie": 3
+ },
+ {
+  "id": "k1040",
+  "en": "Slow:",
+  "ou": "unit 4A",
+  "partie": 3
+ },
+ {
+  "id": "k1041",
+  "en": "- Lasts for 6s",
+  "ou": "unit 4A",
+  "partie": 3
+ },
+ {
+  "id": "k1042",
+  "en": "- Slows by 35%",
+  "ou": "unit 4A",
+  "partie": 3
+ },
+ {
+  "id": "k1043",
+  "en": "- 17s CD",
+  "ou": "unit 4A",
+  "partie": 3
+ },
+ {
+  "id": "k1044",
+  "en": "P Shield:",
+  "ou": "unit 4A",
+  "partie": 3
+ },
+ {
+  "id": "k1045",
+  "en": "- Activates a one use Shield that blocks Stun",
+  "ou": "unit 4A",
+  "partie": 3
+ },
+ {
+  "id": "k1046",
+  "en": "- Lasts for 5s, then fades",
+  "ou": "unit 4A",
+  "partie": 3
+ },
+ {
+  "id": "k1047",
+  "en": "- 11s CD",
+  "ou": "unit 4A",
+  "partie": 3
+ },
+ {
+  "id": "k1048",
+  "en": "CD Reduction does not affect each Pod's CD (it still affects this ability's CD).",
+  "ou": "unit 4A",
+  "partie": 3
+ },
+ {
+  "id": "k1049",
+  "en": "Every third Attack or Follow-Up 4A performs will lower the cooldown of her current Pod Program setting by 3s.",
+  "ou": "unit 4A",
+  "partie": 3
+ },
+ {
+  "id": "k1050",
+  "en": "Whenever Pod Program performs an action, 4A has a 50% Chance to Follow-Up with a basic attack that deals 40% DMG.",
+  "ou": "unit 4A",
+  "partie": 3
+ },
+ {
+  "id": "k1051",
+  "en": "Synergy | Flowers For Machines (Requires 3 Crossover units placed)",
+  "ou": "unit 4A",
+  "partie": 3
+ },
+ {
+  "id": "k1052",
+  "en": "Unlock a new active button titled Self Destruct.",
+  "ou": "unit 4A",
+  "partie": 3
+ },
+ {
+  "id": "k1053",
+  "en": "Self Destruct:",
+  "ou": "unit 4A",
+  "partie": 3
+ },
+ {
+  "id": "k1054",
+  "en": "- Channels for 5s",
+  "ou": "unit 4A",
+  "partie": 3
+ },
+ {
+  "id": "k1055",
+  "en": "- Releases a massive Full Map AOE explosion dealing 500% DMG",
+  "ou": "unit 4A",
+  "partie": 3
+ },
+ {
+  "id": "k1056",
+  "en": "- Self-stuns for 5s, and Stuns the two allies adjacent to you for 2s",
+  "ou": "unit 4A",
+  "partie": 3
+ },
+ {
+  "id": "k1057",
+  "en": "- -35% DMG for 120s",
+  "ou": "unit 4A",
+  "partie": 3
+ },
+ {
+  "id": "k1058",
+  "en": "400s CD.",
+  "ou": "unit 4A",
+  "partie": 3
+ },
+ {
+  "id": "k1059",
+  "en": "Love rises into the air and rains down a cloud of Bats from her umbrella on the battlefield.",
+  "ou": "unit Love",
+  "partie": 3
+ },
+ {
+  "id": "k1060",
+  "en": "Whenever Love Bites procs, permanently add +2 Bats to Nox Nostra.",
+  "ou": "unit Love",
+  "partie": 3
+ },
+ {
+  "id": "k1061",
+  "en": "Nox Nostra:",
+  "ou": "unit Love",
+  "partie": 3
+ },
+ {
+  "id": "k1062",
+  "en": "- Starts with 70 Bats",
+  "ou": "unit Love",
+  "partie": 3
+ },
+ {
+  "id": "k1063",
+  "en": "- Medium AOE (if multiple enemies are in the AOE, divides the Bat spread)",
+  "ou": "unit Love",
+  "partie": 3
+ },
+ {
+  "id": "k1064",
+  "en": "- Each Bat that hits an enemy does 25% of Love's Damage",
+  "ou": "unit Love",
+  "partie": 3
+ },
+ {
+  "id": "k1065",
+  "en": "- Each Bat builds 4% of Love Bites",
+  "ou": "unit Love",
+  "partie": 3
+ },
+ {
+  "id": "k1066",
+  "en": "Any damage Love does to an enemy builds up Love Bites on them. Once Love Bites is fully built up to 100%, it bursts for +2500% DMG.",
+  "ou": "unit Love",
+  "partie": 3
+ },
+ {
+  "id": "k1067",
+  "en": "Love Bites:",
+  "ou": "unit Love",
+  "partie": 3
+ },
+ {
+  "id": "k1068",
+  "en": "- Basic Attacks build 18.4% per shot",
+  "ou": "unit Love",
+  "partie": 3
+ },
+ {
+  "id": "k1069",
+  "en": "- Critical Hits build 27.6% per shot (not additional on top of the basic attack)",
+  "ou": "unit Love",
+  "partie": 3
+ },
+ {
+  "id": "k1070",
+  "en": "- Nox Nostra builds 4% per Bat regardless of distance",
+  "ou": "unit Love",
+  "partie": 3
+ },
+ {
+  "id": "k1071",
+  "en": "- Rake builds 30% per use regardless of distance",
+  "ou": "unit Love",
+  "partie": 3
+ },
+ {
+  "id": "k1072",
+  "en": "6s CD to have Love Bites start building again after being bursted.",
+  "ou": "unit Love",
+  "partie": 3
+ },
+ {
+  "id": "k1073",
+  "en": "Love will temporarily enter an Invulnerable state for 0.8s. If an attack is to hit her during this timeframe, dodge it, halve the cooldown of the ability, and gain +25% ATK Speed for 8s.",
+  "ou": "unit Love",
+  "partie": 3
+ },
+ {
+  "id": "k1074",
+  "en": "55s CD. Second ability - its own button under her card.",
+  "ou": "unit Love",
+  "partie": 3
+ },
+ {
+  "id": "k1075",
+  "en": "Synergy | Viscount of New York (Requires 3 Crossover units placed)",
+  "ou": "unit Love",
+  "partie": 3
+ },
+ {
+  "id": "k1076",
+  "en": "When enemies are within 50 Studs of the base, every 10s Love will use Rake, slashing forward with her umbrella in a large cone AOE, dealing 500% DMG and building 30% Love Bites.",
+  "ou": "unit Love",
+  "partie": 3
+ },
+ {
+  "id": "k1077",
+  "en": "Forces all team members to Fixate on the enemy with the most HP. All allies gain +5% DMG until the target is defeated.",
+  "ou": "unit Phantom",
+  "partie": 3
+ },
+ {
+  "id": "k1078",
+  "en": "If the target is defeated, all allies gain +5% Crit DMG (up to 15% per run).",
+  "ou": "unit Phantom",
+  "partie": 3
+ },
+ {
+  "id": "k1079",
+  "en": "Phantom permanently summons Nightveil next to him. Nightveil is its own entity with its own kit, and is Stunned whenever Phantom is.",
+  "ou": "unit Phantom",
+  "partie": 3
+ },
+ {
+  "id": "k1080",
+  "en": "Nightveil:",
+  "ou": "unit Phantom",
+  "partie": 3
+ },
+ {
+  "id": "k1081",
+  "en": "- Fixed stats: copies 50% of Phantom's current Cooldown and current DMG",
+  "ou": "unit Phantom",
+  "partie": 3
+ },
+ {
+  "id": "k1082",
+  "en": "- Cannot Crit",
+  "ou": "unit Phantom",
+  "partie": 3
+ },
+ {
+  "id": "k1083",
+  "en": "- Untargetable",
+  "ou": "unit Phantom",
+  "partie": 3
+ },
+ {
+  "id": "k1084",
+  "en": "Each of Nightveil's basic attacks is one of:",
+  "ou": "unit Phantom",
+  "partie": 3
+ },
+ {
+  "id": "k1085",
+  "en": "Eiha:",
+  "ou": "unit Phantom",
+  "partie": 3
+ },
+ {
+  "id": "k1086",
+  "en": "- 50% of Phantom's DMG (Magical)",
+  "ou": "unit Phantom",
+  "partie": 3
+ },
+ {
+  "id": "k1087",
+  "en": "- 10% Chance to apply 5% Exposed for 5s",
+  "ou": "unit Phantom",
+  "partie": 3
+ },
+ {
+  "id": "k1088",
+  "en": "Dream Needle:",
+  "ou": "unit Phantom",
+  "partie": 3
+ },
+ {
+  "id": "k1089",
+  "en": "- 50% of Phantom's DMG (Physical)",
+  "ou": "unit Phantom",
+  "partie": 3
+ },
+ {
+  "id": "k1090",
+  "en": "- 10% Chance to apply 5% Broken for 5s",
+  "ou": "unit Phantom",
+  "partie": 3
+ },
+ {
+  "id": "k1091",
+  "en": "Sukunda:",
+  "ou": "unit Phantom",
+  "partie": 3
+ },
+ {
+  "id": "k1092",
+  "en": "- 85% Chance to Slow by 25% for 10s",
+  "ou": "unit Phantom",
+  "partie": 3
+ },
+ {
+  "id": "k1093",
+  "en": "- 15% Chance to Freeze for 2s",
+  "ou": "unit Phantom",
+  "partie": 3
+ },
+ {
+  "id": "k1094",
+  "en": "Every 30s, Phantom pulls one of 12 Arcana (never the same one twice in a row). Only the current Arcana is active.",
+  "ou": "unit Phantom",
+  "partie": 3
+ },
+ {
+  "id": "k1095",
+  "en": "0 - The Fool: basic attacks build 0.1% Hope. For each 1% Hope, gain +0.5% DMG permanently, up to 100% Hope (+50% DMG). Hope persists across servers.",
+  "ou": "unit Phantom",
+  "partie": 3
+ },
+ {
+  "id": "k1096",
+  "en": "I - The Magician: basic attacks have a 20% Chance to trigger a Follow-Up basic attack for 25% DMG.",
+  "ou": "unit Phantom",
+  "partie": 3
+ },
+ {
+  "id": "k1097",
+  "en": "II - The Priestess: basic attacks leave enemies 12% Vulnerable for 15s.",
+  "ou": "unit Phantom",
+  "partie": 3
+ },
+ {
+  "id": "k1098",
+  "en": "III - The Empress: basic attacks have a 12% Chance to trigger a Small AOE of 100% DMG.",
+  "ou": "unit Phantom",
+  "partie": 3
+ },
+ {
+  "id": "k1099",
+  "en": "IV - The Emperor: +15% DMG.",
+  "ou": "unit Phantom",
+  "partie": 3
+ },
+ {
+  "id": "k1100",
+  "en": "VI - The Lovers: two random Normal-class enemies are Soul-Linked (damage and effects are mirrored between them).",
+  "ou": "unit Phantom",
+  "partie": 3
+ },
+ {
+  "id": "k1101",
+  "en": "VII - The Chariot: basic attacks pierce through one enemy (20% reduced DMG on the pierce).",
+  "ou": "unit Phantom",
+  "partie": 3
+ },
+ {
+  "id": "k1102",
+  "en": "VIII - Strength: every third basic attack deals 200% DMG and Stuns for 2s.",
+  "ou": "unit Phantom",
+  "partie": 3
+ },
+ {
+  "id": "k1103",
+  "en": "IX - The Hermit: every second basic attack Slows by 25% for 15s.",
+  "ou": "unit Phantom",
+  "partie": 3
+ },
+ {
+  "id": "k1104",
+  "en": "XI - Justice: +25% DMG against enemies above 50% HP. Against enemies below 50% HP, +50% Crit DMG instead.",
+  "ou": "unit Phantom",
+  "partie": 3
+ },
+ {
+  "id": "k1105",
+  "en": "XX - Judgement: basic attacks apply Burning (3 ticks x 10% DMG) and Bleeding (3 ticks x 10% DMG).",
+  "ou": "unit Phantom",
+  "partie": 3
+ },
+ {
+  "id": "k1106",
+  "en": "XXI - The World: +50% DMG, +25% ATK Speed, +25% Crit Chance, +25% Crit DMG. Stops Time for 3s once when pulled. Basic attacks Slow by 10% for 15s, Burn (2 ticks x 15% DMG) and Bleed (2 ticks x 15% DMG).",
+  "ou": "unit Phantom",
+  "partie": 3
+ },
+ {
+  "id": "k1107",
+  "en": "Synergy | With The Stars And Us (Requires 3 Crossover units placed)",
+  "ou": "unit Phantom",
+  "partie": 3
+ },
+ {
+  "id": "k1108",
+  "en": "The two allies adjacent to Phantom gain +5% ATK Speed and +5% Crit Chance.",
+  "ou": "unit Phantom",
+  "partie": 3
+ },
+ {
+  "id": "k1109",
+  "en": "Uhato commands a Blazing Spirit to attack.",
+  "ou": "unit Uhato",
+  "partie": 3
+ },
+ {
+  "id": "k1110",
+  "en": "Blazing Spirit:",
+  "ou": "unit Uhato",
+  "partie": 3
+ },
+ {
+  "id": "k1111",
+  "en": "- 125% DMG",
+  "ou": "unit Uhato",
+  "partie": 3
+ },
+ {
+  "id": "k1112",
+  "en": "- Applies 1 Pyro Stack",
+  "ou": "unit Uhato",
+  "partie": 3
+ },
+ {
+  "id": "k1113",
+  "en": "Pyro: each stack increases Uhato's Burn DMG on that enemy by 1%. At max stacks (5), on the next attack that applies Burn, all Pyro stacks explode and grant Uhato +50% Burn DMG for 10s.",
+  "ou": "unit Uhato",
+  "partie": 3
+ },
+ {
+  "id": "k1114",
+  "en": "When an enemy is within 50% distance from the base, Uhato activates Paramita Papilio.",
+  "ou": "unit Uhato",
+  "partie": 3
+ },
+ {
+  "id": "k1115",
+  "en": "Paramita Papilio:",
+  "ou": "unit Uhato",
+  "partie": 3
+ },
+ {
+  "id": "k1116",
+  "en": "- Uhato's basic attacks apply 5 ticks of Burn, each dealing 10% DMG",
+  "ou": "unit Uhato",
+  "partie": 3
+ },
+ {
+  "id": "k1117",
+  "en": "- Uhato's basic attacks apply 1 Pyro Stack (cap 5)",
+  "ou": "unit Uhato",
+  "partie": 3
+ },
+ {
+  "id": "k1118",
+  "en": "Pyro:",
+  "ou": "unit Uhato",
+  "partie": 3
+ },
+ {
+  "id": "k1119",
+  "en": "- Each stack increases Uhato's Burn DMG by 1%",
+  "ou": "unit Uhato",
+  "partie": 3
+ },
+ {
+  "id": "k1120",
+  "en": "- At max stacks (5), on the next attack that applies Burn, all Pyro stacks explode and grant Uhato +50% Burn DMG for 10s",
+  "ou": "unit Uhato",
+  "partie": 3
+ },
+ {
+  "id": "k1121",
+  "en": "Whenever Guide to Afterlife isn't active, gain +10% Crit Chance and +15% Crit DMG.",
+  "ou": "unit Uhato",
+  "partie": 3
+ },
+ {
+  "id": "k1122",
+  "en": "Synergy | Funeral Parlor (Requires 3 Crossover units placed)",
+  "ou": "unit Uhato",
+  "partie": 3
+ },
+ {
+  "id": "k1123",
+  "en": "If Uhato confirms a takedown on an enemy with any Pyro stacks, transfer those stacks to the nearest enemy with no Pyro stacks.",
+  "ou": "unit Uhato",
+  "partie": 3
+ },
+ {
+  "id": "k1124",
+  "en": "Vincent's basic attacks have a 50% Chance to trigger a Follow-Up with Judgement Cut. Each Judgement Cut can trigger an additional Judgement Cut, with the additional Follow-Up chance decreasing by 1% for each successive trigger.",
+  "ou": "unit Vincent",
+  "partie": 3
+ },
+ {
+  "id": "k1125",
+  "en": "Judgement Cut:",
+  "ou": "unit Vincent",
+  "partie": 3
+ },
+ {
+  "id": "k1126",
+  "en": "- Can Re-Trigger",
+  "ou": "unit Vincent",
+  "partie": 3
+ },
+ {
+  "id": "k1127",
+  "en": "For each Judgement Cut that triggers past the initial Follow-Up, gain 1 Concentration. At 5 Concentration, Vincent's next additional Judgement Cut consumes all stacks and procs Judgement Cut End instead.",
+  "ou": "unit Vincent",
+  "partie": 3
+ },
+ {
+  "id": "k1128",
+  "en": "Judgement Cut End:",
+  "ou": "unit Vincent",
+  "partie": 3
+ },
+ {
+  "id": "k1129",
+  "en": "- Freezes all enemies for 3s (bypasses CC lockout)",
+  "ou": "unit Vincent",
+  "partie": 3
+ },
+ {
+  "id": "k1130",
+  "en": "- Hits all enemies for 350% DMG",
+  "ou": "unit Vincent",
+  "partie": 3
+ },
+ {
+  "id": "k1131",
+  "en": "- Damage applies to all enemies at the end of the freeze",
+  "ou": "unit Vincent",
+  "partie": 3
+ },
+ {
+  "id": "k1132",
+  "en": "Synergy | Bury The Light (Requires 3 Crossover units placed)",
+  "ou": "unit Vincent",
+  "partie": 3
+ },
+ {
+  "id": "k1133",
+  "en": "Whenever Vincent triggers Judgement Cut, Freeze the enemy for 2s. Any additional Judgement Cut triggers refreshes this Freeze duration.",
+  "ou": "unit Vincent",
+  "partie": 3
+ },
+ {
+  "id": "k1134",
+  "en": "Gate key - use it to open a portal to an A-Rank Crimson Gate (lasts 5 minutes).",
+  "ou": "item Crimson Key (A-Rank)",
+  "partie": 3
+ },
+ {
+  "id": "k1135",
+  "en": "Gate key - use it to open a portal to a B-Rank Crimson Gate (lasts 5 minutes).",
+  "ou": "item Crimson Key (B-Rank)",
+  "partie": 3
+ },
+ {
+  "id": "k1136",
+  "en": "Gate key - use it to open a portal to a C-Rank Crimson Gate (lasts 5 minutes).",
+  "ou": "item Crimson Key (C-Rank)",
+  "partie": 3
+ },
+ {
+  "id": "k1137",
+  "en": "Gate key - use it to open a portal to an S-Rank Crimson Gate (lasts 5 minutes).",
+  "ou": "item Crimson Key (S-Rank)",
+  "partie": 3
+ },
+ {
+  "id": "k1138",
+  "en": "From the Crossover Express. Use to open. Odds per capsule: 82% x5 Trait Shard, 15% x1 Star Shard, 2.5% x3 Limited Essence, 0.5% a random event unit. Untradeable.",
+  "ou": "item Crossover Capsule",
+  "partie": 3
+ },
+ {
+  "id": "k1139",
+  "en": "Use to unlock the Premium track of the current Express Pass. Tradeable - give it to a friend!",
+  "ou": "item Express Pass Premium",
+  "partie": 3
+ },
+ {
+  "id": "k1140",
+  "en": "Earned from Infinite Tower season rewards (your final bracket rank). Spend them in the Trophy Shop at the Infinite Tower.",
+  "ou": "item Trophy",
+  "partie": 3
+ },
+ {
+  "id": "k1141",
+  "en": "Switches Daniel's current style, looping in order: Swordmaster > Gunslinger > Trickster > Royalguard (he starts in Swordmaster).",
+  "ou": "unit Daniel",
+  "partie": 3
+ },
+ {
+  "id": "k1142",
+  "en": "Swordmaster:",
+  "ou": "unit Daniel",
+  "partie": 3
+ },
+ {
+  "id": "k1143",
+  "en": "- Single Target, Physical DMG",
+  "ou": "unit Daniel",
+  "partie": 3
+ },
+ {
+  "id": "k1144",
+  "en": "- Rebellion: hits 3 times for 100% DMG",
+  "ou": "unit Daniel",
+  "partie": 3
+ },
+ {
+  "id": "k1145",
+  "en": "- Every third attack, Follow-Up with Million Stabs: hits 6 times for 30% DMG Total and leaves enemies 10% Exposed for 7.5s",
+  "ou": "unit Daniel",
+  "partie": 3
+ },
+ {
+  "id": "k1146",
+  "en": "- +5% DMG",
+  "ou": "unit Daniel",
+  "partie": 3
+ },
+ {
+  "id": "k1147",
+  "en": "Gunslinger:",
+  "ou": "unit Daniel",
+  "partie": 3
+ },
+ {
+  "id": "k1148",
+  "en": "- Single Target, Magical DMG",
+  "ou": "unit Daniel",
+  "partie": 3
+ },
+ {
+  "id": "k1149",
+  "en": "- Bonnie & Ivory: hits 6 times for 100% DMG and applies 2 ticks of Bleed, each dealing 5% DMG",
+  "ou": "unit Daniel",
+  "partie": 3
+ },
+ {
+  "id": "k1150",
+  "en": "- Every third attack, Follow-Up with Rain Storm: Medium AOE for 30% DMG, leaves enemies 10% Broken for 7.5s",
+  "ou": "unit Daniel",
+  "partie": 3
+ },
+ {
+  "id": "k1151",
+  "en": "- +15% ATK Speed",
+  "ou": "unit Daniel",
+  "partie": 3
+ },
+ {
+  "id": "k1152",
+  "en": "Trickster:",
+  "ou": "unit Daniel",
+  "partie": 3
+ },
+ {
+  "id": "k1153",
+  "en": "- Halves any non-boss Stun applied to him",
+  "ou": "unit Daniel",
+  "partie": 3
+ },
+ {
+  "id": "k1154",
+  "en": "- Halving a Stun grants 5 Style Points",
+  "ou": "unit Daniel",
+  "partie": 3
+ },
+ {
+  "id": "k1155",
+  "en": "Royalguard:",
+  "ou": "unit Daniel",
+  "partie": 3
+ },
+ {
+  "id": "k1156",
+  "en": "- Counters any non-boss attack performed on him for 250% DMG (25s CD)",
+  "ou": "unit Daniel",
+  "partie": 3
+ },
+ {
+  "id": "k1157",
+  "en": "- Countering grants 5 Style Points",
+  "ou": "unit Daniel",
+  "partie": 3
+ },
+ {
+  "id": "k1158",
+  "en": "Daniel has a Style Rank above his head, set by his Style Points (from D to SSS). His rank buffs him:",
+  "ou": "unit Daniel",
+  "partie": 3
+ },
+ {
+  "id": "k1159",
+  "en": "D (0-14 Style Points): +0% DMG",
+  "ou": "unit Daniel",
+  "partie": 3
+ },
+ {
+  "id": "k1160",
+  "en": "C (15-29): +5% DMG",
+  "ou": "unit Daniel",
+  "partie": 3
+ },
+ {
+  "id": "k1161",
+  "en": "B (30-44): +10% DMG",
+  "ou": "unit Daniel",
+  "partie": 3
+ },
+ {
+  "id": "k1162",
+  "en": "A (45-59): +15% DMG",
+  "ou": "unit Daniel",
+  "partie": 3
+ },
+ {
+  "id": "k1163",
+  "en": "S (60-74): +20% DMG",
+  "ou": "unit Daniel",
+  "partie": 3
+ },
+ {
+  "id": "k1164",
+  "en": "SS (75-89): +25% DMG",
+  "ou": "unit Daniel",
+  "partie": 3
+ },
+ {
+  "id": "k1165",
+  "en": "SSS (90-100): +35% DMG",
+  "ou": "unit Daniel",
+  "partie": 3
+ },
+ {
+  "id": "k1166",
+  "en": "- Takedowns / Assists with a basic attack grant 2 Style Points",
+  "ou": "unit Daniel",
+  "partie": 3
+ },
+ {
+  "id": "k1167",
+  "en": "- Takedowns / Assists with a unique basic attack grant 3 Style Points",
+  "ou": "unit Daniel",
+  "partie": 3
+ },
+ {
+  "id": "k1168",
+  "en": "- Takedowns / Assists repeating the same basic attack grant 50% fewer Style Points",
+  "ou": "unit Daniel",
+  "partie": 3
+ },
+ {
+  "id": "k1169",
+  "en": "- Style Points decay after 5s without a Takedown / Assist, at a rate of 1 per second",
+  "ou": "unit Daniel",
+  "partie": 3
+ },
+ {
+  "id": "k1170",
+  "en": "- DOT inflicted Takedowns / Assists do not grant Style Points",
+  "ou": "unit Daniel",
+  "partie": 3
+ },
+ {
+  "id": "k1171",
+  "en": "Synergy | Jackpot! (Requires 3 Crossover units placed)",
+  "ou": "unit Daniel",
+  "partie": 3
+ },
+ {
+  "id": "k1172",
+  "en": "Whenever Daniel switches styles, all allied units gain +1% DMG for 10s (cap 10%).",
+  "ou": "unit Daniel",
+  "partie": 3
+ }
+]

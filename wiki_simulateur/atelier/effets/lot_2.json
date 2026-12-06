@@ -1,0 +1,643 @@
+[
+ {
+  "n": "Crimson",
+  "soi_un": {
+   "dmg": 5
+  },
+  "soi_vagues": {
+   "dmg": 3
+  },
+  "capa": {
+   "declencheur": "recharge",
+   "un": 100,
+   "vagues": 800,
+   "crit": true
+  },
+  "ctl": [
+   {
+    "type": "slow",
+    "force": 20,
+    "s": 5,
+    "zone": "cible",
+    "source": "passif",
+    "uptime": 0.4,
+    "boss": false
+   }
+  ],
+  "soutien": [
+   {
+    "stat": "ampli",
+    "val": 20,
+    "portee": "equipe",
+    "source": "capa",
+    "dur": 10,
+    "un": true,
+    "vagues": true
+   },
+   {
+    "stat": "dmg",
+    "val": 10,
+    "portee": "physiques",
+    "source": "attaques",
+    "uptime": 0.5,
+    "un": true,
+    "vagues": false
+   },
+   {
+    "stat": "dmg",
+    "val": 10,
+    "portee": "physiques",
+    "source": "attaques",
+    "uptime": 0.25,
+    "un": false,
+    "vagues": true
+   }
+  ],
+  "notes": "Capacité : 100 % sur tous les ennemis + Broken 20 % pendant 10 s (toutes les 120 s). Ralentit 20 % pendant 5 s (synergie Shadow Army) seulement les ennemis qui ont déjà un DOT d'un allié ; son passif rallonge les ralentissements (+1 s par attaque, max +10 s). Lien My Liege (Junwo (Monarch)) : persos physiques +10 % contre les ennemis ralentis ou Broken, +20 % si les deux ; part du temps estimée (dépend des DOT et ralentissements de l'équipe, incertain). Il est physique, donc le lien compte aussi pour lui (soi)."
+ },
+ {
+  "n": "Crusher",
+  "att_un": 38,
+  "att_vagues": 32,
+  "att_crit": true,
+  "soi_un": {
+   "dmg": 50,
+   "cd": 50
+  },
+  "soi_vagues": {
+   "dmg": 50,
+   "cd": 50
+  },
+  "capa": {
+   "declencheur": "recharge",
+   "un": 250,
+   "vagues": 1850,
+   "crit": true
+  },
+  "notes": "Full Borg : +50 % dégâts et +50 % dégâts crit tout le temps, mais il ne reçoit AUCUN buff ni malus des alliés (seulement trait, étoiles et ses propres buffs). 3★ : après un crit, 33 % de chance de refaire une attaque de base + saignement 4 × 50 % ; calculé avec ~35 % de chance de crit au build max (incertain). Capacité : 150 % + brûlure 4 × 25 % sur toute la carte (un peu de brûlure perdue en vagues). Lien Sandevistan (Streetkid (Ts)) : seulement après un kill de boss → jamais contre un boss qui ne meurt pas, rare en vagues ; pas compté."
+ },
+ {
+  "n": "Cyborg",
+  "notes": "Aucun passif ni capacité dans son texte : seulement ses attaques de base."
+ },
+ {
+  "n": "Cyborg (Tanktop)",
+  "soi_un": {
+   "dmg": 8
+  },
+  "soi_vagues": {
+   "dmg": 15
+  },
+  "capa": {
+   "declencheur": "recharge",
+   "un": 100,
+   "vagues": 800,
+   "crit": true
+  },
+  "ctl": [
+   {
+    "type": "stun",
+    "s": 0.5,
+    "zone": "carte",
+    "source": "capa",
+    "boss": false
+   }
+  ],
+  "notes": "Capacité : 100 % sur tous les ennemis + étourdissement 0,5 s. Synergie S-Class Hero (Hero Association) : +30 % contre les ennemis sous contrôle (étourdis, ralentis, qui reculent…) ; dépend des contrôles de l'équipe, estimé ~1/4 du temps contre un boss et ~1/2 en vagues (incertain)."
+ },
+ {
+  "n": "Daniel",
+  "att_un": 8,
+  "att_vagues": 14,
+  "att_crit": true,
+  "soi_un": {
+   "dmg": 11,
+   "vit": 4
+  },
+  "soi_vagues": {
+   "dmg": 38,
+   "vit": 4
+  },
+  "capa": {
+   "declencheur": "recharge",
+   "un": 0,
+   "vagues": 0
+  },
+  "soutien": [
+   {
+    "stat": "dmg",
+    "val": 10,
+    "portee": "equipe",
+    "source": "toujours",
+    "un": true,
+    "vagues": true
+   },
+   {
+    "stat": "ampli",
+    "val": 10,
+    "portee": "equipe",
+    "source": "attaques",
+    "uptime": 0.25,
+    "un": true,
+    "vagues": true
+   },
+   {
+    "stat": "ampli",
+    "val": 10,
+    "portee": "equipe",
+    "source": "attaques",
+    "uptime": 0.2,
+    "un": true,
+    "vagues": true
+   }
+  ],
+  "notes": "Sa capacité (5 s) change de style en boucle : chaque style ~1/4 du temps, effets moyennés. Swordmaster : Million Stabs 30 % + Exposed 10 % tous les 3 coups, +5 % dégâts. Gunslinger : saignement 2 × 5 %, Rain Storm 30 % en zone + Broken 10 % tous les 3 coups, +15 % vitesse. Royalguard : saignement + contre-attaque 250 % seulement si un ennemi non-boss l'attaque (pas compté). Style Rank : 0 contre un boss (aucun kill), ~+28 % en vagues (rang S à SSS grâce aux kills/assists). Synergie Jackpot (Crossover) : chaque changement de style donne +1 % dégâts 10 s à toute l'équipe, max 10 % → supposé au max (+10 %, compté aussi sur lui) ; si chaque +1 % a son propre chrono ce serait seulement +2 % (incertain). Moitié de ses coups physiques, moitié magiques."
+ },
+ {
+  "n": "Danji",
+  "soi_un": {
+   "dmg": 25
+  },
+  "soi_vagues": {
+   "dmg": 28
+  },
+  "soutien": [
+   {
+    "stat": "ampli",
+    "val": 25,
+    "portee": "tag:Devil Hunter",
+    "source": "toujours",
+    "un": true,
+    "vagues": false
+   }
+  ],
+  "notes": "Synergie Devil Intel (Devil Hunter) : un ennemi vivant depuis 15 s devient Exposed (+25 % de dégâts reçus des Devil Hunters, lui compris) → toujours contre un boss, presque jamais en vagues. Synergie Blood Frenzy (Devil) : +5 % dégâts par kill pendant 10 s, max 35 % → ~+25 % en vagues, 0 contre un boss."
+ },
+ {
+  "n": "Demon",
+  "capa": {
+   "declencheur": "recharge",
+   "un": 95,
+   "vagues": 750,
+   "crit": true
+  },
+  "ctl": [
+   {
+    "type": "stun",
+    "s": 2.5,
+    "zone": "zone",
+    "source": "capa",
+    "boss": false
+   }
+  ],
+  "soutien": [
+   {
+    "stat": "ampli",
+    "val": 5,
+    "portee": "magiques",
+    "source": "toujours",
+    "un": true,
+    "vagues": false
+   }
+  ],
+  "notes": "Capacité : piège les 5 ennemis les plus proches de la base, les étourdit 2,5 s (et silence les normaux/élites), puis 50 %. Lien Absolute Loyalty (Mirumu) compté : lancée pendant la pluie de Mirumu (10 s toutes les 120 s), elle piège 10 ennemis, fait 125 % et ils prennent +5 % de dégâts magiques pour toujours. Comme il faut l'aligner sur Mirumu (120 s au lieu de 90 s), dégâts ramenés à ~95 % par utilisation (incertain). Famille Slime Reincarnation : 2 persos seulement."
+ },
+ {
+  "n": "Dino",
+  "att_un": 30,
+  "att_vagues": 5,
+  "att_crit": false,
+  "soi_un": {
+   "dmg": 23
+  },
+  "soi_vagues": {
+   "dmg": 5
+  },
+  "capa": {
+   "declencheur": "recharge",
+   "un": 260,
+   "vagues": 720,
+   "crit": true
+  },
+  "ctl": [
+   {
+    "type": "stun",
+    "s": 3,
+    "zone": "carte",
+    "source": "capa",
+    "boss": false
+   },
+   {
+    "type": "stun",
+    "s": 2.5,
+    "zone": "cible",
+    "source": "attaques",
+    "n": 6,
+    "boss": false
+   }
+  ],
+  "notes": "Dino's Pursuit : +3 % par attaque sur la même cible (max 5), puis le coup suivant étourdit 2,5 s et lance un couteau 60 % + saignement 5 × 20 % (supposé toutes les 6 attaques, cumuls remis à 0). Ça tourne bien contre un boss ; en vagues les cibles meurent avant. Synergie Horse Race (Ball Race) : +50 % contre les ennemis qui saignent → ~1/3 du temps contre un boss avec son propre saignement (plus si des alliés font saigner). Capacité : temps arrêté 3 s, 3 barrages de 100 % sur les 3 ennemis les plus proches (un seul sur le boss) + Pursuit appliqué à chacun (compté comme un couteau, incertain). 3★ : -5 s de recharge par kill avec son saignement (un peu en vagues)."
+ },
+ {
+  "n": "Dominator",
+  "att_un": 30,
+  "att_vagues": 60,
+  "att_crit": false,
+  "capa": {
+   "declencheur": "kills",
+   "n": 60,
+   "un": 300,
+   "vagues": 500,
+   "crit": true
+  },
+  "notes": "3★ : ses attaques brûlent 3 × 10 % ; chaque kill par sa brûlure rend les ticks +1 % plus forts (max 50 %) → contre un boss reste à 10 %, en vagues ~20 % par tick en moyenne. Synergie God Level Threat (Villain Association) : quand la cible meurt, sa brûlure restante passe à l'ennemi le plus proche (rien de perdu en vagues). Capacité : il faut 60 kills (True Power), donc jamais contre un boss seul ; 100 % + brûlure 10 × 20 % + 10 × 10 % aux ennemis derrière (~2). Ensuite il se transforme en Dominator (White), forme absente de la liste (effets inconnus), et ses ticks de brûlure repartent à 10 %."
+ },
+ {
+  "n": "Dracula",
+  "att_vagues": 2,
+  "soi_un": {
+   "dmg": 4
+  },
+  "soi_vagues": {
+   "dmg": 4
+  },
+  "capa": {
+   "declencheur": "recharge",
+   "un": 200,
+   "vagues": 1450,
+   "crit": true
+  },
+  "ctl": [
+   {
+    "type": "slow",
+    "force": 5,
+    "s": 10,
+    "zone": "carte",
+    "source": "capa",
+    "boss": false
+   }
+  ],
+  "soutien": [
+   {
+    "stat": "ampli",
+    "val": 5,
+    "portee": "equipe",
+    "source": "capa",
+    "dur": 10,
+    "un": true,
+    "vagues": true
+   }
+  ],
+  "notes": "Capacité : 100 % sur tous + saignement 10 × 10 % + Fear 10 s (ralentit 5 %, +15 % de dégâts reçus seulement à moins de 50 studs de la base → compté +5 % en moyenne, incertain). Passifs Souls / Blood Drops : seulement avec des kills, petits effets sur un seul ennemi (Fear ou saignement 6 × 6 %) → presque rien. 3★ : +10 % contre Fear et +10 % contre saignement, surtout pendant sa capacité ou avec des alliés qui font saigner."
+ },
+ {
+  "n": "Elf Mage",
+  "att_un": 66,
+  "att_vagues": 216,
+  "att_crit": true,
+  "dot_un": 2,
+  "dot_vagues": 20,
+  "notes": "Zoltraak : ses attaques transpercent → en vagues ~1,5 ennemi de plus touché à 100 %. Synergie 10 Year Journey (Elf Journey) : 2 éclairs de 33 % en plus à chaque attaque (ignorent les boucliers). Lien The Hero Party (Hero) : à chaque Hero's Strike, Zoltraak 400 % gratuit. Contre un boss : Hero's Strike toutes les 200 s → 2 %/s. En vagues : le lien de Hero relance Hero's Strike tous les 10 kills d'Elf Mage (recharge 20 s) → ~400 % toutes les 20 s = 20 %/s (incertain)."
+ },
+ {
+  "n": "Ereh",
+  "att_vagues": 30,
+  "notes": "Son attaque de base EST l'invocation d'un titan qui transforme ses PV en dégâts (déjà dans ses stats ; il touche peut-être plusieurs ennemis, inconnu). Lien Yeagers (Beast) : s'il tue un ennemi touché par Beast dans les 5 s, il refait une attaque tout de suite → rien contre un boss, ~+30 % par attaque en vagues (incertain). Famille Titan Shifter : 2 persos seulement."
+ },
+ {
+  "n": "Euno",
+  "ctl": [
+   {
+    "type": "slow",
+    "force": 15,
+    "s": 0,
+    "zone": "cible",
+    "source": "passif",
+    "uptime": 0.5,
+    "boss": false
+   }
+  ],
+  "notes": "Chaque attaque ralentit la cible, mais le texte ne donne ni la force ni la durée : 15 % la moitié du temps supposé (valeur prudente)."
+ },
+ {
+  "n": "Explosion",
+  "soi_un": {
+   "dmg": 20
+  },
+  "soi_vagues": {
+   "dmg": 20
+  },
+  "capa": {
+   "declencheur": "recharge",
+   "un": 500,
+   "vagues": 4000,
+   "crit": true,
+   "sans_attaque": 3
+  },
+  "soutien": [
+   {
+    "stat": "dmg",
+    "val": 20,
+    "portee": "magiques",
+    "source": "toujours",
+    "un": true,
+    "vagues": true
+   }
+  ],
+  "notes": "Capacité : ×5 dégâts sur tous les ennemis ; elle canalise avant (durée non donnée, 3 s supposées). Explosive Boost : +10 % dégâts aux unités magiques, +20 % avec la synergie Adventurer's Party (comptée) ; elle est magique, donc compté aussi sur elle (soi)."
+ },
+ {
+  "n": "Fan",
+  "att_un": 134,
+  "att_vagues": 134,
+  "att_crit": true,
+  "capa": {
+   "declencheur": "recharge",
+   "un": 0,
+   "vagues": 0,
+   "soi": {
+    "vit": 100,
+    "dur": 10
+   }
+  },
+  "notes": "Synergie 10 Year Journey (Elf Journey) : chaque attaque fait 2 attaques bonus à 67 % (-33 %) → +134 %. Capacité : -50 % de temps entre attaques pendant 10 s = 2 fois plus d'attaques (vit +100)."
+ },
+ {
+  "n": "Fire",
+  "notes": "Aucun passif ni capacité dans son texte : seulement ses attaques de base."
+ },
+ {
+  "n": "Fire Captain",
+  "soi_un": {
+   "dmg": 12
+  },
+  "soi_vagues": {
+   "dmg": 10
+  },
+  "capa": {
+   "declencheur": "recharge",
+   "un": 450,
+   "vagues": 400,
+   "crit": false,
+   "soi": {
+    "dmg": 50,
+    "vit": -20,
+    "dur": 60
+   }
+  },
+  "notes": "Capacité Fire Bankai 60 s (toutes les 300 s) : ses attaques brûlent (10 % par tick, nombre de ticks non donné : 3 supposés, ~15 attaques → ~450 %) et Fire Mastery donne +50 % contre les ennemis en feu, mais -20 % de vitesse. Hors capacité, +50 % seulement si un allié brûle l'ennemi (estimé ~1/4 du temps). Synergie True Bankai (Soul Reaper) : les ennemis tués pendant Bankai REVIENNENT à 50 % PV (malus pour défendre, pas compté) ; 3★ : ils reviennent en feu."
+ },
+ {
+  "n": "Gab",
+  "att_un": 30,
+  "att_vagues": 27,
+  "att_crit": false,
+  "capa": {
+   "declencheur": "recharge",
+   "un": 175,
+   "vagues": 1300,
+   "crit": true
+  },
+  "notes": "Chaque attaque pose 3 saignements de 10 %. Capacité : 100 % sur toute la carte + 3★ brûlure 5 × 15 %. En vagues un peu de saignement/brûlure perdu quand l'ennemi meurt."
+ },
+ {
+  "n": "Gigamash",
+  "capa": {
+   "declencheur": "recharge",
+   "un": 300,
+   "vagues": 200,
+   "crit": true
+  },
+  "notes": "Capacité : 10 lances sur la même cible, mais le texte ne donne pas les dégâts par lance : 30 % chacune supposé (valeur prudente). En vagues la cible meurt avant la fin (lances perdues)."
+ },
+ {
+  "n": "Gobu",
+  "soi_un": {
+   "dmg": 7,
+   "vit": 2
+  },
+  "soi_vagues": {
+   "dmg": 7,
+   "vit": 2
+  },
+  "notes": "Synergie Limit Break (Super Warrior) comptée : environ 1 fois sur 3 pour lui (3 Super Warriors), soit +50 % dégâts et +15 % vitesse pendant 10 s toutes les 75 s. Rien d'autre dans son texte."
+ },
+ {
+  "n": "Gobu (Super)",
+  "soi_un": {
+   "dmg": 7,
+   "vit": 2
+  },
+  "soi_vagues": {
+   "dmg": 7,
+   "vit": 2
+  },
+  "notes": "Synergie Limit Break (Super Warrior) comptée : environ 1 fois sur 3 pour lui (3 Super Warriors), soit +50 % dégâts et +15 % vitesse pendant 10 s toutes les 75 s. Rien d'autre dans son texte."
+ },
+ {
+  "n": "Gometa",
+  "soi_un": {
+   "dmg": 7,
+   "vit": 2
+  },
+  "soi_vagues": {
+   "dmg": 7,
+   "vit": 2
+  },
+  "capa": {
+   "declencheur": "recharge",
+   "un": 0,
+   "vagues": 0,
+   "soi": {
+    "dmg": 50,
+    "vit": 50,
+    "dur": 20
+   }
+  },
+  "notes": "Synergie Limit Break comptée : environ 1 fois sur 3 pour lui (3 Super Warriors), soit +50 % pendant 10 s toutes les 75 s."
+ },
+ {
+  "n": "Gone",
+  "notes": "Aucun passif ni capacité dans son texte : seulement ses attaques de base."
+ },
+ {
+  "n": "Gowo",
+  "att_un": 15,
+  "att_vagues": 15,
+  "att_crit": true,
+  "ctl": [
+   {
+    "type": "stun",
+    "s": 1,
+    "zone": "cible",
+    "source": "attaques",
+    "chance": 100,
+    "boss": false
+   }
+  ],
+  "notes": "Chaque attaque étourdit la cible (durée non donnée : 1 s supposée). Synergie Black Flash (Jujutsu Sorcerer) : 30 % de chance d'un coup en plus à 50 % → +15."
+ },
+ {
+  "n": "Gowo (Awakened)",
+  "att_un": 15,
+  "att_vagues": 15,
+  "att_crit": true,
+  "capa": {
+   "declencheur": "recharge",
+   "un": 0,
+   "vagues": 0
+  },
+  "ctl": [
+   {
+    "type": "stun",
+    "s": 5,
+    "zone": "carte",
+    "source": "capa",
+    "boss": false
+   }
+  ],
+  "notes": "Capacité : gèle tous les ennemis de la voie 5 s, aucun dégât. Synergie Black Flash (Jujutsu Sorcerer) : 30 % de chance d'un coup en plus à 50 % → +15."
+ },
+ {
+  "n": "Grey",
+  "ctl": [
+   {
+    "type": "stun",
+    "s": 2,
+    "zone": "cible",
+    "source": "attaques",
+    "n": 3,
+    "boss": false
+   }
+  ],
+  "notes": "Synergie Tail Guild (Fairy Tail, 3 persos) : une attaque sur 3 gèle l'ennemi 2 s. Pas de dégâts en plus."
+ },
+ {
+  "n": "Griffon",
+  "capa": {
+   "declencheur": "recharge",
+   "un": 0,
+   "vagues": 0
+  },
+  "soutien": [
+   {
+    "stat": "ampli",
+    "val": 15,
+    "portee": "equipe",
+    "source": "toujours",
+    "un": true,
+    "vagues": false
+   },
+   {
+    "stat": "ampli",
+    "val": 2,
+    "portee": "equipe",
+    "source": "toujours",
+    "un": false,
+    "vagues": true
+   }
+  ],
+  "notes": "Il ne peut pas attaquer (Feeble State, dégâts ~0) : il sert à évoluer. Capacité toutes les 30 s : marque 3 ennemis au hasard, +15 % de dégâts reçus (durée non donnée). Contre un boss seul, le boss est marqué presque tout le temps ; en vagues seulement 3 ennemis sur ~8 et ils meurent vite (~+2 % en moyenne)."
+ },
+ {
+  "n": "Griffon (Dark)",
+  "invoc_vagues": 10,
+  "capa": {
+   "declencheur": "recharge",
+   "un": 0,
+   "vagues": 0,
+   "soi": {
+    "dmg": 80,
+    "vit": 40,
+    "cc": 30,
+    "cd": 60,
+    "dur": 25
+   },
+   "sans_attaque": 12.5
+  },
+  "ctl": [
+   {
+    "type": "slow",
+    "force": 75,
+    "s": 2.5,
+    "zone": "zone",
+    "source": "capa",
+    "boss": false
+   }
+  ],
+  "soutien": [
+   {
+    "stat": "spa",
+    "val": -50,
+    "portee": "equipe",
+    "source": "capa",
+    "dur": 25,
+    "un": true,
+    "vagues": true
+   },
+   {
+    "stat": "ampli",
+    "val": 10,
+    "portee": "equipe",
+    "source": "attaques",
+    "uptime": 0.3,
+    "un": true,
+    "vagues": false
+   }
+  ],
+  "notes": "God's Hand : vole tous les buffs chiffrés des alliés (dégâts, SPA, crit, dégâts crit, max +150 % chacun) pendant 25 s → valeurs estimées pour une équipe normale (incertain). Pendant ce temps les alliés attaquent 50 % moins vite, perdent leurs buffs et leurs capacités sont bloquées (gros malus d'équipe). Après, il attaque 2 fois moins vite pendant 25 s (= 12,5 s sans attaque). Zodd : seulement si un ennemi est à moins de 35 studs de la base ; Vulnerable 10 % 25 s (supposé 30 % du temps contre un boss). Kill sur crit d'un ennemi marqué → il revient comme allié à 25 % PV (dégâts inconnus, valeur prudente en vagues). 3★ : ralentit 75 % pendant 2,5 s les ennemis près de la base quand il lance God's Hand."
+ },
+ {
+  "n": "Griffon (Light)",
+  "capa": {
+   "declencheur": "recharge",
+   "un": 150,
+   "vagues": 1000,
+   "crit": false
+  },
+  "ctl": [
+   {
+    "type": "stun",
+    "s": 7.5,
+    "zone": "carte",
+    "source": "capa",
+    "boss": false
+   },
+   {
+    "type": "slow",
+    "force": 30,
+    "s": 7.5,
+    "zone": "cible",
+    "source": "capa",
+    "boss": true
+   },
+   {
+    "type": "recul",
+    "s": 0,
+    "zone": "cible",
+    "source": "passif",
+    "uptime": 0.02,
+    "boss": false
+   }
+  ],
+  "soutien": [
+   {
+    "stat": "cd",
+    "val": 35,
+    "portee": "voisins",
+    "source": "toujours",
+    "un": true,
+    "vagues": true
+   },
+   {
+    "stat": "cc",
+    "val": 5,
+    "portee": "voisins",
+    "source": "toujours",
+    "un": true,
+    "vagues": true
+   }
+  ],
+  "notes": "Support : les alliés à côté de lui gagnent +35 % dégâts crit et +5 % chance de crit. Capacité : attire tous les ennemis au centre et les bloque 7,5 s (une fois par ennemi) ; les boss sont ralentis de 30 % à la place ; 20 % de ses dégâts par seconde (150 % au total par ennemi, un peu perdu en vagues). 3★ : un ennemi qui arrive à la base est renvoyé au milieu sans dégâts (une fois par ennemi, 500 s de recharge globale)."
+ }
+]

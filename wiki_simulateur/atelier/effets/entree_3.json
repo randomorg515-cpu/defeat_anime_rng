@@ -1,0 +1,494 @@
+[
+ {
+  "n": "Gummy",
+  "vrai": "Gremmy",
+  "rarete": "Exclusive",
+  "type": "Physique",
+  "element": "Earth",
+  "tags": [],
+  "degats": 612500,
+  "spa": 3.5,
+  "crit": 10,
+  "critDmg": 25,
+  "texte_du_jeu": "[CAPACITÉ] Imaginary Barrage (recharge 60 s)\nSummons 5 floating rifles that fire continuously at the target for 10 seconds, each shot dealing reduced damage.",
+  "conseil_site": "Il invoque 5 fusils qui tirent pendant 10 s.",
+  "note_site": "Si ses fusils comptent comme des invocations, le set Crimson (+10 % par invocation, jusqu'à +30 %) peut être meilleur : à tester."
+ },
+ {
+  "n": "Gura",
+  "vrai": "Gaara",
+  "rarete": "Epic",
+  "type": "Magique",
+  "element": "Earth",
+  "tags": [],
+  "degats": 6762,
+  "spa": 7,
+  "crit": 10,
+  "critDmg": 25,
+  "texte_du_jeu": "CATEGORY: MAGICAL",
+  "conseil_site": "Pas de capacité active ni de passif spécial sur le Trello : tout passe par ses attaques de base.",
+  "note_site": ""
+ },
+ {
+  "n": "Hero",
+  "vrai": "Himmel",
+  "rarete": "Champion",
+  "type": "Physique",
+  "element": "Light",
+  "tags": [
+   "Elf Journey (4 persos dans la famille)"
+  ],
+  "degats": 945000,
+  "spa": 4.5,
+  "crit": 10,
+  "critDmg": 25,
+  "texte_du_jeu": "[CAPACITÉ] Hero's Strike (recharge 200 s)\nHero strikes the leading enemy for 250% DMG and inflicts 5 stacks of Bleed. Ignores Shields/Evasion.\n\n[PASSIF 3★] Chosen Hero\nSecuring a takedown lowers Hero's Strike's cooldown by 2s (1s cooldown). Doesn't work on Hero's Strike.\n\nBond | The Hero Party (Requires Elf Mage placed)\nEvery 10 takedowns Elf Mage confirms, instantly cast Hero's Strike ignoring its cooldown (20s cooldown). Hero's Strike's current cooldown doesn't reset and keeps ticking.",
+  "conseil_site": "Sa capacité fait 250 % et 5 saignements ; à 3★ chaque kill baisse son cooldown.",
+  "note_site": ""
+ },
+ {
+  "n": "Hunter",
+  "vrai": "Garou",
+  "rarete": "Rare",
+  "type": "Physique",
+  "element": "Dark",
+  "tags": [
+   "Villain Association (5 persos dans la famille)"
+  ],
+  "degats": 2600,
+  "spa": 4,
+  "crit": 10,
+  "critDmg": 25,
+  "texte_du_jeu": "[PASSIF] How to Evolve\nPlace him in Infinite Tower: his takedowns and assists on waves 100-199 evolve him into Hunter (Monster) (Secret), right where he stands.",
+  "conseil_site": "Pas de capacité active ni de passif spécial sur le Trello : tout passe par ses attaques de base.",
+  "note_site": "Évolue en Hunter (Monster) : pose-le dans la Tour infinie, ses kills et assists des vagues 100 à 199 le font évoluer."
+ },
+ {
+  "n": "Hunter (Cosmic)",
+  "vrai": "Garou (Cosmic)",
+  "rarete": "Cosmic",
+  "type": "Physique",
+  "element": "Light",
+  "tags": [
+   "Villain Association (5 persos dans la famille)"
+  ],
+  "degats": 1950000,
+  "spa": 7.5,
+  "crit": 10,
+  "critDmg": 25,
+  "texte_du_jeu": "[CAPACITÉ] Copy Adaptation (recharge 60 s)\nHunter (Cosmic) copies the ability of the unit directly to his right, inheriting its effects, cooldowns, and any restrictions or requirements that may apply (such as not being stackable, or downsides like self stun).\n\nIf the ability's effectiveness depends on a resource, charge count, or other variable, Hunter (Cosmic) uses the unit's current value when copying the ability. The copied ability's cooldown matches that of the original unit +20s, including the current cooldown state.\n\n(CD = the copied ability's CD + 20s)\n\n[PASSIF] Subspace Portals\nHunter (Cosmic) marks an enemy with a Subspace Portal that follows under them. If Hunter (Cosmic) attacks this enemy, he immediately follows up with Roaring Aura Sky Ripple.\n\nRoaring Aura Sky Ripple:\n- 50% DMG\n- +100% Crit DMG\n- Leaves the enemy 20% Broken for 10s\n\n[PASSIF] Cosmic Adaptation\nIf Hunter (Cosmic) is afflicted by a Status Effect, he becomes Immune to that Status Effect until a new one is procced onto him.\n\n[PASSIF 3★] Cosmic Knowledge\nWhenever Hunter (Cosmic) copies an ability, he gains 1 Cosmic Knowledge (cap 5). At max stacks his next attack has additional effects.\n\n5 Cosmic Knowledge:\n- Consume all stacks\n- 200% DMG\n\nSynergy | God Level Threat (Requires 3 Villain Association units placed)\n2 enemies now get marked with Subspace Portals.\n\nAdditionally, if an ally is to hit an enemy marked with a Subspace Portal, Hunter (Cosmic) will instantly follow-up on that enemy with Roaring Aura Sky Ripple.\n\nAgainst a lone enemy, the Subspace Portal stays open and this follow-up can trigger once every 9s.",
+  "conseil_site": "Il copie la capacité de l'unité à sa droite avec SON cooldown : Ability CD ne sert à rien sur lui. Son coup bonus a +100 % de Crit Damage.",
+  "note_site": "Mets plutôt l'Ability CD sur l'unité à sa droite. 2e main possible : Damage Buff."
+ },
+ {
+  "n": "Hunter (Monster)",
+  "vrai": "Garou",
+  "rarete": "Secret",
+  "type": "Physique",
+  "element": "Dark",
+  "tags": [
+   "Villain Association (5 persos dans la famille)"
+  ],
+  "degats": 378000,
+  "spa": 6,
+  "crit": 10,
+  "critDmg": 25,
+  "texte_du_jeu": "[CAPACITÉ] Water Stream Rock Smashing Fist (recharge 120 s)\nHunter (Monster) rushes down the weakest enemy (that has taken damage) on the field and performs a barrage of 6 blows, each dealing 25% DMG, and leaving the enemy 10% Broken if they're under 10% HP.\n\n[PASSIF] How to Evolve\nPlace him in Infinite Tower: his takedowns and assists on waves 200-300 evolve him into Hunter (Cosmic) (Cosmic), right where he stands.\n\nSynergy | Dragon Level Threat (Requires 3 Villain Association units placed)\nHunter (Monster) has a 50% chance to Follow-Up with a basic attack after Water Stream Rock Smashing Fist.",
+  "conseil_site": "Sa capacité fonce sur l'ennemi le plus faible : 6 coups à 25 %, et l'ennemi devient Broken s'il est sous 10 % de PV.",
+  "note_site": "Évolue en Hunter (Cosmic) : pose-le dans la Tour infinie, ses kills et assists des vagues 200 à 300 le font évoluer."
+ },
+ {
+  "n": "Ibiko",
+  "vrai": "Ichigo",
+  "rarete": "Common",
+  "type": "Physique",
+  "element": "Light",
+  "tags": [
+   "Soul Reaper (7 persos dans la famille)"
+  ],
+  "degats": 700,
+  "spa": 5,
+  "crit": 10,
+  "critDmg": 25,
+  "texte_du_jeu": "CATEGORY: PHYSICAL / Soul Reaper\n\nEvolves into",
+  "conseil_site": "Pas de capacité active ni de passif spécial sur le Trello : tout passe par ses attaques de base.",
+  "note_site": ""
+ },
+ {
+  "n": "Ibiko (Chains)",
+  "vrai": "Ichigo (Bloodchains)",
+  "rarete": "Cosmic",
+  "type": "Physique",
+  "element": "Fire",
+  "tags": [
+   "Soul Reaper (7 persos dans la famille)"
+  ],
+  "degats": 1380000,
+  "spa": 6,
+  "crit": 10,
+  "critDmg": 25,
+  "texte_du_jeu": "[CAPACITÉ] Final Getsuga (recharge 180 s)\nUnleashes a devastating slash, hitting every enemy on the map - 4x his normal attack damage against his current target, 2x against every other enemy.\n\nSynergy | True Bankai (Requires 3 Soul Reapers placed)\nGain 25% DMG and -10% SPA.",
+  "conseil_site": "Sa capacité frappe toute la map (4× sa cible, 2× les autres) : Ability CD très rentable.",
+  "note_site": ""
+ },
+ {
+  "n": "Ibiko (Hollow)",
+  "vrai": "Ichigo (Hollow)",
+  "rarete": "Legendary",
+  "type": "Physique",
+  "element": "Dark",
+  "tags": [
+   "Soul Reaper (7 persos dans la famille)",
+   "Hollow (5 persos dans la famille)"
+  ],
+  "degats": 33000,
+  "spa": 6,
+  "crit": 10,
+  "critDmg": 25,
+  "texte_du_jeu": "CATEGORY: PHYSICAL / Soul Reaper / Hollow",
+  "conseil_site": "Pas de capacité active ni de passif spécial sur le Trello : tout passe par ses attaques de base.",
+  "note_site": ""
+ },
+ {
+  "n": "Ibiko (Mugen)",
+  "vrai": "Ichigo (Mugetsu)",
+  "rarete": "Secret",
+  "type": "Physique",
+  "element": "Dark",
+  "tags": [
+   "Soul Reaper (7 persos dans la famille)"
+  ],
+  "degats": 250000,
+  "spa": 5,
+  "crit": 10,
+  "critDmg": 25,
+  "texte_du_jeu": "[CAPACITÉ] Mugetsu (recharge 300 s)\nFires a 213-stud piercing beam, dealing 500% of his Damage stat to every enemy in its path.",
+  "conseil_site": "Sa capacité : un rayon de 213 studs qui fait 500 % à tout ce qu'il traverse. Plus souvent, c'est énorme.",
+  "note_site": ""
+ },
+ {
+  "n": "Ikabi",
+  "vrai": "Isagi",
+  "rarete": "Legendary",
+  "type": "Physique",
+  "element": "Light",
+  "tags": [
+   "Egoist (7 persos dans la famille)"
+  ],
+  "degats": 10500,
+  "spa": 4,
+  "crit": 10,
+  "critDmg": 25,
+  "texte_du_jeu": "Synergy | Egoist (Requires 3 Egoists placed)\nAttacks against the same enemy increase all Egoist character's DMG by 10% for 10 seconds, up to 50%.",
+  "conseil_site": "Pas de capacité active ni de passif spécial sur le Trello : tout passe par ses attaques de base.",
+  "note_site": ""
+ },
+ {
+  "n": "Ikabi (Ego)",
+  "vrai": "Isagi (Ego)",
+  "rarete": "Divine",
+  "type": "Physique",
+  "element": "Light",
+  "tags": [
+   "Egoist (7 persos dans la famille)"
+  ],
+  "degats": 262080,
+  "spa": 4,
+  "crit": 10,
+  "critDmg": 25,
+  "texte_du_jeu": "[CAPACITÉ] MetaVision (recharge 120 s)\nFor 30 seconds, allied critical strikes deal an extra 50% damage and Ikabi has halved attack speed.\n\nSynergy | Egoist (Requires 3 Egoists placed)\nAttacks against the same enemy increase all Egoist character's DMG by 10% for 10 seconds, up to 50%.",
+  "conseil_site": "Support crit : sa capacité donne +50 % de dégâts aux crits de TOUS les alliés pendant 30 s.",
+  "note_site": ""
+ },
+ {
+  "n": "Ikatori",
+  "vrai": "Itadori",
+  "rarete": "Uncommon",
+  "type": "Physique",
+  "element": "Dark",
+  "tags": [
+   "Jujutsu Sorcerer (7 persos dans la famille)"
+  ],
+  "degats": 882,
+  "spa": 3,
+  "crit": 10,
+  "critDmg": 25,
+  "texte_du_jeu": "Synergy | Black Flash (Requires 3 Jujutsu Sorcerers placed)\nHave a 30% chance to follow your attack up with a Black Flash, dealing 50% of your damage.",
+  "conseil_site": "Pas de capacité active ni de passif spécial sur le Trello : tout passe par ses attaques de base.",
+  "note_site": ""
+ },
+ {
+  "n": "Inel",
+  "vrai": "Enel",
+  "rarete": "Mythic",
+  "type": "Magique",
+  "element": "Wind",
+  "tags": [],
+  "degats": 17600,
+  "spa": 3.2,
+  "crit": 10,
+  "critDmg": 25,
+  "texte_du_jeu": "CATEGORY: MAGICAL",
+  "conseil_site": "Pas de capacité active ni de passif spécial sur le Trello : tout passe par ses attaques de base.",
+  "note_site": ""
+ },
+ {
+  "n": "Insect",
+  "vrai": "Shinobu",
+  "rarete": "Divine",
+  "type": "Magique",
+  "element": "Ice",
+  "tags": [
+   "Slayer (12 persos dans la famille)",
+   "Hashira (7 persos dans la famille)"
+  ],
+  "degats": 540000,
+  "spa": 6,
+  "crit": 10,
+  "critDmg": 25,
+  "texte_du_jeu": "[CAPACITÉ] Dance of the Dragonfly (recharge 115 s)\nInsect instantly rushes forward and performs Compound Eye Hexagon.\n\nCompound Eye Hexagon:\n- Single target\n- Hits 7 times\n- Deals 175% DMG\n- Applies 7 stacks of Wisteria\n\n[PASSIF] Wisteria Poison\nEach time Insect strikes an enemy she applies 1 Wisteria (cap 11).\n\n1-10 Wisteria:\n- Each stack increases DMG taken from Insect by 3% per Wisteria\n- The first stack applies 2% Slow\n- Each subsequent stack applies an extra +2% Slow\n\n11 Wisteria:\n- Consumes all Wisteria, and deals 300% DMG to the target (45s CD - if she reaches 11 stacks before this goes off cooldown, the stacks are still consumed)\n- Consumes all Wisteria, and applies 15% Slow for 15s to the target\n- Consumes all Wisteria, and applies Deteriorate for 20s\n\n[PASSIF 3★] Insect Hashira\nInsect gains +20% Dodge Chance against enemies afflicted by Wisteria.\n\nSynergy | Demon Corps (Requires 3 Slayer units placed)\nWisteria's \"Increases DMG taken from Insect by 3% per Wisteria\" effect also applies to all allied Slayer units.",
+  "conseil_site": "Chaque coup pose un poison Wisteria (jusqu'à 11) : l'ennemi prend +3 % de ses dégâts par poison et ralentit. À 11, le poison explose : 300 % de dégâts, 15 % de ralentissement et Deteriorate. Avec 3 Slayer posés, le bonus de dégâts marche pour tous les Slayer.",
+  "note_site": "Aussi dans la boutique de l'événement Slayer : 6000 Slayer Coins."
+ },
+ {
+  "n": "Ipachi",
+  "vrai": "Itachi",
+  "rarete": "Cosmic",
+  "type": "Magique",
+  "element": "Fire",
+  "tags": [
+   "Cursed Clan (5 persos dans la famille)",
+   "Akatsuki (6 persos dans la famille)"
+  ],
+  "degats": 1400000,
+  "spa": 7,
+  "crit": 10,
+  "critDmg": 25,
+  "texte_du_jeu": "[CAPACITÉ] Illusion (recharge 100 s)\nForces every enemy in the base to walk backward for 5 seconds before resuming their advance.\n\n[PASSIF 3★] Prodigy\nIpachi's Amaterasu deals 4% of his Damage stat per tick (up from 2%).\n\nSynergy | Tsukuyomi (Requires 3 Cursed Clan units placed)\nAttacking an enemy 5 times applies Tsukuyomi, freezing it for 2 seconds and causing it to take +25% damage for the duration (25s cooldown per enemy - every placed Ipachi shares the same 5-hit counter on a given enemy).",
+  "conseil_site": "Sa capacité fait reculer tous les ennemis pendant 5 s, puis ils reviennent à leur position d'origine ; son Amaterasu brûle sur la durée (doublé à 3★).",
+  "note_site": ""
+ },
+ {
+  "n": "Isel",
+  "vrai": "Esil",
+  "rarete": "Epic",
+  "type": "Physique",
+  "element": "Dark",
+  "tags": [
+   "Leveling (8 persos dans la famille)"
+  ],
+  "degats": 5460,
+  "spa": 4,
+  "crit": 10,
+  "critDmg": 25,
+  "texte_du_jeu": "Synergy | Dungeon Experts (Requires 3 Leveling units placed)\n-15% SPA.",
+  "conseil_site": "Pas de capacité active ni de passif spécial sur le Trello : tout passe par ses attaques de base.",
+  "note_site": ""
+ },
+ {
+  "n": "Jaji",
+  "vrai": "Jiji",
+  "rarete": "Exclusive",
+  "type": "Physique",
+  "element": "Wind",
+  "tags": [],
+  "degats": 50400,
+  "spa": 4,
+  "crit": 10,
+  "critDmg": 25,
+  "texte_du_jeu": "[PASSIF] Bounce\nBasic attacks bounce up to 5 times, dealing 50% reduced damage with each bounce.",
+  "conseil_site": "Pas de capacité : ses attaques rebondissent 5 fois.",
+  "note_site": ""
+ },
+ {
+  "n": "Jaw",
+  "vrai": "Grimmjow",
+  "rarete": "Exclusive",
+  "type": "Physique",
+  "element": "Earth",
+  "tags": [
+   "Hollow (5 persos dans la famille)"
+  ],
+  "degats": 1300000,
+  "spa": 6.5,
+  "crit": 10,
+  "critDmg": 25,
+  "texte_du_jeu": "[CAPACITÉ] Desgarron (recharge 60 s)\nOnly usable in Resurreccion. Jaw's claws glow and extend as he slashes at the enemy closest to the base, dealing +50% DMG as a guaranteed Critical Hit.\n\n[PASSIF] Resurreccion\nWhenever Jaw confirms a Takedown, he gains 1 Resurreccion Energy. At 15 Resurreccion Energy, he unveils his Resurreccion form for 45s. He does not gain Resurreccion Energy while in this form.\n\nResurreccion:\n- +10% Crit Chance\n- +15% Crit DMG\n- +10% ATK Speed\n\n[PASSIF 3★] Neverending Strength\nFor every enemy Jaw confirms a Takedown on, his Crit DMG increases by 5% (up to 50%) while in Resurreccion. Never resets unless he is replaced or the game is left.\n\nSynergy | Hollow's Instinct (Requires 3 Hollow units placed)\nEach Takedown gives 2 Resurreccion Energy instead of 1.",
+  "conseil_site": "Jeu de crits : sa capacité est un crit garanti à +100 %, et à 3★ son Crit Damage monte jusqu'à +50 %.",
+  "note_site": ""
+ },
+ {
+  "n": "Jazz",
+  "vrai": "Juuzou",
+  "rarete": "Secret",
+  "type": "Physique",
+  "element": "Ice",
+  "tags": [
+   "Ghoul Investigator (3 persos dans la famille)"
+  ],
+  "degats": 292500,
+  "spa": 4.5,
+  "crit": 10,
+  "critDmg": 25,
+  "texte_du_jeu": "[PASSIF] Scorpion 1/56\nIf Jazz's hit leaves an enemy at or under 10% HP, follow up with a Scorpion Knife. On a takedown, the knife goes to the closest enemy instead.\n\nScorpion Knife:\n- Applies 5 ticks of Bleed for 5% Damage each\n- Applies 5% Slow for 5s\n\nSynergy | The Doves (Requires 3 Ghoul Investigator units placed)\nWhen following up with Scorpion Knives, throw out 4 extra knives that target random enemies, applying the same effects.",
+  "conseil_site": "Il achève : coup de couteau bonus sur les ennemis sous 10 % de PV.",
+  "note_site": ""
+ },
+ {
+  "n": "Joe (Act 1)",
+  "vrai": "Johnny (Act 1)",
+  "rarete": "Uncommon",
+  "type": "Magique",
+  "element": "Wind",
+  "tags": [
+   "Birthmark (6 persos dans la famille)",
+   "Ball Race (7 persos dans la famille)"
+  ],
+  "degats": 1200,
+  "spa": 4,
+  "crit": 10,
+  "critDmg": 25,
+  "texte_du_jeu": "[CAPACITÉ] Herbal Tea Regeneration (recharge 40 s)\nJoe drinks Herbal Tea, granting himself and allies within 1 tile of him on both sides +3% ATK Speed and +5% Crit Chance for 10s. Herbal Tea Regeneration cannot stack.\n\n[PASSIF] The Saint's Corpse\nWhile Joe (Act 1) is active: for every 30 minutes he is placed, a random zone you have unlocked becomes Golden for 5 minutes. While you are in that zone, every 10s Joe (Act 1) rolls a 5% chance to dig up 1 Corpse Part (Act 2) - the evolution material for Joe (Act 2). Once he digs one up, that zone stops being Golden.\n\n[PASSIF] Tusk (Act 1)\nJoe shoots nails that deal 100% DMG each. Each Nail Shot has a 25% chance to follow up with another Nail Shot dealing 25% DMG.",
+  "conseil_site": "Support : son thé donne +3 % de vitesse et +5 % de crit aux alliés juste à côté.",
+  "note_site": ""
+ },
+ {
+  "n": "Joe (Act 2)",
+  "vrai": "Johnny (Act 2)",
+  "rarete": "Mythic",
+  "type": "Magique",
+  "element": "Wind",
+  "tags": [
+   "Birthmark (6 persos dans la famille)",
+   "Ball Race (7 persos dans la famille)"
+  ],
+  "degats": 27200,
+  "spa": 4,
+  "crit": 10,
+  "critDmg": 25,
+  "texte_du_jeu": "[CAPACITÉ] Herbal Tea Regeneration (recharge 40 s)\nJoe drinks Herbal Tea, granting himself and allies within 2 tiles of him on both sides +5% ATK Speed and +10% Crit Chance for 10s. Herbal Tea Regeneration cannot stack.\n\n[PASSIF] The Saint's Corpse\nWhile Joe (Act 2) is active: for every 30 minutes he is placed, a random zone you have unlocked becomes Golden for 5 minutes. While you are in that zone, every 10s Joe (Act 2) rolls a 1% chance to dig up 1 Corpse Part (Act 3) - the evolution material for Joe (Act 3). Once he digs one up, that zone stops being Golden.\n\n[PASSIF] Tusk (Act 2)\nJoe shoots nails that deal 100% DMG each. Every third attack, Tusk Act 2 shoots a Golden Nail at the same enemy, dealing 100% DMG, which splits on contact to hit three more enemies for 50% DMG each.",
+  "conseil_site": "Support : son thé donne +5 % de vitesse et +10 % de crit aux alliés proches ; une attaque sur 3 tire un clou doré qui se divise.",
+  "note_site": ""
+ },
+ {
+  "n": "Joe (Act 3)",
+  "vrai": "Johnny (Act 3)",
+  "rarete": "Divine",
+  "type": "Magique",
+  "element": "Wind",
+  "tags": [
+   "Birthmark (6 persos dans la famille)",
+   "Ball Race (7 persos dans la famille)"
+  ],
+  "degats": 328000,
+  "spa": 4,
+  "crit": 10,
+  "critDmg": 25,
+  "texte_du_jeu": "[CAPACITÉ] Herbal Tea Regeneration (recharge 40 s)\nJoe drinks Herbal Tea, granting himself and allies within 3 tiles of him on both sides +10% ATK Speed and +15% Crit Chance for 10s. Herbal Tea Regeneration cannot stack.\n\n[PASSIF] The Saint's Corpse\nWhile Joe (Act 3) is active: for every 30 minutes he is placed, a random zone you have unlocked becomes Golden for 5 minutes. While you are in that zone, every 10s Joe (Act 3) rolls a 0.5% chance to dig up 1 Corpse Part (Act 4) - the evolution material for Joe (Act 4). Once he digs one up, that zone stops being Golden.\n\n[PASSIF] Tusk (Act 3)\nJoe shoots nails that deal 100% DMG each. Attacking a Boss grants 1 Dark Determination (cap 10); each stack grants +4% DMG to Bosses.\n\n[PASSIF] Tusk's Wormhole\nAt 10 Dark Determination, Joe's next Boss-targeted attack consumes all stacks and Tusk Act 3 shoots 4 extra Wormhole Nails.\n\nWormhole Nails:\n- Deal 50% DMG each\n- Leave the enemy 3% Critically Vulnerable per shot for 30s (not stackable via more Wormhole Nails)\n\nSynergy | Birthmark (Requires 3 Birthmark units placed)\nTusk's Wormhole becomes Empowered.\n\nWormhole Nails:\n- Deal 75% DMG each\n- Leave the enemy 5% Critically Vulnerable per shot permanently (not stackable via more Wormhole Nails)",
+  "conseil_site": "Support : son thé donne +10 % de vitesse et +15 % de crit aux alliés proches.",
+  "note_site": ""
+ },
+ {
+  "n": "Joe (Act 4)",
+  "vrai": "Johnny (Act 4)",
+  "rarete": "Cosmic",
+  "type": "Magique",
+  "element": "Light",
+  "tags": [
+   "Birthmark (6 persos dans la famille)",
+   "Ball Race (7 persos dans la famille)"
+  ],
+  "degats": 2080000,
+  "spa": 8,
+  "crit": 10,
+  "critDmg": 25,
+  "texte_du_jeu": "[CAPACITÉ] Arigato, Mozzarella (recharge 5 s)\nJoe sends out Tusk Act 4 to perform a Tusk Beatdown on the enemy with the most Infinite Spin procs (at least 20).\n\nTusk Beatdown:\n- The enemy is stunned in place and its Infinite Spin is paused during the beatdown\n- Hits once per Infinite Spin proc on the enemy, each hit dealing 5% DMG\n- The final hit deals 1% DMG per proc (60 procs = 60% DMG)\n- The enemy keeps its Infinite Spin count afterwards\n- An enemy can only be Tusk Beatdowned once\n\n[PASSIF] Perfect Spin\nJoe's basic attacks apply Infinite Spin: a DOT that procs once every second, cannot be dispelled (only paused), and gains new effects the more it has procced. Each enemy has its own counter, and it is applied only once - later attacks don't add to it.\n\n0-8 procs: deals 5% DMG per tick\n\n9-19 procs: +5% DMG per tick, each tick applies 1% Slow (cap 10%)\n\n20-54 procs: +5% DMG per tick, each tick applies 1% Vulnerable (cap 10%), and the enemy can be hit by Arigato, Mozzarella\n\n[PASSIF 3★] Golden Spiral\nPerfect Spin gains a new effect.\n\n55+ procs: +5% DMG per tick, and the Slow and Vulnerable caps increase to 20%.\n\nSynergy | Horse Race Participant (Requires 3 Ball Race units placed)\nEach tick of Infinite Spin makes the enemy take 1% more DMG from \"Ball Race\" units (cap 20%).",
+  "conseil_site": "Ses attaques posent Infinite Spin, un dégât sur la durée qui grandit : DOT rentable.",
+  "note_site": ""
+ },
+ {
+  "n": "Johi",
+  "vrai": "Lee Joohee",
+  "rarete": "Mythic",
+  "type": "Magique",
+  "element": "Light",
+  "tags": [
+   "Leveling (8 persos dans la famille)"
+  ],
+  "degats": 48000,
+  "spa": 8,
+  "crit": 10,
+  "critDmg": 25,
+  "texte_du_jeu": "[CAPACITÉ] Booster (recharge 85 s)\nJohi casts a spell which grants all allies ATK Speed for 25s.\n\nJohi grants +2% ATK Speed to the entire team for each ally of the element that is the most represented on the team.\n\n(e.g. 7 Earth, 2 Fire and 1 Light allies = +14% ATK Speed for every ally)\n\nSynergy | Dungeon Expert (Requires 3 Leveling units placed)\nBooster grants +3% ATK Speed per ally instead of +2%.",
+  "conseil_site": "Soigneuse : très peu de dégâts. Sa capacité arrive après 100 assists, pas avec un cooldown.",
+  "note_site": "Ses stats comptent peu : attaquer plus souvent lui donne juste plus d'assists."
+ },
+ {
+  "n": "Junwo",
+  "vrai": "Jin-Woo",
+  "rarete": "Secret",
+  "type": "Physique",
+  "element": "Ice",
+  "tags": [
+   "Leveling (8 persos dans la famille)"
+  ],
+  "degats": 79800,
+  "spa": 4,
+  "crit": 10,
+  "critDmg": 25,
+  "texte_du_jeu": "[PASSIF] Shadow Army\nKilled enemies have a chance to rise as a free bonus ally soldier.",
+  "conseil_site": "Passif : les ennemis tués peuvent revenir comme soldats alliés.",
+  "note_site": ""
+ },
+ {
+  "n": "Junwo (Monarch)",
+  "vrai": "Jin-Woo (Monarch)",
+  "rarete": "Cosmic",
+  "type": "Physique",
+  "element": "Dark",
+  "tags": [
+   "Leveling (8 persos dans la famille)"
+  ],
+  "degats": 900000,
+  "spa": 6,
+  "crit": 10,
+  "critDmg": 25,
+  "texte_du_jeu": "[CAPACITÉ] Shadow Servants (recharge 60 s)\nSummons Ant and Crimson, each carrying HP equal to 100% of his Damage stat, converted into damage on their next hit.\n\n[PASSIF] Dragon's Fear\nKilled enemies have a chance to rise as a free bonus ally soldier. Attacks deal damage to all enemies near the attack zone.\n\nSynergy | Dungeon Experts (Requires 3 Leveling units placed)\nEach enemy Ant, Crimson, or a Shadow Soldier helps take down (assists count) adds 1 Shadow (cap 10). At 10 Shadows, his next ability use also summons 3 bonus Shadow Soldiers of the weakest enemy in the zone (bosses excluded), each with 1/3 of its HP, then the counter resets. If only bosses are left, the 3 Shadow Soldiers each get HP equal to his DMG.\n\nBond | Crimson's Loyalty (Requires Crimson placed)\nJunwo gains +10% DMG.\n\nBond | Ant's Loyalty (Requires Ant placed)\nJunwo gains +30% Crit DMG.\n\nBond | Shaman's Loyalty (Requires Shaman placed)\nJunwo gains -5% Ability Cooldown.",
+  "conseil_site": "Sa capacité invoque Ant et Crimson, qui chassent les ennemis.",
+  "note_site": ""
+ },
+ {
+  "n": "Kami",
+  "vrai": "Mikasa",
+  "rarete": "Mythic",
+  "type": "Physique",
+  "element": "Earth",
+  "tags": [
+   "Ackerman (2 persos dans la famille)"
+  ],
+  "degats": 36500,
+  "spa": 5,
+  "crit": 10,
+  "critDmg": 25,
+  "texte_du_jeu": "Bond | Ackermans (Requires Captain placed)\n- +5% ATK Speed after landing an attack (cap 50%)\n- Resets if debuffed or attacked by an enemy",
+  "conseil_site": "Avec Captain posé, chaque attaque lui donne +5 % de vitesse (jusqu'à +50 %).",
+  "note_site": ""
+ },
+ {
+  "n": "Karusa",
+  "vrai": "Sakura",
+  "rarete": "Rare",
+  "type": "Physique",
+  "element": "Earth",
+  "tags": [
+   "Team 7 (7 persos dans la famille)"
+  ],
+  "degats": 2400,
+  "spa": 3,
+  "crit": 10,
+  "critDmg": 25,
+  "texte_du_jeu": "Synergy | Destined Team (Requires 3 Team 7 units placed)\n+2.5% Damage, +2.5% Attack Speed. Exposes the enemy's weak point, increasing the Critical Strike Damage of all Team 7 units by +25%.",
+  "conseil_site": "Pas de capacité active ni de passif spécial sur le Trello : tout passe par ses attaques de base.",
+  "note_site": ""
+ }
+]

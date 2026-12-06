@@ -1,0 +1,510 @@
+[
+ {
+  "n": "Streetkid (Ts)",
+  "soi_un": {
+   "cc": 4,
+   "cd": 11
+  },
+  "soi_vagues": {
+   "cc": 10,
+   "cd": 26
+  },
+  "capa": {
+   "declencheur": "recharge",
+   "un": 0,
+   "vagues": 0,
+   "soi": {
+    "dmg": 10,
+    "cd": 20,
+    "vit": 25,
+    "dur": 8
+   }
+  },
+  "notes": "Capacité (toutes les 60 s, la réduction de recharge ne marche PAS dessus) : +10 % dégâts, +20 % dégâts crit, +25 % vitesse 8 s et +12 s au minuteur. Chromed Out (3★) : +2 % crit et +5 % dégâts crit par utilisation (max 10) : en moyenne ~2 cumuls sur un combat de 3 min, ~5 sur une partie en vagues (~10 min supposées). Synergie Edgerunner (Choom) : +1 % dégâts crit par crit d'affilée, presque rien sauf avec beaucoup de crit (compté +1). Le minuteur de 12 min baisse de 48 s par minute : vers 15 min il devient Cyberpsycho pour toujours (+20 % dégâts, +30 % vitesse, +40 % dégâts crit mais 40 % de ses attaques visent des alliés et les étourdissent 5 s, et il perd Chromed Out) : très mauvais, non compté. The Edge (+50 % dégâts crit sous 1 min de minuteur) : seulement juste avant, non compté. Lien Sandevistan (Crusher) : seulement après un kill de boss, donc rien contre un boss seul et presque rien en vagues. Lien The Moon : annule une fois le Cyberpsycho (minuteur remis à 5 min)."
+ },
+ {
+  "n": "Subuna",
+  "att_un": 15,
+  "att_vagues": 15,
+  "att_crit": true,
+  "capa": {
+   "declencheur": "recharge",
+   "un": 1000,
+   "vagues": 8000,
+   "crit": true
+  },
+  "notes": "Domaine : 1000 % à chaque ennemi piégé, en 30 ticks sur 15 s (8 ennemis en vagues, mais les faibles meurent avant la fin : beaucoup de dégâts perdus). « Traps » : pas compté comme un contrôle (le texte ne dit pas qu'ils sont arrêtés). Crit des ticks du domaine supposé. Synergie Black Flash (Jujutsu Sorcerer) : 30 % de chance d'un coup en plus à 50 % = +15."
+ },
+ {
+  "n": "Superstar",
+  "soi_un": {},
+  "soi_vagues": {
+   "dmg": 32,
+   "cd": 32
+  },
+  "notes": "1 Hype par kill, +5 % dégâts tous les 5 Hype (max +35 % après 35 kills, ne retombe jamais). Synergie Sternritter (Quincy Blood, 3 persos) : +5 % dégâts crit tous les 5 Hype (max +35 %). En vagues le max arrive en ~70 s (moyenne ~32). Contre un boss seul : aucun kill, rien."
+ },
+ {
+  "n": "Tasuke",
+  "att_un": 40,
+  "att_vagues": 40,
+  "att_crit": false,
+  "soi_un": {
+   "dmg": 5
+  },
+  "soi_vagues": {
+   "dmg": 5
+  },
+  "notes": "Tout vient de la synergie Destined Team (Team 7) : +5 % dégâts et chaque attaque pose 2 ticks de Burn à 20 % (+40 %)."
+ },
+ {
+  "n": "Tasuke (Susan)",
+  "dot_un": 3,
+  "dot_vagues": 0.5,
+  "soi_un": {
+   "dmg": 10,
+   "cc": 10
+  },
+  "soi_vagues": {
+   "dmg": 10,
+   "cc": 10
+  },
+  "capa": {
+   "declencheur": "recharge",
+   "un": 300,
+   "vagues": 1200,
+   "crit": true,
+   "soi": {
+    "dmg": 25,
+    "cc": 20,
+    "cd": 30,
+    "dur": 30
+   }
+  },
+  "notes": "Flèche : 300 % aux ennemis de la zone (~4 en vagues). Rinnegan 30 s après la capacité, version 3★ (+25 % dégâts, +20 % crit, +30 % dégâts crit), mis dans la capacité. Synergie Will of Power (Cursed Clan) : pendant le Rinnegan ses attaques posent Amaterasu 3 %/s pour toujours ; supposé une seule flamme par ennemi (tick 1/s) : contre le boss elle tique presque tout le combat, en vagues presque rien. Synergie Team 7 : +10 % crit. Lien Indra & Asura (Maturo (Fox)) : +10 % dégâts."
+ },
+ {
+  "n": "Tasuke (Ts)",
+  "dot_un": 2,
+  "dot_vagues": 1.5,
+  "soi_un": {},
+  "soi_vagues": {
+   "dmg": 10,
+   "cd": 10
+  },
+  "notes": "Amaterasu : 2 % de ses dégâts par seconde, ne s'éteint jamais ; supposé une seule flamme par ennemi (si chaque attaque ajoutait une flamme, ce serait bien plus contre un boss). En vagues ~1 ennemi brûlé à la fois. Synergie Rogue Shinobi (Cursed Clan) : après 50 kills, +15 % dégâts et +15 % dégâts crit pendant 120 s puis remise à 0 ; en vagues (~100 s pour 50 kills) actif ~2/3 du temps. Contre un boss : aucun kill, rien."
+ },
+ {
+  "n": "Tezu",
+  "invoc_un": 3,
+  "invoc_vagues": 5,
+  "notes": "Clone qui transforme ses PV en dégâts, « de temps en temps » : aucun chiffre dans le texte, valeur prudente (~+30 % de son DPS contre un boss, un peu plus en vagues si le clone touche plusieurs ennemis)."
+ },
+ {
+  "n": "Thunder",
+  "att_un": 900,
+  "att_vagues": 900,
+  "att_crit": true,
+  "soi_un": {
+   "vit": -7
+  },
+  "soi_vagues": {
+   "vit": 17
+  },
+  "capa": {
+   "declencheur": "aucun",
+   "un": 0,
+   "vagues": 0,
+   "crit": true
+  },
+  "notes": "Il n'attaque que si un ennemi est à moins de 100 studs de la base : il dort puis frappe à 1000 % l'ennemi le plus fort déjà blessé (+900 par frappe). Synergie Rookie Slayers (Kamaboko) : sommeil 3 s au lieu de 7 s (×2,33 vitesse). Supposé actif ~40 % du temps contre un boss et ~50 % en vagues : mis dans la vitesse (négative contre le boss). Très incertain : dépend de la carte et de la défense. Capacité Sixfold : remplace la prochaine frappe 1000 % par 6 × 125 % (750 % en tout) : perte contre un boss, à peu près neutre en vagues (protège la base)."
+ },
+ {
+  "n": "Tiger",
+  "ctl": [
+   {
+    "type": "slow",
+    "force": 5,
+    "s": 5,
+    "zone": "cible",
+    "source": "attaques",
+    "chance": 100,
+    "boss": false
+   }
+  ],
+  "notes": "Synergie Dungeon Expert (Leveling) : chaque attaque ralentit de 5 % pendant 5 s. Rien d'autre."
+ },
+ {
+  "n": "Tiger (Beast)",
+  "capa": {
+   "declencheur": "recharge",
+   "un": 500,
+   "vagues": 500,
+   "crit": false,
+   "soi": {
+    "dmg": 15,
+    "cd": 30,
+    "dur": 35
+   }
+  },
+  "ctl": [
+   {
+    "type": "slow",
+    "force": 15,
+    "s": 5,
+    "zone": "cible",
+    "source": "capa",
+    "boss": false
+   }
+  ],
+  "soutien": [
+   {
+    "stat": "ampli",
+    "val": 5,
+    "portee": "equipe",
+    "source": "capa",
+    "dur": 5,
+    "un": true,
+    "vagues": false
+   }
+  ],
+  "notes": "Beast Rage dure 5 attaques à 3★ (~35 s) : +15 % dégâts, +30 % dégâts crit, chaque attaque pose 5 Bleed à 20 % (5 × 100 % = 500). Synergie Dungeon Expert (Leveling) : sur la dernière attaque, ralentit 15 % 5 s et Broken 5 % (durée non donnée, 5 s supposées). White Tiger : tous les 2 kills, Hémorragie (+50 % dégâts de Bleed reçus) sur la cible : seulement en vagues, petit."
+ },
+ {
+  "n": "Tobeni",
+  "soi_un": {
+   "dmg": 23
+  },
+  "soi_vagues": {
+   "dmg": 5
+  },
+  "soutien": [
+   {
+    "stat": "ampli",
+    "val": 23,
+    "portee": "tag:Devil Hunter",
+    "source": "toujours",
+    "un": true,
+    "vagues": false
+   }
+  ],
+  "notes": "Synergie Devil Intel (Devil Hunter) : un ennemi vivant depuis 15 s devient Exposed (+25 % de dégâts reçus des Devil Hunters, lui compris). Contre un boss : actif ~92 % du combat. En vagues la plupart des ennemis meurent avant 15 s (un peu sur les Elites)."
+ },
+ {
+  "n": "Tonjira",
+  "notes": "Aucun texte : pas de capacité ni de passif, il sert seulement à évoluer (Tonjira (Water))."
+ },
+ {
+  "n": "Tonjira (Marked)",
+  "dot_un": 2,
+  "dot_vagues": 3,
+  "soi_un": {
+   "dmg": 23,
+   "cc": 20,
+   "cd": 20
+  },
+  "soi_vagues": {
+   "dmg": 25,
+   "cc": 20,
+   "cd": 20
+  },
+  "capa": {
+   "declencheur": "recharge",
+   "un": 200,
+   "vagues": 1600,
+   "crit": true
+  },
+  "ctl": [
+   {
+    "type": "stun",
+    "s": 2,
+    "zone": "carte",
+    "source": "capa",
+    "boss": false
+   }
+  ],
+  "notes": "Forme temporaire : décrit dans sa forme (Slayer Mark : +20 % dégâts, +20 % crit, +20 % dégâts crit). Capacité : 200 % à tous les ennemis (8 en vagues) et les étourdit jusqu'au dernier coup (durée non donnée, 2 s supposées). Fake Rainbow : s'il est attaqué, contre à 150 % + 6 Bleed à 20 % ; fréquence inconnue, petite valeur prudente en DOT. Synergie Demon Corps (Slayer) : +5 % dégâts à chaque fois qu'un voisin est attaqué (sans limite pendant la forme) ; fréquence inconnue, compté +3 contre un boss et +5 en vagues."
+ },
+ {
+  "n": "Tonjira (Sun)",
+  "dot_vagues": 5,
+  "soi_un": {},
+  "soi_vagues": {
+   "dmg": 10,
+   "vit": 3,
+   "cc": 6,
+   "cd": 6
+  },
+  "capa": {
+   "declencheur": "recharge",
+   "un": 1500,
+   "vagues": 3200,
+   "crit": false,
+   "soi": {
+    "dmg": 5,
+    "vit": 10,
+    "dur": 60
+   }
+  },
+  "notes": "Hinokami Kagura : 60 s avec la synergie Demon Corps (Slayer) (+5 % dégâts, +10 % vitesse) ; chaque attaque pose 4 Burn à 40 % (~9 attaques = ~1500). En vagues chaque kill ajoute 1 s : elle dure ~120 s (~3200 avec l'exécution 3★ sous 2 % PV, et la vitesse/dégâts du temps en plus mis dans soi_vagues). Après 100 kills/assists il devient Tonjira (Marked) 75 s : en vagues ~30 % du temps supposé (≈ +28 % dégâts, +20 % crit, +20 % dégâts crit pendant la forme, et sa danse à 200 % sur toute la carte comptée en DOT). Contre un boss : aucun kill, jamais Marked ; l'exécution 2 % ne compte presque pas."
+ },
+ {
+  "n": "Tonjira (Water)",
+  "soi_un": {
+   "dmg": 3
+  },
+  "soi_vagues": {
+   "dmg": 4
+  },
+  "notes": "Synergie Rookie Slayers (Kamaboko) : +10 % dégâts sur les ennemis sous 30 % de PV (~30-40 % des coups). L'évolution (2500 kills dans la Tour infinie) ne change pas ses dégâts."
+ },
+ {
+  "n": "Top",
+  "notes": "Aucun effet : pas de capacité ni de passif."
+ },
+ {
+  "n": "Totako",
+  "notes": "Aucun effet : pas de capacité ni de passif."
+ },
+ {
+  "n": "Totako (The World)",
+  "att_un": 3,
+  "att_vagues": 30,
+  "att_crit": true,
+  "soi_un": {},
+  "soi_vagues": {
+   "dmg": 5
+  },
+  "capa": {
+   "declencheur": "recharge",
+   "un": 0,
+   "vagues": 0,
+   "soi": {
+    "dmg": 25,
+    "dur": 1
+   }
+  },
+  "ctl": [
+   {
+    "type": "stun",
+    "s": 1,
+    "zone": "carte",
+    "source": "capa",
+    "boss": false
+   }
+  ],
+  "soutien": [
+   {
+    "stat": "dmg",
+    "val": 25,
+    "portee": "tag:Time Stand User",
+    "source": "capa",
+    "dur": 1,
+    "un": true,
+    "vagues": true
+   }
+  ],
+  "notes": "Tout dépend de son Time Experience (+1 par attaque sur un ennemi ralenti, étourdi ou en arrêt du temps) ; supposé remis à 0 à chaque partie : il faut des alliés qui ralentissent. Contre un boss (3 min) il n'atteint presque jamais 25. En vagues (~10 min) : Star Platinum's Rage (dès 25 : 1 attaque sur 3 suivie d'un coup à 150 %) ~2/3 du temps, Precision (+25 % sur ennemis contrôlés, dès 50) ~1/3 du temps ; Speed et Durability (75/100) presque jamais ; la synergie Birthmark (150) n'est pas atteinte. Arrêt du temps : 0,5 s puis +0,5 s par palier (~1 s en moyenne), +25 % dégâts aux Time Stand User pendant ce temps. Si l'XP se garde entre les parties, il serait bien plus fort."
+ },
+ {
+  "n": "Tote",
+  "soutien": [
+   {
+    "stat": "dmg",
+    "val": 15,
+    "portee": "equipe",
+    "source": "toujours",
+    "un": true,
+    "vagues": true
+   },
+   {
+    "stat": "vit",
+    "val": 10,
+    "portee": "equipe",
+    "source": "toujours",
+    "un": true,
+    "vagues": true
+   }
+  ],
+  "notes": "Support : +15 % dégâts et +10 % vitesse d'attaque à tous les alliés. Un seul exemplaire posable. Le texte ne dit pas si elle se donne le bonus à elle-même (non compté)."
+ },
+ {
+  "n": "Uhato",
+  "att_un": 30,
+  "att_vagues": 44,
+  "att_crit": false,
+  "soi_un": {
+   "cc": 5,
+   "cd": 8
+  },
+  "soi_vagues": {
+   "cc": 2,
+   "cd": 3
+  },
+  "capa": {
+   "declencheur": "recharge",
+   "un": 125,
+   "vagues": 750,
+   "crit": true
+  },
+  "notes": "Paramita Papilio s'active quand un ennemi a fait la moitié du chemin vers la base : ses attaques posent 5 Burn à 10 % (+50 %), plus le Pyro (+1 % de Burn par charge, et à 5 charges +50 % de Burn 10 s ≈ +20 % en moyenne contre un boss). Supposé actif ~50 % du temps contre un boss, ~80 % en vagues. Flutter By (3★) : +10 % crit et +15 % dégâts crit quand il n'est pas actif. Capacité : 125 % en grande zone (~6 ennemis en vagues). Synergie Funeral Parlor (Crossover) : le Pyro passe à un autre ennemi après un kill (petit, en vagues)."
+ },
+ {
+  "n": "UwU",
+  "att_un": 0,
+  "att_vagues": 200,
+  "att_crit": true,
+  "soi_un": {
+   "vit": 5
+  },
+  "soi_vagues": {
+   "vit": 5
+  },
+  "ctl": [
+   {
+    "type": "slow",
+    "force": 20,
+    "s": 3,
+    "zone": "zone",
+    "source": "attaques",
+    "chance": 100,
+    "boss": false
+   }
+  ],
+  "soutien": [
+   {
+    "stat": "vit",
+    "val": 10,
+    "portee": "tag:Quincy Blood",
+    "source": "toujours",
+    "un": true,
+    "vagues": true
+   }
+  ],
+  "notes": "Ses attaques touchent et ralentissent tous les ennemis de la zone (~3 en vagues = +200). Force et durée du ralentissement non données : Slow normal du jeu (20 %) et 3 s supposés. Synergie Sternritter (Quincy Blood, 3 persos) : +10 % vitesse aux Quincy Blood alliés et +5 % à lui."
+ },
+ {
+  "n": "Vampire",
+  "notes": "Aucun effet : pas de capacité ni de passif."
+ },
+ {
+  "n": "Veteka",
+  "soi_un": {
+   "dmg": 7,
+   "vit": 2
+  },
+  "soi_vagues": {
+   "dmg": 7,
+   "vit": 2
+  },
+  "notes": "Synergie Limit Break (Super Warrior) comptée : environ 1 fois sur 3 pour lui, soit +50 % dégâts et +15 % vitesse pendant 10 s toutes les 75 s."
+ },
+ {
+  "n": "Vincent",
+  "att_un": 73,
+  "att_vagues": 322,
+  "att_crit": true,
+  "ctl": [
+   {
+    "type": "stun",
+    "s": 3,
+    "zone": "carte",
+    "source": "attaques",
+    "n": 12,
+    "boss": false
+   },
+   {
+    "type": "stun",
+    "s": 2,
+    "zone": "cible",
+    "source": "attaques",
+    "chance": 50,
+    "boss": false
+   }
+  ],
+  "notes": "Judgement Cut : 50 % de chance par attaque, puis chaque coupe relance avec 1 % de chance en moins (49 %, 48 %…) : ~0,97 coupe à 50 % par attaque (+48), petite zone (~2 ennemis en vagues). Approaching Storm (3★) : ~0,46 relance par attaque, Judgement Cut End environ toutes les 12 attaques : 350 % à tous les ennemis (+25 contre le boss, ~+225 en vagues sur 8 ennemis) et gèle tout 3 s (ignore le CC Lockout). Synergie Bury The Light (Crossover) : chaque Judgement Cut gèle l'ennemi 2 s."
+ },
+ {
+  "n": "White Reaper",
+  "soi_un": {
+   "dmg": 5,
+   "vit": 5
+  },
+  "soi_vagues": {
+   "dmg": 5,
+   "vit": 5
+  },
+  "capa": {
+   "declencheur": "recharge",
+   "un": 250,
+   "vagues": 680,
+   "crit": true
+  },
+  "ctl": [
+   {
+    "type": "stun",
+    "s": 5,
+    "zone": "carte",
+    "source": "capa",
+    "boss": false
+   }
+  ],
+  "notes": "Synergie The Doves (Ghoul Investigator, 3 persos) : la capacité fait IXA et Narukami ensemble. IXA : 250 % aux boss + Hémorragie pour toujours (+50 % de dégâts de Bleed reçus : aide les persos qui font saigner, non chiffré). Narukami : 85 % aux non-boss (8 en vagues = 680) et les étourdit 5 s. Quinque Mastery (3★) : +10 % dégâts avec IXA / +10 % vitesse avec Narukami, chacun la moitié du temps."
+ },
+ {
+  "n": "Wind",
+  "att_un": 0,
+  "att_vagues": 17,
+  "att_crit": true,
+  "dot_vagues": 4,
+  "soi_un": {
+   "dmg": 15
+  },
+  "soi_vagues": {
+   "dmg": 10,
+   "vit": 18,
+   "cc": 6,
+   "cd": 6
+  },
+  "capa": {
+   "declencheur": "recharge",
+   "un": 200,
+   "vagues": 1050,
+   "crit": true
+  },
+  "notes": "Tempête : 150 % en 10 ticks + Laceration 4 × 15 % (peut critiquer) par ennemi, grande zone fixe (~5 ennemis en vagues ; le boss peut en sortir avant la fin, compté 200). Wind Hashira (3★) : +1 % dégâts contre un ennemi à chaque coup qui fait moins de 3 % de ses PV max, sans limite : contre un boss ~+30 % à la fin de 3 min (moyenne +15) ; rien sur les faibles. Synergie Mysterious Marking (Hunter Mark) : +25 % vitesse 5 s après un kill (presque toujours en vagues). Après 100 kills/assists il devient Wind (Marked) 75 s : en vagues ~30 % du temps supposé (≈ +35 % dégâts, +20 % crit, +20 % dégâts crit, lacérations sur ses attaques et sa capacité comptée en DOT). Contre un boss : jamais Marked."
+ },
+ {
+  "n": "Wind (Marked)",
+  "att_un": 50,
+  "att_vagues": 50,
+  "att_crit": true,
+  "soi_un": {
+   "dmg": 20,
+   "cc": 20,
+   "cd": 20
+  },
+  "soi_vagues": {
+   "dmg": 20,
+   "cc": 20,
+   "cd": 20
+  },
+  "capa": {
+   "declencheur": "recharge",
+   "un": 300,
+   "vagues": 1200,
+   "crit": true
+  },
+  "ctl": [
+   {
+    "type": "stun",
+    "s": 2,
+    "zone": "cible",
+    "source": "passif",
+    "uptime": 0.05,
+    "boss": false
+   }
+  ],
+  "notes": "Forme temporaire : décrit dans sa forme (Slayer Mark : +20 % dégâts, +20 % crit, +20 % dégâts crit). Capacité : 200 % + Laceration 10 × 10 % (peut critiquer), zone (~4 ennemis en vagues). Synergie Mysterious Marking (Hunter Mark) : ses attaques posent 2 Laceration à 25 % (+50, peuvent critiquer). Marechi Blood : les ennemis qui l'attaquent sont étourdis 2 s (rare, petite valeur)."
+ }
+]

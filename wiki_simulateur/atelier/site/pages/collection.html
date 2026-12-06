@@ -1,0 +1,39 @@
+<section id="vue-collection" data-vue-page="collection">
+  <div class="vue-tete">
+    <h2>Mes persos</h2>
+    <p>Coche les persos que tu as, puis choisis leurs étoiles, leur mutation et leur trait. Ensuite, le créateur de team et l'Index peuvent n'utiliser que tes persos. Le créateur de team prend tes étoiles, ta mutation et ton trait, et met les sets et les stats au mieux.</p>
+    <p class="aide">Ta liste reste dans ce navigateur. Pour l'avoir sur un autre appareil, copie le lien de ta liste et ouvre-le là-bas.</p>
+    <p class="aide">Tu as plusieurs fois le même perso ? Clique sur « + Un autre exemplaire » sous ce perso : chaque exemplaire a ses étoiles, sa mutation et son trait.</p>
+  </div>
+  <div class="panneau col-resume">
+    <div class="stats" id="col-chiffres"></div>
+    <div class="ligne-btn">
+      <button class="btn prim" type="button" id="col-lien">Copier le lien de ma liste</button>
+      <a class="btn" href="team.html">Ouvrir le créateur de team</a>
+      <button class="btn" type="button" id="col-vider">Tout décocher</button>
+    </div>
+    <form class="col-import" id="col-import">
+      <label class="champ" for="col-import-lien">Importer un lien<input id="col-import-lien" type="text" placeholder="Colle ici un lien du site : liste, team ou build" autocomplete="off"></label>
+      <button class="btn" type="submit">Importer</button>
+    </form>
+    <p class="aide col-import-erreur" id="col-import-erreur" hidden>Ce n'est pas un lien du site. Copie le lien avec un bouton « Copier le lien », puis colle-le ici.</p>
+  </div>
+  <div class="panneau ameliorer" id="ameliorer">
+    <div class="am-haut">
+      <h3>Quoi améliorer en premier ?</h3>
+      <label class="champ" for="am-mode">Pour quelle team ?<select id="am-mode"></select></label>
+    </div>
+    <p class="aide">Le site essaie chaque amélioration sur les persos de ta team (une étoile de plus, un meilleur trait, une meilleure mutation, tes améliorations Unit Damage et Unit Crit) et te montre ce qui fait monter le plus ses dégâts. En Tour infinie, ce qui fait monter la jauge de contrôle passe en premier.</p>
+    <p class="aide" id="am-team"></p>
+    <ol class="am-liste" id="am-liste"></ol>
+    <button type="button" class="btn petit" id="am-plus" hidden>Tout voir</button>
+  </div>
+  <div class="filtres quatre">
+    <label class="champ recherche" for="c-texte">Chercher<input id="c-texte" type="search" placeholder="Nom, vrai nom, tag (Ghoul, Hollow…)"></label>
+    <label class="champ" for="c-rar">Rareté<select id="c-rar"></select></label>
+    <label class="champ" for="c-voir">Afficher<select id="c-voir"><option value="">Tous les persos</option><option value="oui">Ceux que j'ai</option><option value="non">Ceux que je n'ai pas</option></select></label>
+    <label class="champ" for="c-tri">Trier par<select id="c-tri"><option value="rar">Rareté</option><option value="nom">Nom</option><option value="max">DPS max</option></select></label>
+  </div>
+  <p class="compte" id="compte-col"></p>
+  <div class="col-liste" id="col-liste"></div>
+</section>

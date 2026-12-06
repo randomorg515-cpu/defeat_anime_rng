@@ -1,0 +1,605 @@
+{
+ "_aide": "Capacités actives, lues dans le texte du jeu (2 décembre 2026), pour choisir la mutation. d = dégâts sur la cible (en % d'un coup normal, par utilisation, brûlures comprises) ; z = dégâts sur chaque autre ennemi ; n = combien d'autres ennemis (carte = toute la carte, zone, petit) ; crit = la capacité peut faire un crit ; bs = buff sur lui {dmg, vit, cc, cd, dur} ; tb = buff ou malus d'équipe (true) ; ctl = contrôle {s: secondes, a: carte|zone|cible} ; att = revient avec les attaques (pas une recharge) ; fixe = recharge pas réduite ; unique = une seule fois ; rien = la capacité ne change rien aux dégâts.",
+ "4A": {
+  "rien": true,
+  "pd": 15
+ },
+ "Aiben": {
+  "ctl": {
+   "s": 3,
+   "a": "carte"
+  }
+ },
+ "Ant": {
+  "d": 100,
+  "crit": true
+ },
+ "Ari": {
+  "d": 400,
+  "crit": true,
+  "ctl": {
+   "s": 2,
+   "a": "cible"
+  }
+ },
+ "Artist": {
+  "d": 140,
+  "z": 100,
+  "n": "carte",
+  "crit": true
+ },
+ "Asura": {
+  "bs": {
+   "dmg": 10,
+   "dur": 20
+  }
+ },
+ "Atomic": {
+  "d": 675,
+  "z": 675,
+  "n": "carte",
+  "crit": true
+ },
+ "Badi": {
+  "d": 250,
+  "z": 250,
+  "n": "carte",
+  "crit": true
+ },
+ "Bald": {
+  "d": 200,
+  "crit": true
+ },
+ "Bald (Serious)": {
+  "d": 600,
+  "crit": true,
+  "bs": {
+   "dmg": 25,
+   "vit": 25,
+   "dur": 15
+  }
+ },
+ "Bambie": {
+  "d": 100,
+  "crit": true
+ },
+ "Beast": {
+  "d": 130,
+  "z": 130,
+  "n": "zone",
+  "crit": true
+ },
+ "Bera": {
+  "z": 300,
+  "n": "zone",
+  "crit": true
+ },
+ "Blaze": {
+  "unique": true,
+  "d": 1250,
+  "z": 300,
+  "n": "petit",
+  "tb": true
+ },
+ "Blood Captain": {
+  "bs": {
+   "dmg": 25,
+   "vit": -20,
+   "dur": 60
+  }
+ },
+ "Bomb (Hybrid)": {
+  "d": 250,
+  "z": 250,
+  "n": "carte",
+  "crit": true
+ },
+ "Brawler": {
+  "d": 100,
+  "z": 100,
+  "n": "zone",
+  "crit": true
+ },
+ "Buffy (Joy)": {
+  "d": 200,
+  "z": 200,
+  "n": "carte",
+  "crit": true
+ },
+ "Captain": {
+  "d": 300,
+  "crit": true
+ },
+ "Choi": {
+  "d": 100,
+  "z": 100,
+  "n": "carte",
+  "crit": true
+ },
+ "Control": {
+  "ctl": {
+   "s": 3,
+   "a": "carte"
+  },
+  "tb": true
+ },
+ "Crimson": {
+  "d": 100,
+  "z": 100,
+  "n": "carte",
+  "crit": true,
+  "tb": true
+ },
+ "Crusher": {
+  "d": 250,
+  "z": 250,
+  "n": "carte",
+  "crit": true
+ },
+ "Cyborg (Tanktop)": {
+  "d": 100,
+  "z": 100,
+  "n": "carte",
+  "crit": true,
+  "ctl": {
+   "s": 0.5,
+   "a": "carte"
+  }
+ },
+ "Daniel": {
+  "rien": true
+ },
+ "Demon": {
+  "d": 50,
+  "z": 50,
+  "n": "zone",
+  "crit": true,
+  "ctl": {
+   "s": 2.5,
+   "a": "zone"
+  }
+ },
+ "Dino": {
+  "d": 100,
+  "z": 100,
+  "n": "petit",
+  "crit": true,
+  "ctl": {
+   "s": 3,
+   "a": "carte"
+  }
+ },
+ "Dominator": {
+  "rien": true,
+  "note": "Meteoric Burst : seulement avec 60 True Power (1 par kill), donc jamais contre un boss et rarement en vagues."
+ },
+ "Dracula": {
+  "d": 200,
+  "z": 200,
+  "n": "carte",
+  "crit": true
+ },
+ "Explosion": {
+  "d": 500,
+  "z": 500,
+  "n": "carte",
+  "crit": true
+ },
+ "Fan": {
+  "bs": {
+   "vit": 100,
+   "dur": 10
+  }
+ },
+ "Fire Captain": {
+  "bs": {
+   "dmg": 50,
+   "vit": -20,
+   "dur": 60
+  }
+ },
+ "Gab": {
+  "d": 100,
+  "z": 100,
+  "n": "carte",
+  "crit": true
+ },
+ "Gigamash": {
+  "d": 500,
+  "crit": true
+ },
+ "Gometa": {
+  "bs": {
+   "dmg": 50,
+   "vit": 50,
+   "dur": 20
+  }
+ },
+ "Gowo (Awakened)": {
+  "ctl": {
+   "s": 5,
+   "a": "carte"
+  }
+ },
+ "Griffon": {
+  "tb": true
+ },
+ "Griffon (Dark)": {
+  "bs": {
+   "dmg": 100,
+   "dur": 25
+  }
+ },
+ "Griffon (Light)": {
+  "d": 150,
+  "z": 150,
+  "n": "carte",
+  "ctl": {
+   "s": 7.5,
+   "a": "carte"
+  }
+ },
+ "Gummy": {
+  "d": 300,
+  "crit": true
+ },
+ "Hero": {
+  "d": 300,
+  "crit": true
+ },
+ "Hunter (Cosmic)": {
+  "ctl": {
+   "s": 3,
+   "a": "carte"
+  },
+  "tb": true
+ },
+ "Hunter (Monster)": {
+  "d": 150,
+  "crit": true
+ },
+ "Ibiko (Chains)": {
+  "d": 400,
+  "z": 200,
+  "n": "carte",
+  "crit": true
+ },
+ "Ibiko (Mugen)": {
+  "d": 500,
+  "z": 500,
+  "n": "zone",
+  "crit": true
+ },
+ "Ikabi (Ego)": {
+  "tb": true,
+  "bs": {
+   "vit": -50,
+   "dur": 30
+  }
+ },
+ "Insect": {
+  "d": 175,
+  "crit": true
+ },
+ "Ipachi": {
+  "ctl": {
+   "s": 5,
+   "a": "carte"
+  }
+ },
+ "Jaw": {
+  "d": 150,
+  "crit": true
+ },
+ "Joe (Act 1)": {
+  "tb": true,
+  "bs": {
+   "vit": 3,
+   "cc": 5,
+   "dur": 10
+  }
+ },
+ "Joe (Act 2)": {
+  "tb": true,
+  "bs": {
+   "vit": 5,
+   "cc": 10,
+   "dur": 10
+  }
+ },
+ "Joe (Act 3)": {
+  "tb": true,
+  "bs": {
+   "vit": 10,
+   "cc": 15,
+   "dur": 10
+  }
+ },
+ "Joe (Act 4)": {
+  "rien": true,
+  "note": "Tusk Beatdown : il faut 20 procs d'Infinite Spin, et une seule fois par ennemi."
+ },
+ "Johi": {
+  "tb": true
+ },
+ "Junwo (Monarch)": {
+  "d": 200
+ },
+ "Kazuma": {
+  "rien": true
+ },
+ "Ken (Centipede)": {
+  "rien": true
+ },
+ "Levitate": {
+  "d": 125,
+  "z": 125,
+  "n": "carte",
+  "crit": true,
+  "ctl": {
+   "s": 2,
+   "a": "carte"
+  }
+ },
+ "Light": {
+  "bs": {
+   "vit": 30,
+   "cd": 50,
+   "dur": 15
+  }
+ },
+ "Lord": {
+  "d": 4500
+ },
+ "Love": {
+  "d": 1750,
+  "crit": true
+ },
+ "Maturo (Fox)": {
+  "d": 150,
+  "z": 100,
+  "n": "zone",
+  "crit": true,
+  "ctl": {
+   "s": 2,
+   "a": "zone"
+  }
+ },
+ "Maturo (Sage)": {
+  "d": 250
+ },
+ "Medallion": {
+  "d": 100,
+  "z": 100,
+  "n": "carte",
+  "crit": true
+ },
+ "Mirumu": {
+  "ctl": {
+   "s": 3,
+   "a": "carte"
+  },
+  "tb": true
+ },
+ "Moon": {
+  "ctl": {
+   "s": 2,
+   "a": "zone"
+  }
+ },
+ "Mozzarella": {
+  "z": 400,
+  "n": "zone"
+ },
+ "Pemiel": {
+  "d": 150,
+  "z": 150,
+  "n": "zone",
+  "crit": true
+ },
+ "Petal": {
+  "d": 80,
+  "z": 80,
+  "n": "zone"
+ },
+ "Phantom": {
+  "tb": true
+ },
+ "Powder": {
+  "d": 350,
+  "z": 300,
+  "n": "zone",
+  "crit": true
+ },
+ "President": {
+  "bs": {
+   "vit": 10,
+   "dur": 15
+  },
+  "tb": true
+ },
+ "Prodigy": {
+  "tb": true
+ },
+ "Qiora": {
+  "bs": {
+   "dmg": 25,
+   "dur": 30
+  }
+ },
+ "Radama": {
+  "d": 290,
+  "z": 290,
+  "n": "carte",
+  "crit": true
+ },
+ "Raijin": {
+  "bs": {
+   "dmg": 40,
+   "vit": 40,
+   "dur": 15
+  }
+ },
+ "Rio": {
+  "rien": true
+ },
+ "Rio (Heaven)": {
+  "ctl": {
+   "s": 3.6,
+   "a": "carte"
+  },
+  "tb": true
+ },
+ "Run": {
+  "bs": {
+   "cc": 50,
+   "cd": 100,
+   "dur": 10
+  }
+ },
+ "Shaman": {
+  "bs": {
+   "dmg": 300,
+   "dur": 45
+  }
+ },
+ "Shark": {
+  "ctl": {
+   "s": 5,
+   "a": "zone"
+  },
+  "tb": true
+ },
+ "Slayer (Berserk)": {
+  "d": 300,
+  "z": 300,
+  "n": "carte",
+  "crit": true
+ },
+ "Snake": {
+  "ctl": {
+   "s": 5,
+   "a": "cible"
+  }
+ },
+ "Snake (Marked)": {
+  "bs": {
+   "dmg": 20,
+   "dur": 50
+  }
+ },
+ "Sound": {
+  "d": 500,
+  "z": 100,
+  "n": "carte",
+  "crit": true,
+  "ctl": {
+   "s": 1,
+   "a": "zone"
+  }
+ },
+ "Speed": {
+  "d": 100,
+  "crit": true
+ },
+ "Stack": {
+  "d": 100,
+  "z": 100,
+  "n": "carte",
+  "crit": true
+ },
+ "Streetkid (Ts)": {
+  "fixe": true,
+  "bs": {
+   "dmg": 10,
+   "cd": 20,
+   "vit": 25,
+   "dur": 8
+  }
+ },
+ "Subuna": {
+  "d": 1000,
+  "z": 1000,
+  "n": "carte",
+  "crit": true,
+  "ctl": {
+   "s": 15,
+   "a": "carte"
+  }
+ },
+ "Tasuke (Susan)": {
+  "d": 300,
+  "z": 300,
+  "n": "zone",
+  "crit": true,
+  "bs": {
+   "dmg": 15,
+   "cc": 10,
+   "cd": 20,
+   "dur": 30
+  }
+ },
+ "Thunder": {
+  "d": 125,
+  "z": 125,
+  "n": "petit",
+  "crit": true
+ },
+ "Tiger (Beast)": {
+  "d": 350,
+  "crit": true
+ },
+ "Tonjira (Marked)": {
+  "d": 200,
+  "z": 200,
+  "n": "carte",
+  "crit": true,
+  "ctl": {
+   "s": 2,
+   "a": "carte"
+  }
+ },
+ "Tonjira (Sun)": {
+  "bs": {
+   "dmg": 160,
+   "vit": 10,
+   "dur": 45
+  }
+ },
+ "Totako (The World)": {
+  "ctl": {
+   "s": 2,
+   "a": "carte"
+  },
+  "tb": true
+ },
+ "Uhato": {
+  "d": 125,
+  "z": 125,
+  "n": "zone",
+  "crit": true
+ },
+ "White Reaper": {
+  "d": 250,
+  "z": 85,
+  "n": "carte",
+  "crit": true,
+  "ctl": {
+   "s": 5,
+   "a": "carte"
+  },
+  "tb": true
+ },
+ "Wind": {
+  "d": 210,
+  "z": 210,
+  "n": "zone",
+  "crit": true
+ },
+ "Wind (Marked)": {
+  "d": 300,
+  "z": 300,
+  "n": "zone",
+  "crit": true
+ }
+}

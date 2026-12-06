@@ -1,0 +1,531 @@
+[
+ {
+  "n": "Gummy",
+  "capa": {
+   "declencheur": "recharge",
+   "un": 400,
+   "vagues": 400,
+   "crit": false
+  },
+  "notes": "Capacité : 5 fusils tirent 10 s sur la cible avec des dégâts réduits. Aucun chiffre dans le texte : valeur prudente 5 fusils × ~10 tirs × ~8 % ≈ 400 % par utilisation, une seule cible. Si les fusils comptent comme invocations, la valeur peut changer."
+ },
+ {
+  "n": "Gura",
+  "notes": "Aucun passif ni capacité : seulement ses attaques de base."
+ },
+ {
+  "n": "Hero",
+  "capa": {
+   "declencheur": "recharge",
+   "un": 275,
+   "vagues": 2750,
+   "crit": true
+  },
+  "notes": "Capacité : 250 % + 5 Bleed sur l'ennemi de tête (Bleed sans chiffre : compté prudent 5 × 5 % = 25 %), ignore boucliers/esquive. Contre le boss : rien d'autre (pas de kill). En vagues la valeur est multipliée pour compter la fréquence : passif 3★ (−2 s de recharge par kill, ~1 kill/2 s → recharge ~100 s au lieu de 200 s) + lien Hero Party avec Elf Mage (tous les 10 kills d'Elf Mage, Hero's Strike gratuit, max 1 fois/20 s ; Elf Mage perce donc tue vite). En tout ~10 fois plus souvent que 200 s → 275 × 10."
+ },
+ {
+  "n": "Hunter",
+  "notes": "Aucun effet de combat : seulement l'évolution en Hunter (Monster) dans la Tour infinie (vagues 100-199)."
+ },
+ {
+  "n": "Hunter (Cosmic)",
+  "att_un": 60,
+  "att_vagues": 30,
+  "att_crit": true,
+  "dot_un": 6.5,
+  "dot_vagues": 30,
+  "capa": {
+   "declencheur": "recharge",
+   "un": 40,
+   "vagues": 40,
+   "crit": true
+  },
+  "soutien": [
+   {
+    "stat": "ampli",
+    "val": 20,
+    "portee": "equipe",
+    "source": "toujours",
+    "un": true,
+    "vagues": false
+   }
+  ],
+  "notes": "Portail : le boss est toujours marqué, chaque attaque est suivie de Sky Ripple (50 % avec +100 % Crit DMG ≈ 60 %) et le laisse Broken 20 % 10 s (toujours actif contre le boss). Synergie God Level Threat (Villain Association) : 2 ennemis marqués, et quand un allié frappe un marqué il refait Sky Ripple ; contre un boss seul 1 fois / 9 s (≈ 6,5 %/s). En vagues : estimation ~la moitié de ses coups sur un marqué, et ~0,5 Sky Ripple/s grâce aux alliés (incertain). Capacité : copie celle de l'unité à sa droite (recharge = la sienne + 20 s) : dégâts inconnus, seulement le passif 3★ compté (5 copies → prochain coup +200 %, soit 40 par copie). Immunité aux statuts : défensif, non compté."
+ },
+ {
+  "n": "Hunter (Monster)",
+  "capa": {
+   "declencheur": "recharge",
+   "un": 200,
+   "vagues": 120,
+   "crit": true
+  },
+  "notes": "Capacité : 6 coups × 25 % = 150 % sur l'ennemi le plus faible, + synergie Dragon Level Threat (Villain Association) : 50 % de chance d'un coup de base en plus (+50). En vagues l'ennemi le plus faible meurt vite : une partie des coups est perdue (compté 120). Broken 10 % seulement sous 10 % de PV : négligeable. Évolue en Hunter (Cosmic) dans la Tour infinie (vagues 200-300)."
+ },
+ {
+  "n": "Ibiko",
+  "notes": "Aucun passif ni capacité : seulement ses attaques de base (évolue)."
+ },
+ {
+  "n": "Ibiko (Chains)",
+  "soi_un": {
+   "dmg": 25,
+   "vit": 11
+  },
+  "soi_vagues": {
+   "dmg": 25,
+   "vit": 11
+  },
+  "capa": {
+   "declencheur": "recharge",
+   "un": 400,
+   "vagues": 1800,
+   "crit": true
+  },
+  "notes": "Capacité Final Getsuga : 4× sur sa cible, 2× sur tous les autres ennemis de la carte (vagues : 400 + 7 × 200). Synergie True Bankai (Soul Reaper) : +25 % dégâts et −10 % SPA (≈ +11 % vitesse)."
+ },
+ {
+  "n": "Ibiko (Hollow)",
+  "notes": "Aucun passif ni capacité : seulement ses attaques de base."
+ },
+ {
+  "n": "Ibiko (Mugen)",
+  "capa": {
+   "declencheur": "recharge",
+   "un": 500,
+   "vagues": 2000,
+   "crit": true
+  },
+  "notes": "Capacité Mugetsu : rayon perçant de 213 studs, 500 % à chaque ennemi touché. En vagues compté ~4 ennemis sur la ligne (incertain, dépend du chemin)."
+ },
+ {
+  "n": "Ikabi",
+  "soi_un": {
+   "dmg": 50
+  },
+  "soi_vagues": {
+   "dmg": 15
+  },
+  "notes": "Synergie Egoist : attaquer le même ennemi donne +10 % dégâts 10 s à tous les Egoist, jusqu'à +50 %. Contre le boss le cumul reste au maximum ; en vagues l'ennemi meurt vite (≈ +15 %). Ce buff est le même pour tous les Egoist (chacun a ce texte) : pas mis en soutien pour ne pas le compter plusieurs fois."
+ },
+ {
+  "n": "Ikabi (Ego)",
+  "soi_un": {
+   "dmg": 50
+  },
+  "soi_vagues": {
+   "dmg": 15
+  },
+  "capa": {
+   "declencheur": "recharge",
+   "un": 0,
+   "vagues": 0,
+   "crit": false,
+   "soi": {
+    "vit": -50,
+    "cd": 50,
+    "dur": 30
+   }
+  },
+  "soutien": [
+   {
+    "stat": "cd",
+    "val": 50,
+    "portee": "equipe",
+    "source": "capa",
+    "dur": 30,
+    "un": true,
+    "vagues": true
+   }
+  ],
+  "notes": "Capacité MetaVision : 30 s où les crits de tous les alliés font +50 % de dégâts, mais sa propre vitesse d'attaque est divisée par 2 (lu au sens strict : il attaque 2 fois moins vite). Synergie Egoist : +10 % par attaque sur le même ennemi jusqu'à +50 % (max contre le boss, ≈ +15 % en vagues) ; même buff partagé par tous les Egoist, donc pas mis en soutien."
+ },
+ {
+  "n": "Ikatori",
+  "att_un": 15,
+  "att_vagues": 15,
+  "notes": "Synergie Black Flash (Jujutsu Sorcerer) : 30 % de chance d'un coup en plus à 50 % → +15 en moyenne. Crit du Black Flash non précisé (compté sans crit)."
+ },
+ {
+  "n": "Inel",
+  "notes": "Aucun passif ni capacité : seulement ses attaques de base."
+ },
+ {
+  "n": "Insect",
+  "att_un": 27,
+  "att_vagues": 0,
+  "soi_un": {
+   "dmg": 15
+  },
+  "soi_vagues": {
+   "dmg": 2
+  },
+  "capa": {
+   "declencheur": "recharge",
+   "un": 175,
+   "vagues": 175,
+   "crit": true
+  },
+  "ctl": [
+   {
+    "type": "slow",
+    "force": 10,
+    "s": 0,
+    "zone": "cible",
+    "source": "passif",
+    "uptime": 0.5,
+    "boss": false
+   }
+  ],
+  "soutien": [
+   {
+    "stat": "ampli",
+    "val": 15,
+    "portee": "tag:Slayer",
+    "source": "toujours",
+    "un": true,
+    "vagues": false
+   }
+  ],
+  "notes": "Wisteria : +1 par coup (max 11), +3 % de ses dégâts par cumul ; contre le boss les cumuls tournent de 0 à 10 (moyenne +15 %). À 11 : explosion 300 % (recharge 45 s), environ toutes les 11 attaques → +27 par attaque. Ralentit 2 % par cumul puis 15 % 15 s, et Deteriorate 20 s (effet non chiffré). En vagues l'ennemi meurt avant les cumuls. Synergie Demon Corps (Slayer) : le +3 % par cumul marche pour tous les Slayer (soutien). Capacité : 7 coups, 175 % lu comme total (si c'est 175 % par coup ce serait ~1225) + 7 Wisteria. Esquive 3★ : défensif, non compté."
+ },
+ {
+  "n": "Ipachi",
+  "dot_un": 4,
+  "dot_vagues": 6,
+  "capa": {
+   "declencheur": "recharge",
+   "un": 0,
+   "vagues": 0,
+   "crit": false
+  },
+  "ctl": [
+   {
+    "type": "recul",
+    "s": 5,
+    "zone": "carte",
+    "source": "capa",
+    "boss": false
+   },
+   {
+    "type": "stun",
+    "s": 2,
+    "zone": "cible",
+    "source": "attaques",
+    "n": 5,
+    "boss": false
+   }
+  ],
+  "notes": "Capacité Illusion : tous les ennemis reculent 5 s. Amaterasu (passif 3★) : 4 % de ses dégâts par tick ; le texte de base n'est pas donné, supposé comme l'autre Amaterasu du jeu (brûlure posée par ses attaques, 1 tick/s, ne s'éteint jamais) ; en vagues ~1-2 ennemis qui brûlent. Synergie Tsukuyomi (Cursed Clan) : toutes les 5 attaques sur un ennemi, gel 2 s et +25 % dégâts reçus pendant 2 s (recharge 25 s par ennemi) : bonus de dégâts négligeable, rare en vagues."
+ },
+ {
+  "n": "Isel",
+  "soi_un": {
+   "vit": 18
+  },
+  "soi_vagues": {
+   "vit": 18
+  },
+  "notes": "Synergie Dungeon Experts (Leveling) : −15 % SPA ≈ +18 % vitesse d'attaque."
+ },
+ {
+  "n": "Jaji",
+  "att_un": 0,
+  "att_vagues": 95,
+  "att_crit": true,
+  "notes": "Rebond : jusqu'à 5 rebonds, chaque rebond fait 50 % de moins que le précédent (50 + 25 + 12,5 + 6 + 3 ≈ 95 en vagues). Aucun rebond contre un boss seul. Si « 50 % reduced » veut dire 50 % à chaque rebond, ce serait 250 en vagues."
+ },
+ {
+  "n": "Jaw",
+  "soi_un": {},
+  "soi_vagues": {
+   "cc": 7,
+   "cd": 48,
+   "vit": 7
+  },
+  "capa": {
+   "declencheur": "recharge",
+   "un": 0,
+   "vagues": 220,
+   "crit": false
+  },
+  "notes": "Resurreccion (45 s) se charge avec les kills : 15 énergie, 2 par kill avec la synergie Hollow's Instinct (Hollow) → ~16 s de charge en vagues, forme ~74 % du temps. Forme : +10 % crit, +15 % Crit DMG, +10 % vitesse ; passif 3★ +5 % Crit DMG par kill en forme jusqu'à +50 % (permanent). Contre un boss seul : aucun kill, jamais en forme, capacité inutilisable. Capacité (seulement en forme) : 150 % en crit garanti ≈ 220 % d'un coup moyen."
+ },
+ {
+  "n": "Jazz",
+  "att_un": 0,
+  "att_vagues": 60,
+  "ctl": [
+   {
+    "type": "slow",
+    "force": 5,
+    "s": 5,
+    "zone": "zone",
+    "source": "attaques",
+    "chance": 50,
+    "boss": false
+   }
+  ],
+  "notes": "Quand son coup laisse un ennemi sous 10 % de PV (ou le tue), couteau Scorpion : Bleed 5 × 5 % = 25 % et ralentit 5 % 5 s. Synergie The Doves (Ghoul Investigator, 3 persos) : 4 couteaux en plus sur des ennemis au hasard → 125 % par déclenchement. En vagues ~la moitié de ses coups déclenchent (une partie du Bleed perdue sur des ennemis qui meurent). Contre le boss : seulement à la fin quand il est sous 10 %, presque rien."
+ },
+ {
+  "n": "Joe (Act 1)",
+  "att_un": 7,
+  "att_vagues": 7,
+  "att_crit": true,
+  "capa": {
+   "declencheur": "recharge",
+   "un": 0,
+   "vagues": 0,
+   "crit": false,
+   "soi": {
+    "vit": 3,
+    "cc": 5,
+    "dur": 10
+   }
+  },
+  "soutien": [
+   {
+    "stat": "vit",
+    "val": 3,
+    "portee": "voisins",
+    "source": "capa",
+    "dur": 10,
+    "un": true,
+    "vagues": true
+   },
+   {
+    "stat": "cc",
+    "val": 5,
+    "portee": "voisins",
+    "source": "capa",
+    "dur": 10,
+    "un": true,
+    "vagues": true
+   }
+  ],
+  "notes": "Tusk Act 1 : 25 % de chance d'un clou en plus à 25 % (peut s'enchaîner) ≈ +7. Thé : +3 % vitesse et +5 % crit 10 s pour lui et les alliés à 1 case de chaque côté. Corpse Part : objet d'évolution, non compté."
+ },
+ {
+  "n": "Joe (Act 2)",
+  "att_un": 33,
+  "att_vagues": 83,
+  "att_crit": true,
+  "capa": {
+   "declencheur": "recharge",
+   "un": 0,
+   "vagues": 0,
+   "crit": false,
+   "soi": {
+    "vit": 5,
+    "cc": 10,
+    "dur": 10
+   }
+  },
+  "soutien": [
+   {
+    "stat": "vit",
+    "val": 5,
+    "portee": "voisins",
+    "source": "capa",
+    "dur": 10,
+    "un": true,
+    "vagues": true
+   },
+   {
+    "stat": "cc",
+    "val": 10,
+    "portee": "voisins",
+    "source": "capa",
+    "dur": 10,
+    "un": true,
+    "vagues": true
+   }
+  ],
+  "notes": "Une attaque sur 3 : clou doré 100 % sur la même cible qui se divise sur 3 autres ennemis à 50 % (boss seul : 100/3 ; vagues : 250/3). Thé : +5 % vitesse et +10 % crit 10 s pour lui et les alliés à 2 cases de chaque côté. Corpse Part : non compté."
+ },
+ {
+  "n": "Joe (Act 3)",
+  "att_un": 27,
+  "att_vagues": 0,
+  "att_crit": true,
+  "soi_un": {
+   "boss": 20
+  },
+  "soi_vagues": {},
+  "capa": {
+   "declencheur": "recharge",
+   "un": 0,
+   "vagues": 0,
+   "crit": false,
+   "soi": {
+    "vit": 10,
+    "cc": 15,
+    "dur": 10
+   }
+  },
+  "soutien": [
+   {
+    "stat": "vit",
+    "val": 10,
+    "portee": "voisins",
+    "source": "capa",
+    "dur": 10,
+    "un": true,
+    "vagues": true
+   },
+   {
+    "stat": "cc",
+    "val": 15,
+    "portee": "voisins",
+    "source": "capa",
+    "dur": 10,
+    "un": true,
+    "vagues": true
+   },
+   {
+    "stat": "cd",
+    "val": 20,
+    "portee": "equipe",
+    "source": "toujours",
+    "un": true,
+    "vagues": false
+   }
+  ],
+  "notes": "Dark Determination (seulement en frappant un boss) : +4 % dégâts aux boss par cumul, max 10, puis consommé → moyenne ~+20 %. À 10 cumuls : 4 clous Wormhole ; synergie Birthmark : 75 % chacun (300 % toutes les ~11 attaques → +27) et le boss devient Critically Vulnerable 5 % par clou = 20 % pour toujours (compté comme +20 % Crit DMG pour l'équipe). Rien de tout ça en vagues (sauf boss rare). Thé : +10 % vitesse et +15 % crit 10 s pour lui et les alliés à 3 cases de chaque côté."
+ },
+ {
+  "n": "Joe (Act 4)",
+  "dot_un": 20,
+  "dot_vagues": 50,
+  "soi_un": {
+   "dmg": 20
+  },
+  "soi_vagues": {
+   "dmg": 5
+  },
+  "capa": {
+   "declencheur": "une_fois",
+   "un": 150,
+   "vagues": 0,
+   "crit": false
+  },
+  "ctl": [
+   {
+    "type": "slow",
+    "force": 20,
+    "s": 0,
+    "zone": "cible",
+    "source": "passif",
+    "uptime": 0.8
+   }
+  ],
+  "soutien": [
+   {
+    "stat": "ampli",
+    "val": 20,
+    "portee": "equipe",
+    "source": "toujours",
+    "un": true,
+    "vagues": false
+   },
+   {
+    "stat": "ampli",
+    "val": 20,
+    "portee": "tag:Ball Race",
+    "source": "toujours",
+    "un": true,
+    "vagues": false
+   }
+  ],
+  "notes": "Comme l'exemple : Infinite Spin tique tout seul chaque seconde (20 % par tick au maximum contre un boss, posé une fois par ennemi). En vagues les ennemis meurent avant les gros paliers. Vulnerable 20 % surtout contre un boss. Tusk Beatdown une seule fois par ennemi après 20 procs (stun court pendant les coups). En plus : synergie Horse Race Participant (Ball Race) : +1 % de dégâts reçus des Ball Race par tick, max 20 % → son propre bonus dans soi_un (faible en vagues), celui des autres Ball Race dans soutien."
+ },
+ {
+  "n": "Johi",
+  "capa": {
+   "declencheur": "recharge",
+   "un": 0,
+   "vagues": 0,
+   "crit": false,
+   "soi": {
+    "vit": 15,
+    "dur": 25
+   }
+  },
+  "soutien": [
+   {
+    "stat": "vit",
+    "val": 15,
+    "portee": "equipe",
+    "source": "capa",
+    "dur": 25,
+    "un": true,
+    "vagues": true
+   }
+  ],
+  "notes": "Capacité Booster (recharge 85 s selon le texte du jeu ; le site parle de 100 assists) : +2 % vitesse à toute l'équipe par allié de l'élément le plus présent, +3 % avec la synergie Dungeon Expert (Leveling). Compté pour ~5 alliés du même élément = +15 % pendant 25 s (jusqu'à +30 % si toute l'équipe a le même élément)."
+ },
+ {
+  "n": "Junwo",
+  "invoc_un": 0,
+  "invoc_vagues": 5,
+  "notes": "Shadow Army : les ennemis tués peuvent revenir comme soldats alliés ; chance et dégâts non donnés → petite valeur prudente en vagues, rien contre un boss."
+ },
+ {
+  "n": "Junwo (Monarch)",
+  "att_un": 0,
+  "att_vagues": 150,
+  "att_crit": true,
+  "soi_un": {
+   "dmg": 10,
+   "cd": 30
+  },
+  "soi_vagues": {
+   "dmg": 10,
+   "cd": 30
+  },
+  "capa": {
+   "declencheur": "recharge",
+   "un": 210,
+   "vagues": 230,
+   "crit": false
+  },
+  "invoc_un": 0,
+  "invoc_vagues": 5,
+  "notes": "Capacité : Ant et Crimson, chacun 100 % de ses dégâts transformés en dégâts au prochain coup (200 %), ×1,05 pour le lien Shaman (−5 % recharge). Synergie Dungeon Experts (Leveling) : en vagues tous les 10 Shadows, 3 soldats en plus (petit bonus, compté +20) ; rien contre un boss (pas de kill). Ses attaques touchent aussi les ennemis autour (dégâts non chiffrés : prudent ~2 ennemis × 75 %). Soldats d'ombre après les kills : chance non donnée, petite valeur. Liens comptés : Crimson +10 % dégâts, Ant +30 % Crit DMG, Shaman −5 % recharge."
+ },
+ {
+  "n": "Kami",
+  "soi_un": {
+   "vit": 45
+  },
+  "soi_vagues": {
+   "vit": 40
+  },
+  "notes": "Lien Ackermans (avec Captain) : +5 % vitesse par attaque réussie, max +50 %, perdu si elle est affaiblie ou attaquée. Compté presque au max (un peu moins en vagues, plus de risques d'être touchée)."
+ },
+ {
+  "n": "Karusa",
+  "soi_un": {
+   "dmg": 2.5,
+   "vit": 2.5,
+   "cd": 25
+  },
+  "soi_vagues": {
+   "dmg": 2.5,
+   "vit": 2.5,
+   "cd": 25
+  },
+  "soutien": [
+   {
+    "stat": "cd",
+    "val": 25,
+    "portee": "tag:Team 7",
+    "source": "toujours",
+    "un": true,
+    "vagues": true
+   }
+  ],
+  "notes": "Synergie Destined Team (Team 7) : +2,5 % dégâts et +2,5 % vitesse pour elle, et +25 % Crit DMG pour tous les Team 7 (elle comprise ; les autres Team 7 ont un texte de synergie différent)."
+ }
+]

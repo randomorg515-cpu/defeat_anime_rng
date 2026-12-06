@@ -1,0 +1,27 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<style>
+  html, body { margin: 0; width: 100vw; height: 100vh; overflow: hidden; background: transparent; }
+  /* ?plein : fond jusqu'aux bords (icône « maskable », Android la découpe en rond) ; sinon carré arrondi */
+  .fond { position: absolute; inset: 0; border-radius: 22vw; overflow: hidden;
+    background: radial-gradient(circle at 30% 22%, #2a2f57 0%, #161a2e 48%, #0b0d1a 100%); }
+  body.plein .fond { border-radius: 0; }
+  .anneau { position: absolute; left: 50%; top: 50%; width: 64vw; height: 64vw; transform: translate(-50%, -50%);
+    border-radius: 50%; border: 3.4vw solid #ffb020; box-shadow: 0 0 6vw rgba(255, 176, 32, .35), inset 0 0 4vw rgba(255, 176, 32, .25); }
+  body.plein .anneau { width: 56vw; height: 56vw; border-width: 3vw; }
+  .texte { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 0;
+    font-family: "Segoe UI Black", "Segoe UI", Arial, sans-serif; font-weight: 900; color: #fff; }
+  .da { font-size: 27vw; line-height: .9; letter-spacing: -0.04em; text-shadow: 0 .8vw 2.4vw rgba(0, 0, 0, .45); }
+  .rng { font-size: 9.4vw; line-height: 1; letter-spacing: .28em; margin-right: -.28em; color: #ffb020; margin-top: 1.4vw; }
+  body.plein .da { font-size: 23vw; } body.plein .rng { font-size: 8vw; }
+  .etoile { position: absolute; right: 16vw; top: 14vw; width: 11vw; height: 11vw; background: #ffd27a;
+    clip-path: polygon(50% 0, 61% 39%, 100% 50%, 61% 61%, 50% 100%, 39% 61%, 0 50%, 39% 39%); filter: drop-shadow(0 0 1.6vw #ffb020); }
+  body.plein .etoile { right: 22vw; top: 20vw; width: 9vw; height: 9vw; }
+</style></head>
+<body>
+<div class="fond"></div>
+<div class="anneau"></div>
+<div class="etoile"></div>
+<div class="texte"><span class="da">DA</span><span class="rng">RNG</span></div>
+<script>if (location.hash === "#plein") document.body.className = "plein";</script>
+</body></html>

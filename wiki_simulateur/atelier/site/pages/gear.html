@@ -1,0 +1,64 @@
+<section id="vue-objets" data-vue-page="objets">
+  <div class="vue-tete">
+    <h2>Objets</h2>
+    <p>Chaque perso porte 2 accessoires : un en haut, un en bas. Si les 2 viennent du même set, le perso gagne le bonus du set. Certains persos ont aussi un accessoire spécial rien qu'à eux, dans une 3e case : « Relic ».</p>
+  </div>
+  <div class="section">
+    <h3>Les stats d'un accessoire</h3>
+    <p>Chaque pièce a 1 à 3 étoiles, une stat principale et une stat secondaire, tirées au hasard. Plus d'étoiles = stat plus forte.</p>
+    <div class="tableau"><table>
+      <thead><tr><th>Stat</th><th>Type</th><th>1★</th><th>2★</th><th>3★</th><th>Ce que ça fait</th><th>Dans le DPS affiché ?</th></tr></thead>
+      <tbody id="table-stats"></tbody>
+    </table></div>
+  </div>
+  <div class="section">
+    <h3>Les 12 sets</h3>
+    <p>Le bonus marche seulement quand les 2 pièces du même set sont équipées.</p>
+    <div class="tableau"><table>
+      <thead><tr><th>Set</th><th>Pièce du haut</th><th>Pièce du bas</th><th>Rareté</th><th>Bonus du set</th><th>Où l'avoir</th><th>Dans le DPS affiché ?</th></tr></thead>
+      <tbody id="table-sets"></tbody>
+    </table></div>
+  </div>
+  <div class="section">
+    <h3>Accessoires spéciaux</h3>
+    <p>Un seul perso peut porter chacun d'eux. Ils vont dans la case « Relic », en plus du haut et du bas. Sauf l'Egg et le Completed Egg : ils prennent la place de la pièce du haut.</p>
+    <div class="tableau"><table>
+      <thead><tr><th>Accessoire</th><th>Pour</th><th>Bonus</th><th>Effet en plus</th><th>Où l'avoir</th></tr></thead>
+      <tbody id="table-speciaux"></tbody>
+    </table></div>
+  </div>
+  <div class="section" id="epees">
+    <h3>Épées</h3>
+    <p>Les épées sont pour ton avatar, pas pour les persos : elles ne changent pas le DPS des persos.</p>
+    <div class="tableau"><table>
+      <thead><tr><th>Épée</th><th>Rareté</th><th>Dégâts</th><th>Vitesse</th><th>Où l'avoir</th></tr></thead>
+      <tbody id="table-epees"></tbody>
+    </table></div>
+  </div>
+  <div class="section" id="caisses">
+    <h3>Caisses et capsules</h3>
+    <p>Ce qui peut sortir de chaque caisse. Les Cosmic, Divine et Secret Crates donnent un perso au hasard parmi ceux qu'on peut invoquer de cette rareté, et il peut avoir une mutation.</p>
+    <div class="caisses" id="table-caisses"></div>
+  </div>
+  <div class="section" id="materiaux">
+    <h3>Matériaux et autres objets</h3>
+    <p>Tous les objets du jeu : d'où ils viennent (zones, raids, boutiques, défis) et à quoi ils servent (craft, évolutions).</p>
+    <div class="filtres">
+      <label class="champ recherche" for="o-texte">Chercher<input id="o-texte" type="search" placeholder="Nom d'objet, zone, perso…"></label>
+      <label class="champ" for="o-cat">Catégorie<select id="o-cat"></select></label>
+    </div>
+    <p class="compte" id="compte-objets"></p>
+    <div class="tableau"><table>
+      <thead><tr><th>Objet</th><th>D'où il vient</th><th>À quoi il sert</th></tr></thead>
+      <tbody id="table-objets"></tbody>
+    </table></div>
+  </div>
+  <div class="section" id="craft">
+    <h3>Craft des accessoires</h3>
+    <p>Chez le Blacksmith, chaque pièce se fabrique avec ces matériaux. Les étoiles et les stats sont tirées au hasard.</p>
+    <div class="tableau"><table>
+      <thead><tr><th>Accessoire</th><th>Matériaux</th></tr></thead>
+      <tbody id="table-craft"></tbody>
+    </table></div>
+  </div>
+</section>
